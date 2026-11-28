@@ -1,11 +1,110 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-11-28T13:06:29Z",
-  "last_success_at": "2026-11-28T13:06:29Z",
+  "last_attempt_at": "2026-11-28T20:58:36Z",
+  "last_success_at": "2026-11-28T20:58:36Z",
   "status": "ok",
   "successful_sources": 17,
   "total_sources": 17,
   "items": [
+    {
+      "id": "61ee60a9181a882f7878",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-11-28T20:45:00Z",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "date_type": "published"
+    },
+    {
+      "id": "c2ea83863dbd3dfd2fe6",
+      "title": "b12839",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12839",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-11-28T20:33:31Z",
+      "summary": "HIP: implement a ddp path for sum reduction operator ( #32215 ) HIP: implement a ddp path for sum reduction operator Support wdiths 4,8,16 Might as well support width 2 also Fix width 8 case hip: change from ddp move to dpp update hip: static assert hip: change width == 32 to ds…",
+      "date_type": "updated"
+    },
+    {
+      "id": "bac1777f48c1ef94d615",
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "source": "The Verge AI",
+      "source_id": "the-verge",
+      "category": "industry",
+      "published_at": "2026-11-28T18:54:58Z",
+      "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggl…",
+      "date_type": "published"
+    },
+    {
+      "id": "c4b167f7f806b55c9bd1",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-11-28T17:46:47Z",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "date_type": "published"
+    },
+    {
+      "id": "a7b1cb3e2024e4bf9637",
+      "title": "b12835",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12835",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-11-28T17:11:24Z",
+      "summary": "TP: can assign data to single device ( #32983 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/73491336 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Li…",
+      "date_type": "updated"
+    },
+    {
+      "id": "af809f7b109cffb72077",
+      "title": "b12833",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12833",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-11-28T14:08:02Z",
+      "summary": "webgpu : add CONV_TRANSPOSE_1D support ( #32719 ) webgpu : add CONV_TRANSPOSE_1D support webgpu : remove redundant CONV_TRANSPOSE_1D checks Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/73457868 macOS/iOS: macOS Apple Silicon (arm64)…",
+      "date_type": "updated"
+    },
+    {
+      "id": "86dc88a31c8f86eeefb9",
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-11-28T14:00:00Z",
+      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "date_type": "published"
+    },
+    {
+      "id": "aa441d49c2f36d9a36ed",
+      "title": "b12832",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12832",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-11-28T13:54:44Z",
+      "summary": "ggml : add CONCAT backward pass ( #32151 ) Each input's gradient is a view of the output gradient at its offset along dim, made contiguous. Mark a and b as params so grad mode checks the op, with grad_nmax raised to 40000 to keep the default shapes. The output is weighted by ran…",
+      "date_type": "updated"
+    },
+    {
+      "id": "9a2d3c87e0218f17808b",
+      "title": "b12831",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12831",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-11-28T13:36:27Z",
+      "summary": "ggml-cpu: optimize s390x vector intrinsic ( #32253 ) Signed-off-by: Aaron Teo aaron.teo1@ibm.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/73452895 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabl…",
+      "date_type": "updated"
+    },
     {
       "id": "95ba2e621180dabfe3ac",
       "title": "b12830",
@@ -18,6 +117,17 @@
       "date_type": "updated"
     },
     {
+      "id": "2fa369193149020af07d",
+      "title": "b12836: HIP: few-row MMQ with WMMA for RDNA3.5 (#32224)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12836",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-11-28T12:27:36Z",
+      "summary": "HIP: few-row MMQ with WMMA for RDNA3.5 Port of the few-row MMQ kernel to RDNA3 with 16x16x16 int8 WMMA, for up to 16 src1 columns. src1 is the A operand and src0 the B operand so the row scales stay lane-local. src1 gets its own quantizer layout. Covers Q4_K, Q5_K, Q6_K and IQ4_…",
+      "date_type": "updated"
+    },
+    {
       "id": "f69caa651940129c9b59",
       "title": "b12828",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12828",
@@ -26,17 +136,6 @@
       "category": "opensource",
       "published_at": "2026-11-28T12:06:57Z",
       "summary": "model : expand Inkling 2 tau after embeddings ( #33186 ) model : inkling2 expand tau after the embeddings model : build inkling2 embeddings before tau Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/73437238 macOS/iOS: macOS Apple Sili…",
-      "date_type": "updated"
-    },
-    {
-      "id": "9a2d3c87e0218f17808b",
-      "title": "b12831: ggml-cpu: optimize s390x vector intrinsic (#32253)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12831",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-11-28T11:47:38Z",
-      "summary": "Signed-off-by: Aaron Teo aaron.teo1@ibm.com",
       "date_type": "updated"
     },
     {
@@ -784,7 +883,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-11-26T13:01:01Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：313",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：357",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2226,7 +2325,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-11-25T04:02:44Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：186",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：212",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2579,7 +2678,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-11-24T16:32:20Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：672",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：727",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2690,7 +2789,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-11-24T13:17:11Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：206",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：229",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2768,7 +2867,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-11-24T08:51:19Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：220",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：258",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2936,28 +3035,6 @@
       "published_at": "2026-11-24T00:00:00Z",
       "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
       "date_type": "published"
-    },
-    {
-      "id": "35a7742018a78626cd49",
-      "title": "b12677",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12677",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-11-23T23:41:33Z",
-      "summary": "quantize : make local const static for MSVC ( #32902 )",
-      "date_type": "updated"
-    },
-    {
-      "id": "fb48ab0b87f6b3dbe6c8",
-      "title": "b12655",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12655",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-11-23T23:23:55Z",
-      "summary": "cmake: treat kleidiai files as vendored ( #32605 ) cmake: treat kleidiai files as vendored Signed-off-by: Aaron Teo aaron.teo1@ibm.com cmake: use quotes and semicolon separators Signed-off-by: Aaron Teo aaron.teo1@ibm.com Signed-off-by: Aaron Teo aaron.teo1@ibm.com Website: http…",
-      "date_type": "updated"
     },
     {
       "id": "fa9136539de5ecb7ea15",
@@ -3136,17 +3213,6 @@
       "date_type": "published"
     },
     {
-      "id": "94777b35d1e04ab74c4f",
-      "title": "b12672: metal : add NVFP4 support (#32825)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12672",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-11-23T19:02:30Z",
-      "summary": "metal : add NVFP4 support Follow the MXFP4 path: add the UE4M3 scale decode, the NVFP4 dequantizers, a dedicated mat-vec kernel with its MUL_MAT_ID, small-batch and MMA variants, the mul_mm / mul_mm_id and tensor-op variants, and the get_rows and cpy kernels. Enable the type in …",
-      "date_type": "updated"
-    },
-    {
       "id": "609c363594e6686756a7",
       "title": "Oregon and Virginia sue SpaceX over Grok’s porn deepfakes",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1040255/x-grok-ai-deepfakes-oregon-virginia-lawsuit",
@@ -3166,17 +3232,6 @@
       "category": "industry",
       "published_at": "2026-11-23T18:12:22Z",
       "summary": "The public hearing follows bipartisan calls for Huang to testify about the affair with the suspected Chinese spy.",
-      "date_type": "published"
-    },
-    {
-      "id": "eb2701ff66febea27293",
-      "title": "RoboTrack: Point tracking for real-world robotic manipulation",
-      "url": "https://huggingface.co/blog/allenai/robotrack",
-      "source": "Hugging Face Blog",
-      "source_id": "hf-blog",
-      "category": "opensource",
-      "published_at": "2026-11-23T17:20:37Z",
-      "summary": "",
       "date_type": "published"
     },
     {
@@ -3288,17 +3343,6 @@
       "published_at": "2026-11-23T14:43:03Z",
       "summary": "Enterprise customer experience company Sierra, co-founded by former Salesforce co-CEO Bret Taylor, said on Monday that it has raised $1.75 billion in a Series F round.",
       "date_type": "published"
-    },
-    {
-      "id": "371d782b7284ba4a4363",
-      "title": "b12659",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12659",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-11-23T14:29:20Z",
-      "summary": "ggml-openvino: CI fixes, new model support, fixes and improvements. (…",
-      "date_type": "updated"
     },
     {
       "id": "0affd11db18d863015bf",
@@ -3628,50 +3672,6 @@
       "category": "industry",
       "published_at": "2026-11-20T16:34:13Z",
       "summary": "Anthropic mathematician Levent Alpöge claims he has proved the Riemann hypothesis, one of mathematics's most notoriously difficult problems, with the help of Claude, cracking a puzzle that has eluded some of the world's best mathematicians for decades. If verified, it would mark…",
-      "date_type": "published"
-    },
-    {
-      "id": "29c6398dc2aba28f7ebb",
-      "title": "Following the “mathocalypse,” mathematicians consider the future",
-      "url": "https://news.mit.edu/2026/following-mathocalypse-mathematicians-consider-future-1120",
-      "source": "MIT News AI",
-      "source_id": "mit-ai",
-      "category": "industry",
-      "published_at": "2026-11-20T15:20:00Z",
-      "summary": "A panel discussion at MIT explored AI’s implications for mathematical discovery and the people who make it their profession.",
-      "date_type": "published"
-    },
-    {
-      "id": "bbcc1ed9f7950c3b2e2b",
-      "title": "The fallout from Nvidia’s Jensen Huang scandal continues",
-      "url": "https://techcrunch.com/podcast/the-fallout-from-nvidias-jensen-huang-scandal-continues/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-11-20T14:55:44Z",
-      "summary": "In the midst of dealing with the fallout from its ouster of CEO Jensen Huang, Nvidia delivered its latest earnings report this week, with healthy growth and promises that the good times will continue. At the same time, the chipmaker said it will stop selling its H200 chips in Ch…",
-      "date_type": "published"
-    },
-    {
-      "id": "b3a746945a8955db5b25",
-      "title": "The week everything fell apart",
-      "url": "https://www.theverge.com/podcast/1038419/outage-outlook-ground-stop-tech-failure-vergecast",
-      "source": "The Verge AI",
-      "source_id": "the-verge",
-      "category": "industry",
-      "published_at": "2026-11-20T14:06:59Z",
-      "summary": "There was a dayslong Outlook outage. A nationwide ground stop for only the second time in 25 years. Banks seemed to suddenly stop working. Even iCloud couldn't stay up and running. This week, it felt like the technological world simply collapsed. And it felt like this might be t…",
-      "date_type": "published"
-    },
-    {
-      "id": "4d2d20d171989c2fb3d0",
-      "title": "Six AI-powered gadgets that could make your home office smarter",
-      "url": "https://techcrunch.com/2026/11/20/6-ai-powered-gadgets-that-could-make-your-home-office-smarter/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-11-20T14:00:00Z",
-      "summary": "From notetakers to webcams, here are six AI-powered gadgets to upgrade your workspace.",
       "date_type": "published"
     },
     {
@@ -4518,7 +4518,7 @@
       "category": "opensource",
       "url": "https://huggingface.co/blog/feed.xml",
       "ok": true,
-      "count": 29,
+      "count": 28,
       "message": "正常"
     },
     {
@@ -4536,7 +4536,7 @@
       "category": "opensource",
       "url": "https://github.com/huggingface/transformers/releases.atom",
       "ok": true,
-      "count": 6,
+      "count": 5,
       "message": "正常"
     },
     {

@@ -1,11 +1,55 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-11-28T20:58:36Z",
-  "last_success_at": "2026-11-28T20:58:36Z",
+  "last_attempt_at": "2026-11-29T02:09:57Z",
+  "last_success_at": "2026-11-29T02:09:57Z",
   "status": "ok",
   "successful_sources": 17,
   "total_sources": 17,
   "items": [
+    {
+      "id": "0aaac66dce9dd6761b33",
+      "title": "v0.40.20",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0",
+      "source": "GitHub · Ollama",
+      "source_id": "github-ollama",
+      "category": "opensource",
+      "published_at": "2026-11-28T23:06:39Z",
+      "summary": "What's Changed bump llama-server by @pdevine in #19953 Full Changelog : v0.40.19...v0.40.20-rc0",
+      "date_type": "updated"
+    },
+    {
+      "id": "9283b29693285c6191a9",
+      "title": "b12843",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12843",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-11-28T22:35:15Z",
+      "summary": "Honor --chunks when using llama-perplexity with --kl-divergence ( #32257 ) Honour --chunks when using --kl-divergence Fix formatting Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/73549744 macOS/iOS: macOS Apple Silicon (arm64) macOS …",
+      "date_type": "updated"
+    },
+    {
+      "id": "38c5490e3dcb1135e137",
+      "title": "b12842",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12842",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-11-28T22:02:57Z",
+      "summary": "unicode : speed up tokenization ( #33164 ) unicode : speed up tokenization unicode : remove always-true asserts, pass byte_encode explicitly in test unicode : remove always-true asserts, pass byte_encode explicitly in test Website: https://llama.app Attestations: https://github.…",
+      "date_type": "updated"
+    },
+    {
+      "id": "93aeea16dff0f1024992",
+      "title": "b12840",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12840",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-11-28T21:43:29Z",
+      "summary": "metal : keep ADD chain fusion independent of batch size ( #33217 ) The ADD chain fusion packs the addends only when they share a layout and a backend buffer. A bias add and a residual add share a layout only for single-token batches, and live in different buffers, so the packing…",
+      "date_type": "updated"
+    },
     {
       "id": "61ee60a9181a882f7878",
       "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
@@ -213,17 +257,6 @@
       "category": "opensource",
       "published_at": "2026-11-27T21:47:32Z",
       "summary": "What's Changed inkling2: faster short histories, draft proposals and conv snapshots by @dhiltgen in #19881 mlxrunner: compact Engram history buffers by @pdevine in #19913 bump llama-server by @pdevine in #19917 Full Changelog : v0.40.18...v0.40.19-rc0",
-      "date_type": "updated"
-    },
-    {
-      "id": "0aaac66dce9dd6761b33",
-      "title": "v0.40.20-rc0",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0",
-      "source": "GitHub · Ollama",
-      "source_id": "github-ollama",
-      "category": "opensource",
-      "published_at": "2026-11-27T21:06:59Z",
-      "summary": "bump llama-server ( #19953 )",
       "date_type": "updated"
     },
     {
@@ -883,7 +916,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-11-26T13:01:01Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：357",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：367",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2325,7 +2358,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-11-25T04:02:44Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：212",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：217",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2678,7 +2711,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-11-24T16:32:20Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：727",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：739",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2867,7 +2900,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-11-24T08:51:19Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：258",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：290",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2968,39 +3001,6 @@
       "category": "opensource",
       "published_at": "2026-11-24T01:56:56Z",
       "summary": "server: ask exec_shell_command for a short description of the command ( #32894 ) The shell tool's schema gains a required description argument, listed first: a short plain-language line on what the command does. The tool ignores it, as before; clients can show it in place of the…",
-      "date_type": "updated"
-    },
-    {
-      "id": "410111e56cecf65e1657",
-      "title": "v0.40.18-rc0: inkling2: faster Metal decode, prefill and draft rounds (#19843)",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.18-rc0",
-      "source": "GitHub · Ollama",
-      "source_id": "github-ollama",
-      "category": "opensource",
-      "published_at": "2026-11-24T01:35:09Z",
-      "summary": "inkling2: faster Metal decode, prefill and draft rounds Add Inkling-only Metal kernels, each with a stock-graph fallback, gated by GPU generation and size class: short BF16 products, deduplicated NVFP4/MXFP8 expert gathers with fused SwiGLU, fused loop controllers and residual m…",
-      "date_type": "updated"
-    },
-    {
-      "id": "4a2208459a63a7a7535d",
-      "title": "b12658",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12658",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-11-24T00:56:59Z",
-      "summary": "rpc : typed request helpers and a single validation step on the server ( #32651 ) rpc : typed request helpers and a single validation step on the server Client and server share one table (rpc_msg_types) that maps each fixed-size command to its request and response structs. The c…",
-      "date_type": "updated"
-    },
-    {
-      "id": "5f857e56a810ca2364b7",
-      "title": "b12657",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12657",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-11-24T00:42:44Z",
-      "summary": "ggml-cuda : handle zero blocks in few-row MMQ quantization ( #32566 ) Assisted-by: ChatGPT (GPT-6) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/71378179 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI ena…",
       "date_type": "updated"
     },
     {

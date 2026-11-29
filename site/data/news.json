@@ -1,11 +1,22 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-11-29T02:09:57Z",
-  "last_success_at": "2026-11-29T02:09:57Z",
-  "status": "ok",
-  "successful_sources": 17,
+  "last_attempt_at": "2026-11-29T10:31:15Z",
+  "last_success_at": "2026-11-29T10:31:15Z",
+  "status": "partial",
+  "successful_sources": 16,
   "total_sources": 17,
   "items": [
+    {
+      "id": "4dca40abbe33cfb4666f",
+      "title": "b12844",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12844",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-11-29T10:05:57Z",
+      "summary": "gemma4 : fix 12B model size label ( #33275 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/73664455 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux…",
+      "date_type": "updated"
+    },
     {
       "id": "0aaac66dce9dd6761b33",
       "title": "v0.40.20",
@@ -916,7 +927,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-11-26T13:01:01Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：367",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：378",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2358,7 +2369,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-11-25T04:02:44Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：217",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：235",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2711,7 +2722,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-11-24T16:32:20Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：739",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：766",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2822,7 +2833,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-11-24T13:17:11Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：229",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：233",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2900,7 +2911,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-11-24T08:51:19Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：290",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：316",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2990,17 +3001,6 @@
       "category": "opensource",
       "published_at": "2026-11-24T02:18:01Z",
       "summary": "metal : support BF16/F32 src1 for MUL_MAT and MUL_MAT_ID ( #32677 ) llama, metal : support BF16 src1 for MUL_MAT and MUL_MAT_ID Add GGML_PREC_BF16 handling for src1 on the Metal backend when the tensor API is available: MUL_MAT with an F32 src0 stages the A tile as bfloat, and M…",
-      "date_type": "updated"
-    },
-    {
-      "id": "97a6511f1764049cfcb0",
-      "title": "b12667",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12667",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-11-24T01:56:56Z",
-      "summary": "server: ask exec_shell_command for a short description of the command ( #32894 ) The shell tool's schema gains a required description argument, listed first: a short plain-language line on what the command does. The tool ignores it, as before; clients can show it in place of the…",
       "date_type": "updated"
     },
     {
@@ -4427,9 +4427,9 @@
       "name": "Google DeepMind",
       "category": "official",
       "url": "https://deepmind.google/blog/rss.xml",
-      "ok": true,
-      "count": 17,
-      "message": "正常"
+      "ok": false,
+      "count": 0,
+      "message": "not well-formed (invalid token): line 1, column 0"
     },
     {
       "id": "google-ai",
@@ -4527,7 +4527,7 @@
       "category": "opensource",
       "url": "https://github.com/vllm-project/vllm/releases.atom",
       "ok": true,
-      "count": 10,
+      "count": 9,
       "message": "正常"
     },
     {
@@ -4536,7 +4536,7 @@
       "category": "opensource",
       "url": "https://github.com/huggingface/transformers/releases.atom",
       "ok": true,
-      "count": 5,
+      "count": 4,
       "message": "正常"
     },
     {

@@ -1,11 +1,66 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-11-29T10:31:15Z",
-  "last_success_at": "2026-11-29T10:31:15Z",
-  "status": "partial",
-  "successful_sources": 16,
+  "last_attempt_at": "2026-11-29T19:19:59Z",
+  "last_success_at": "2026-11-29T19:19:59Z",
+  "status": "ok",
+  "successful_sources": 17,
   "total_sources": 17,
   "items": [
+    {
+      "id": "8da829c2f020810fab82",
+      "title": "b12849",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12849",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-11-29T18:19:13Z",
+      "summary": "hip: fix CU_CHECK macro shadowing causing infinite loop with VMM ( #33 …",
+      "date_type": "updated"
+    },
+    {
+      "id": "2ee05bae403473ae910d",
+      "title": "b12847",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12847",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-11-29T18:16:20Z",
+      "summary": "models : add MiniCPM5 MoE support ( #32644 ) models: add MiniCPM5 MoE support Assisted-by: Codex (cherry picked from commit 7f63c7e ) docs: clarify MiniCPM5 MoE DSpark startup options Assisted-by: Codex models: preserve MiniCPM5 MoE HF BOS setting convert: use the released MiniC…",
+      "date_type": "updated"
+    },
+    {
+      "id": "b31ceead976d559fd375",
+      "title": "b12846",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12846",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-11-29T17:19:20Z",
+      "summary": "webgpu: speed up prefill for flash_attn ( #33192 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/73738835 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework…",
+      "date_type": "updated"
+    },
+    {
+      "id": "6b99468b971a3e02dec1",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-11-29T15:36:00Z",
+      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "date_type": "published"
+    },
+    {
+      "id": "e637d1ab8634d3b52cf0",
+      "title": "b12845",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12845",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-11-29T13:34:31Z",
+      "summary": "webgpu: apply the weight scale of MUL_MAT and MUL_MAT_ID ( #33266 ) webgpu : apply the weight scale of MUL_MAT and MUL_MAT_ID Since #28898 a MUL_MAT or MUL_MAT_ID that carries a weight scale is rejected by supports_op, so scaled weights (NVFP4 experts, the Q8_0 experts of Gemma …",
+      "date_type": "updated"
+    },
     {
       "id": "4dca40abbe33cfb4666f",
       "title": "b12844",
@@ -927,7 +982,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-11-26T13:01:01Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：378",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：395",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2369,7 +2424,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-11-25T04:02:44Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：235",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：257",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2550,6 +2605,18 @@
       "date_type": "published"
     },
     {
+      "id": "a8987ab7f15a0525d9f7",
+      "title": "新模型：AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF",
+      "url": "https://huggingface.co/AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF",
+      "source": "Hugging Face · Models",
+      "source_id": "hf-models",
+      "category": "opensource",
+      "published_at": "2026-11-24T19:55:14Z",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：217",
+      "item_type": "model",
+      "date_type": "created"
+    },
+    {
       "id": "15de07f0ce6e60833b26",
       "title": "Agentic system personalizes physical controls to help users “DJ their art”",
       "url": "https://news.mit.edu/2026/tangimap-agentic-system-personalizes-physical-controls-help-users-dj-their-art-1124",
@@ -2722,7 +2789,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-11-24T16:32:20Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：766",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：822",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2911,7 +2978,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-11-24T08:51:19Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：316",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：356",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2946,61 +3013,6 @@
       "category": "opensource",
       "published_at": "2026-11-24T07:30:43Z",
       "summary": "metal : use a range-reduced log1p for softplus Use the atanh series for x in [-0.5, 1] and precise::log(1 + x) otherwise. This avoids the cancellation in log(1 + exp(x)) for negative inputs and does not rely on fast-math folding of (1 + e) - 1. Assisted-by: dsh:llama.cpp/ggml-or…",
-      "date_type": "updated"
-    },
-    {
-      "id": "06a5e0898babe8ff1b38",
-      "title": "b12671",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12671",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-11-24T07:06:34Z",
-      "summary": "metal : batch concat rows and copy them in vector chunks ( #32824 ) metal : batch concat rows and copy them in vector chunks The concat kernel copied one element per thread, so wide rows with many rows ran at a fraction of the memory bandwidth. Batch several rows per threadgroup…",
-      "date_type": "updated"
-    },
-    {
-      "id": "b4e0f75f44caa34753ea",
-      "title": "b12670",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12670",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-11-24T06:16:35Z",
-      "summary": "ggml: compact bias on the existing FLASH_ATTN_EXT ( #32740 ) compact bias on the existing FLASH_ATTN_EXT for CUDA, ROCm and Vulkan fixup! compact bias on the existing FLASH_ATTN_EXT for CUDA, ROCm and Vulkan remove the Vulkan support from this PR move the CUDA/HIP and Inkling 2 …",
-      "date_type": "updated"
-    },
-    {
-      "id": "ae836c648768a52366a0",
-      "title": "v0.34.1rc0: [Perf][Qwen4Exp] Add SM100 TP=2 and TP=8 skinny GEMM plans (#69529)",
-      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.1rc0",
-      "source": "GitHub · vLLM",
-      "source_id": "github-vllm",
-      "category": "opensource",
-      "published_at": "2026-11-24T06:01:41Z",
-      "summary": "Signed-off-by: Johnsonms lizhaofu@gmail.com Co-authored-by: vllm-agent claw@inferact.ai",
-      "date_type": "updated"
-    },
-    {
-      "id": "52bc13fa42eb98a3356f",
-      "title": "b12669",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12669",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-11-24T02:43:24Z",
-      "summary": "quantize: add option to automatically choose optimal quant types to reach a file/bpw target size at lowest error ( #15550 ) Refactor pareto optimise and convexify Refactor lagrange_penalty() Refactor quantisation checks into its own function Exit loop if no better solution found…",
-      "date_type": "updated"
-    },
-    {
-      "id": "24342411095f0402a519",
-      "title": "b12668",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12668",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-11-24T02:18:01Z",
-      "summary": "metal : support BF16/F32 src1 for MUL_MAT and MUL_MAT_ID ( #32677 ) llama, metal : support BF16 src1 for MUL_MAT and MUL_MAT_ID Add GGML_PREC_BF16 handling for src1 on the Metal backend when the tensor API is available: MUL_MAT with an F32 src0 stages the A tile as bfloat, and M…",
       "date_type": "updated"
     },
     {
@@ -3661,17 +3673,6 @@
       "category": "industry",
       "published_at": "2026-11-20T17:40:01Z",
       "summary": "Lenders don't want SpaceX shooting their collateral into orbit. What does that mean for space data centers writ large?",
-      "date_type": "published"
-    },
-    {
-      "id": "675650dffca0c9d45983",
-      "title": "Anthropic mathematician claims to have solved prestigious Millennium Prize problem with Claude",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1010051/anthropic-riemann-hypothesis-millennium-prize-problem",
-      "source": "The Verge AI",
-      "source_id": "the-verge",
-      "category": "industry",
-      "published_at": "2026-11-20T16:34:13Z",
-      "summary": "Anthropic mathematician Levent Alpöge claims he has proved the Riemann hypothesis, one of mathematics's most notoriously difficult problems, with the help of Claude, cracking a puzzle that has eluded some of the world's best mathematicians for decades. If verified, it would mark…",
       "date_type": "published"
     },
     {
@@ -4427,9 +4428,9 @@
       "name": "Google DeepMind",
       "category": "official",
       "url": "https://deepmind.google/blog/rss.xml",
-      "ok": false,
-      "count": 0,
-      "message": "not well-formed (invalid token): line 1, column 0"
+      "ok": true,
+      "count": 16,
+      "message": "正常"
     },
     {
       "id": "google-ai",
@@ -4446,7 +4447,7 @@
       "category": "official",
       "url": "https://mistral.ai/news/rss",
       "ok": true,
-      "count": 5,
+      "count": 4,
       "message": "正常"
     },
     {
@@ -4482,7 +4483,7 @@
       "category": "industry",
       "url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
       "ok": true,
-      "count": 27,
+      "count": 26,
       "message": "正常"
     },
     {

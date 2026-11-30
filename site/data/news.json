@@ -1,11 +1,88 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-11-29T19:19:59Z",
-  "last_success_at": "2026-11-29T19:19:59Z",
-  "status": "ok",
-  "successful_sources": 17,
+  "last_attempt_at": "2026-11-30T01:57:32Z",
+  "last_success_at": "2026-11-30T01:57:32Z",
+  "status": "partial",
+  "successful_sources": 16,
   "total_sources": 17,
   "items": [
+    {
+      "id": "debc47dd447371794f4d",
+      "title": "b12855: server : include timings in Anthropic /v1/messages responses (#30244)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12855",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-11-30T01:31:01Z",
+      "summary": "Add the timings object to the non-streaming response and to the final message_delta event of the stream, as the OpenAI chat and Responses paths already do. Clients such as llama-swap read prompt and generation speed from it and otherwise report -1 for /v1/messages requests. Upda…",
+      "date_type": "updated"
+    },
+    {
+      "id": "1d1b862fb23882b74a08",
+      "title": "b12854",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12854",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-11-30T01:04:47Z",
+      "summary": "common : share the kv arg parser with llama-bench ( #32831 ) Assisted-by: Codex Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/73831536 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macO…",
+      "date_type": "updated"
+    },
+    {
+      "id": "798bc96a95b5a75b8ca3",
+      "title": "b12853",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12853",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-11-30T00:24:57Z",
+      "summary": "server : pass in --json-schema to chat parsing ( #31862 ) server : apply --json-schema through the chat template server : update comment cont : move field Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/73822449 macOS/iOS: macOS Apple …",
+      "date_type": "updated"
+    },
+    {
+      "id": "ffac40122d237e785f12",
+      "title": "b12852",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12852",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-11-30T00:04:43Z",
+      "summary": "ggml-cuda: Add GCN HIP sparse fattn ( #30370 ) Assisted-by: ChatGPT Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/73817435 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64…",
+      "date_type": "updated"
+    },
+    {
+      "id": "ae1e2b094076044ef85e",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-11-29T21:54:57Z",
+      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+      "date_type": "published"
+    },
+    {
+      "id": "512e6210ed674ab4cd62",
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "source": "The Verge AI",
+      "source_id": "the-verge",
+      "category": "industry",
+      "published_at": "2026-11-29T21:43:48Z",
+      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different Ho…",
+      "date_type": "published"
+    },
+    {
+      "id": "112d25bcea387f34c2a0",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-11-29T21:29:31Z",
+      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "date_type": "published"
+    },
     {
       "id": "8da829c2f020810fab82",
       "title": "b12849",
@@ -13,8 +90,19 @@
       "source": "GitHub · llama.cpp",
       "source_id": "github-llamacpp",
       "category": "opensource",
-      "published_at": "2026-11-29T18:19:13Z",
-      "summary": "hip: fix CU_CHECK macro shadowing causing infinite loop with VMM ( #33 …",
+      "published_at": "2026-11-29T21:11:37Z",
+      "summary": "hip: fix CU_CHECK macro shadowing causing infinite loop with VMM ( #33227 ) hip: fix CU_CHECK macro shadowing causing infinite loop with VMM hip: fix CU_CHECK macro to prevent infinite loop Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestatio…",
+      "date_type": "updated"
+    },
+    {
+      "id": "f655b64b697575e1f1fc",
+      "title": "b12851: mtmd: fix qwen3omni deepstack allow audio and video (#33041)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12851",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-11-29T18:54:32Z",
+      "summary": "fix: qwen3omni deepstack allow audio and video fix: mmproj audio broken/zero-width audio gets its own error line",
       "date_type": "updated"
     },
     {
@@ -854,6 +942,18 @@
       "date_type": "published"
     },
     {
+      "id": "d7764ab77c9e7c8b795e",
+      "title": "新模型：ai-sage/GigaAM-v4",
+      "url": "https://huggingface.co/ai-sage/GigaAM-v4",
+      "source": "Hugging Face · Models",
+      "source_id": "hf-models",
+      "category": "opensource",
+      "published_at": "2026-11-26T23:28:13Z",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：92",
+      "item_type": "model",
+      "date_type": "created"
+    },
+    {
       "id": "9678616b2c6da3dc30f0",
       "title": "b12800",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12800",
@@ -982,7 +1082,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-11-26T13:01:01Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：395",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：429",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2424,7 +2524,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-11-25T04:02:44Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：257",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：289",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2612,7 +2712,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-11-24T19:55:14Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：217",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：242",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2789,7 +2889,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-11-24T16:32:20Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：822",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：869",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2900,20 +3000,9 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-11-24T13:17:11Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：233",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：256",
       "item_type": "model",
       "date_type": "created"
-    },
-    {
-      "id": "31d7877117f1d6dcd7c1",
-      "title": "b12699: server : retry prompt cache restore after clearing idle slots (#30997)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12699",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-11-24T13:13:59Z",
-      "summary": "With a unified KV cache, a RAM-cached prompt can fail to restore because another idle slot still holds the cells it needs. Save and clear the other idle slots and retry the restore once in update_prompt_cache(). Builds on #32828 , which keeps the cache entry intact when a restor…",
-      "date_type": "updated"
     },
     {
       "id": "10ef75306f1db512480f",
@@ -2958,62 +3047,6 @@
       "published_at": "2026-11-24T11:00:00Z",
       "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
       "date_type": "published"
-    },
-    {
-      "id": "0af7158376dbf2f78a80",
-      "title": "b12675",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12675",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-11-24T10:00:15Z",
-      "summary": "server : preserve a prompt-cache entry until restores succeed ( #32828 ) Assisted-by: Codex Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/71542828 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) D…",
-      "date_type": "updated"
-    },
-    {
-      "id": "681a2d77f0b8e136db49",
-      "title": "新模型：kandinskylab/Kandinsky-ImageSR-2.0",
-      "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
-      "source": "Hugging Face · Models",
-      "source_id": "hf-models",
-      "category": "opensource",
-      "published_at": "2026-11-24T08:51:19Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：356",
-      "item_type": "model",
-      "date_type": "created"
-    },
-    {
-      "id": "acd761c740c5ce014c75",
-      "title": "b12674",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12674",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-11-24T08:30:17Z",
-      "summary": "opencl: fetch the Adreno binary kernel library at configure time for Windows on Snapdragon ( #31759 ) opencl: fetch the Adreno binary kernel library at configure time Make GGML_OPENCL_USE_ADRENO_BIN_KERNELS an option, default ON, and add GGML_OPENCL_ADRENO_BIN_KERNELS_FETCH, def…",
-      "date_type": "updated"
-    },
-    {
-      "id": "dbf3279a2f3448f95b8e",
-      "title": "v0.40.18",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.18",
-      "source": "GitHub · Ollama",
-      "source_id": "github-ollama",
-      "category": "opensource",
-      "published_at": "2026-11-24T08:27:44Z",
-      "summary": "What's Changed mlx: fuse Inkling residual mixing on Metal by @dhiltgen in #19808 mlxrunner: share tensor helpers and model setup across architectures by @jaingaurav in #19805 llama.cpp: version bump b12651 + remove jetpack5 support by @pdevine in #19865 inkling2: faster Metal de…",
-      "date_type": "updated"
-    },
-    {
-      "id": "e5187acd34264c8abcb6",
-      "title": "b12682: ggml : use a range-reduced log1p for softplus (#32655)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12682",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-11-24T07:30:43Z",
-      "summary": "metal : use a range-reduced log1p for softplus Use the atanh series for x in [-0.5, 1] and precise::log(1 + x) otherwise. This avoids the cancellation in log(1 + exp(x)) for negative inputs and does not rely on fast-math folding of (1 + e) - 1. Assisted-by: dsh:llama.cpp/ggml-or…",
-      "date_type": "updated"
     },
     {
       "id": "7e14b56be67443085907",
@@ -3640,39 +3673,6 @@
       "category": "industry",
       "published_at": "2026-11-20T19:53:41Z",
       "summary": "Spotify founder Daniel Ek is backing Europa Fusion, a fusion power startup founded by an AI researcher. Here's what the startup is building.",
-      "date_type": "published"
-    },
-    {
-      "id": "81e856d23e6ca9408619",
-      "title": "AI claimed a solution to the 167-year-old Riemann hypothesis — and a human did, too",
-      "url": "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-11-20T19:32:08Z",
-      "summary": "Mathematicians are having their minds blown by the latest AI-driven result — and there's a competing human solution, too.",
-      "date_type": "published"
-    },
-    {
-      "id": "3afdf5a7b1a6fd8a2421",
-      "title": "Trump threatens ‘tremendous tax’ for moving AI data centers outside the US",
-      "url": "https://www.theverge.com/policy/1038892/trump-foreign-data-centers-tax",
-      "source": "The Verge AI",
-      "source_id": "the-verge",
-      "category": "industry",
-      "published_at": "2026-11-20T18:50:19Z",
-      "summary": "President Donald Trump promised to put a \"tremendous tax\" on companies that build data centers outside of the US, even as states and cities around the country are placing restrictions on new applications to build them. \"We're not going to allow our companies to build data center…",
-      "date_type": "published"
-    },
-    {
-      "id": "fc059eec5b023eb85950",
-      "title": "Chips can survive the space environment — can their financing?",
-      "url": "https://techcrunch.com/2026/11/20/chips-can-survive-the-space-environment-can-their-financing/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-11-20T17:40:01Z",
-      "summary": "Lenders don't want SpaceX shooting their collateral into orbit. What does that mean for space data centers writ large?",
       "date_type": "published"
     },
     {
@@ -4428,9 +4428,9 @@
       "name": "Google DeepMind",
       "category": "official",
       "url": "https://deepmind.google/blog/rss.xml",
-      "ok": true,
-      "count": 16,
-      "message": "正常"
+      "ok": false,
+      "count": 0,
+      "message": "not well-formed (invalid token): line 1, column 0"
     },
     {
       "id": "google-ai",
@@ -4483,7 +4483,7 @@
       "category": "industry",
       "url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
       "ok": true,
-      "count": 26,
+      "count": 25,
       "message": "正常"
     },
     {

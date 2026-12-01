@@ -1,11 +1,462 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-11-30T11:43:22Z",
-  "last_success_at": "2026-11-30T11:43:22Z",
+  "last_attempt_at": "2026-12-01T02:19:44Z",
+  "last_success_at": "2026-12-01T02:19:44Z",
   "status": "partial",
   "successful_sources": 16,
   "total_sources": 17,
   "items": [
+    {
+      "id": "eb359fc9ba37a273fe72",
+      "title": "b12886",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12886",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-11-30T23:50:42Z",
+      "summary": "unicode : fix \\p{Lu} and \\p{Ll} ( #33403 )",
+      "date_type": "updated"
+    },
+    {
+      "id": "f423a27a686702ce1f76",
+      "title": "b12885",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12885",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-11-30T23:27:09Z",
+      "summary": "server : fix build ( #33410 )",
+      "date_type": "updated"
+    },
+    {
+      "id": "8c0f0380fae13f4b4471",
+      "title": "Anthropic says its AI hasn’t broken current encryption standards",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "source": "The Verge AI",
+      "source_id": "the-verge",
+      "category": "industry",
+      "published_at": "2026-11-30T23:06:28Z",
+      "summary": "Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: \"Cryptography Incident Review Group,\" followed by a link to a bare-bones website. The site listed \"a group of cryptographers\" from institutions like Stanford, MIT…",
+      "date_type": "published"
+    },
+    {
+      "id": "08ced478e87a77cedbee",
+      "title": "b12884: llama : allow prism.hadamard folded weights for LFM3 (#33387)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12884",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-11-30T22:58:38Z",
+      "summary": "llama : allow prism.hadamard folded weights for LFM3 Add LLM_ARCH_LFM3 to the architectures that may load Hadamard-folded weights, and accept the LFM3 short-convolution projections (shortconv.in_proj, shortconv.out_proj) as foldable. Both are built through build_lora_mm in lfm-b…",
+      "date_type": "updated"
+    },
+    {
+      "id": "c9a403a9077444e4bc91",
+      "title": "b12883: opencl: support scaled mm (#33240)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12883",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-11-30T22:39:33Z",
+      "summary": "opencl: support scaled mm Assisted-by: Codex opencl: optimized a bit using grid strided kernel",
+      "date_type": "updated"
+    },
+    {
+      "id": "c9c73bfea33d2e9f6b3f",
+      "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+      "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+      "source": "Ars Technica AI",
+      "source_id": "ars-technica",
+      "category": "industry",
+      "published_at": "2026-11-30T22:19:21Z",
+      "summary": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
+      "date_type": "published"
+    },
+    {
+      "id": "10d2162787d225ebcdd5",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "source": "Hugging Face Blog",
+      "source_id": "hf-blog",
+      "category": "opensource",
+      "published_at": "2026-11-30T22:15:02Z",
+      "summary": "",
+      "date_type": "published"
+    },
+    {
+      "id": "b45ad0d96d1b17174bed",
+      "title": "China’s new export rules may block US access to robotics hardware",
+      "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+      "source": "Ars Technica AI",
+      "source_id": "ars-technica",
+      "category": "industry",
+      "published_at": "2026-11-30T22:07:30Z",
+      "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
+      "date_type": "published"
+    },
+    {
+      "id": "d8378069e669a72063b3",
+      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+      "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-11-30T21:17:40Z",
+      "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+      "date_type": "published"
+    },
+    {
+      "id": "b38afe7441a14290bdf7",
+      "title": "At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”",
+      "url": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130",
+      "source": "MIT News AI",
+      "source_id": "mit-ai",
+      "category": "industry",
+      "published_at": "2026-11-30T21:00:00Z",
+      "summary": "The U.S. under secretary for science spoke at the 2026 Nano Summit about the Genesis mission, AI acceleration, and the future of education.",
+      "date_type": "published"
+    },
+    {
+      "id": "3578a798db8b95c8b343",
+      "title": "The College Board says SAT test taker data was breached with help from AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+      "source": "The Verge AI",
+      "source_id": "the-verge",
+      "category": "industry",
+      "published_at": "2026-11-30T20:32:52Z",
+      "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"s…",
+      "date_type": "published"
+    },
+    {
+      "id": "3fc96c6e4bc98cc81d64",
+      "title": "Amazon takes another shot at productivity software, this time with AI agents",
+      "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+      "source": "Ars Technica AI",
+      "source_id": "ars-technica",
+      "category": "industry",
+      "published_at": "2026-11-30T20:13:36Z",
+      "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+      "date_type": "published"
+    },
+    {
+      "id": "0036f12a16a40866f160",
+      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-11-30T20:09:28Z",
+      "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+      "date_type": "published"
+    },
+    {
+      "id": "a16376fdc2dab780459a",
+      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "source": "The Verge AI",
+      "source_id": "the-verge",
+      "category": "industry",
+      "published_at": "2026-11-30T19:14:07Z",
+      "summary": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of h…",
+      "date_type": "published"
+    },
+    {
+      "id": "e011a20262df1a432955",
+      "title": "b12881: vulkan: add fp8 and scaled matmul support (#29791)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12881",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-11-30T18:22:22Z",
+      "summary": "vulkan: add fp8 and scaled matmul support remove supports_op rejection, reject unaligned src, fix get_rows issue add f8 copy pipelines fix test issue handle strided scale-views fixes after review use get_rows, not quant, use fastdiv for scaling shader fix test issue fix missing …",
+      "date_type": "updated"
+    },
+    {
+      "id": "ee12b196010d258b529d",
+      "title": "b12880: jinja : use python semantics for the modulo operator (#33336)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12880",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-11-30T18:15:12Z",
+      "summary": "Assisted-by: Claude",
+      "date_type": "updated"
+    },
+    {
+      "id": "fdea6a1c0e59a3c40b48",
+      "title": "b12879: llama: Fix the Clef-Flash model loading crash on arm cpus (#32962)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12879",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-11-30T18:09:20Z",
+      "summary": "fix crash while loading clef model on arm cpu Add has_lm_head() judgement in qwen35 for clef models add comment for LLM_TENSOR_OUTPUT_LEXICAL tensor type Update src/llama-arch.cpp Co-authored-by: Xuan-Son Nguyen thichthat@gmail.com",
+      "date_type": "updated"
+    },
+    {
+      "id": "e04182acbd0e86ab4057",
+      "title": "b12878",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12878",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-11-30T17:32:15Z",
+      "summary": "CUDA: one thread per row for soft_max and sum_rows on short rows ( #33 …",
+      "date_type": "updated"
+    },
+    {
+      "id": "86a440ff410756a139d0",
+      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+      "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+      "source": "Ars Technica AI",
+      "source_id": "ars-technica",
+      "category": "industry",
+      "published_at": "2026-11-30T17:22:08Z",
+      "summary": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
+      "date_type": "published"
+    },
+    {
+      "id": "4fa80021a48c66145771",
+      "title": "How agents are reshaping software engineering",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "source": "Google AI",
+      "source_id": "google-ai",
+      "category": "official",
+      "published_at": "2026-11-30T17:00:00Z",
+      "summary": "",
+      "date_type": "published"
+    },
+    {
+      "id": "b991b765853a170dcca2",
+      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-11-30T17:00:00Z",
+      "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
+      "date_type": "published"
+    },
+    {
+      "id": "60eb46be189f059d6132",
+      "title": "Google backtracks on controversial AI training policy",
+      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-11-30T16:44:41Z",
+      "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
+      "date_type": "published"
+    },
+    {
+      "id": "b0781d4fb6cfd1395c8e",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "source": "Hugging Face Blog",
+      "source_id": "hf-blog",
+      "category": "opensource",
+      "published_at": "2026-11-30T16:17:39Z",
+      "summary": "",
+      "date_type": "published"
+    },
+    {
+      "id": "3d3404cbac263a43d237",
+      "title": "b12877: ggml : add HRX backend (experimental, TinyStories-15M) (#32700)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12877",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-11-30T16:16:32Z",
+      "summary": "ggml : add HRX backend (experimental, TinyStories-15M) New ggml backend for AMD GPUs using the HRX runtime. Kernels are written in Loom and JIT-compiled at first use. Ops are dispatched one node at a time; shapes and strides are passed as launch scalars. This version has only th…",
+      "date_type": "updated"
+    },
+    {
+      "id": "54c0abd8cb0068271153",
+      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-11-30T16:15:45Z",
+      "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
+      "date_type": "published"
+    },
+    {
+      "id": "03f5a2031dd52d2c1d87",
+      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-11-30T15:59:45Z",
+      "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
+      "date_type": "published"
+    },
+    {
+      "id": "8c4623b15ddfa23aa269",
+      "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
+      "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-11-30T15:45:19Z",
+      "summary": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
+      "date_type": "published"
+    },
+    {
+      "id": "94a4709532ba6ba7dcba",
+      "title": "b12873: gguf: reject keys and tensor names containing NUL bytes (#33355)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12873",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-11-30T15:30:43Z",
+      "summary": "gguf: reject keys and tensor names containing NUL bytes Keys and tensor names are compared as full strings when checking for duplicates, but looked up as C strings by gguf_find_key and ggml_set_name. A key such as tokenizer.chat_template0x therefore shadows the real key for llam…",
+      "date_type": "updated"
+    },
+    {
+      "id": "b4044ef81a9ea897e202",
+      "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+      "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+      "source": "The Verge AI",
+      "source_id": "the-verge",
+      "category": "industry",
+      "published_at": "2026-11-30T15:15:41Z",
+      "summary": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Sir…",
+      "date_type": "published"
+    },
+    {
+      "id": "e84826799faf6e6f5d49",
+      "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+      "source": "The Verge AI",
+      "source_id": "the-verge",
+      "category": "industry",
+      "published_at": "2026-11-30T15:10:04Z",
+      "summary": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed…",
+      "date_type": "published"
+    },
+    {
+      "id": "d8ce1ccdf4ac4fcbf88f",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "source": "Hugging Face Blog",
+      "source_id": "hf-blog",
+      "category": "opensource",
+      "published_at": "2026-11-30T15:10:01Z",
+      "summary": "",
+      "date_type": "published"
+    },
+    {
+      "id": "fa8f94516a7e5965c471",
+      "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-11-30T15:05:53Z",
+      "summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
+      "date_type": "published"
+    },
+    {
+      "id": "d56ac25a47498a790203",
+      "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+      "source": "The Verge AI",
+      "source_id": "the-verge",
+      "category": "industry",
+      "published_at": "2026-11-30T15:03:11Z",
+      "summary": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer,…",
+      "date_type": "published"
+    },
+    {
+      "id": "a5b261eb143af56bd648",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "source": "Google AI",
+      "source_id": "google-ai",
+      "category": "official",
+      "published_at": "2026-11-30T15:00:00Z",
+      "summary": "",
+      "date_type": "published"
+    },
+    {
+      "id": "4c348f00339ee95b74b0",
+      "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+      "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
+      "source": "Ars Technica AI",
+      "source_id": "ars-technica",
+      "category": "industry",
+      "published_at": "2026-11-30T14:40:03Z",
+      "summary": "The former AI partners are trading accusations as they prepare to compete in hardware.",
+      "date_type": "published"
+    },
+    {
+      "id": "5b43472e4ef28bd1dec5",
+      "title": "This startup uses AI to predict building and bridge collapses from space",
+      "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-11-30T14:23:06Z",
+      "summary": "Caelus Space uses AI and satellite images to detect tiny structural shifts.",
+      "date_type": "published"
+    },
+    {
+      "id": "47b335b0ec6b5a994f75",
+      "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+      "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-11-30T14:11:43Z",
+      "summary": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
+      "date_type": "published"
+    },
+    {
+      "id": "08fba4038b5b168c1126",
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "source": "Hugging Face Blog",
+      "source_id": "hf-blog",
+      "category": "opensource",
+      "published_at": "2026-11-30T13:56:10Z",
+      "summary": "",
+      "date_type": "published"
+    },
+    {
+      "id": "6855631a00d3def1ffe7",
+      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-11-30T13:47:50Z",
+      "summary": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
+      "date_type": "published"
+    },
+    {
+      "id": "137e9670a5492dbfd88e",
+      "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+      "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+      "source": "The Verge AI",
+      "source_id": "the-verge",
+      "category": "industry",
+      "published_at": "2026-11-30T13:14:30Z",
+      "summary": "Amazon has introduced a new suite of office apps for documents, spreadsheets, and slideshows in its latest effort to challenge Microsoft 365 and Google Workspace. The Quick Docs, Quick Sheets, and Quick Slides tools announced by Amazon Web Services (AWS) on Monday are specifical…",
+      "date_type": "published"
+    },
+    {
+      "id": "09bd3b0c4b550536a57e",
+      "title": "Introducing Mistral Multimodal Embed",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "source": "Mistral AI",
+      "source_id": "mistral",
+      "category": "official",
+      "published_at": "2026-11-30T12:00:18Z",
+      "summary": "Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment.",
+      "date_type": "published"
+    },
     {
       "id": "f3e8694da0986bb0a49c",
       "title": "b12859",
@@ -38,6 +489,17 @@
       "published_at": "2026-11-30T08:30:53Z",
       "summary": "sycl: convert f32 to f8_e4m3 without frexpf in device code ( #33035 ) Co-authored-by: cwriter cwriter@localhost Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/73952209 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64,…",
       "date_type": "updated"
+    },
+    {
+      "id": "c342853d324ffd162b14",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "source": "OpenAI",
+      "source_id": "openai",
+      "category": "official",
+      "published_at": "2026-11-30T08:00:00Z",
+      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "date_type": "published"
     },
     {
       "id": "49de58cadf62454957b5",
@@ -1107,6 +1569,28 @@
       "date_type": "updated"
     },
     {
+      "id": "ed36a6f663ddfbb00cf6",
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "source": "OpenAI",
+      "source_id": "openai",
+      "category": "official",
+      "published_at": "2026-11-30T00:00:00Z",
+      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "date_type": "published"
+    },
+    {
+      "id": "a435f3dde9cf1dba2e55",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "source": "OpenAI",
+      "source_id": "openai",
+      "category": "official",
+      "published_at": "2026-11-30T00:00:00Z",
+      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+      "date_type": "published"
+    },
+    {
       "id": "ae1e2b094076044ef85e",
       "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
       "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
@@ -1490,6 +1974,18 @@
       "published_at": "2026-11-27T19:28:53Z",
       "summary": "ui: show only the mention label in generated conversation titles ( #33 …",
       "date_type": "updated"
+    },
+    {
+      "id": "25d5c884d31d8d07b40a",
+      "title": "新模型：sliderforthewin/Looped-Qwen3.8-27B",
+      "url": "https://huggingface.co/sliderforthewin/Looped-Qwen3.8-27B",
+      "source": "Hugging Face · Models",
+      "source_id": "hf-models",
+      "category": "opensource",
+      "published_at": "2026-11-27T19:12:45Z",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：94",
+      "item_type": "model",
+      "date_type": "created"
     },
     {
       "id": "ac1e92b2adbd876df9d6",
@@ -1962,7 +2458,7 @@
       "source_id": "techcrunch",
       "category": "industry",
       "published_at": "2026-11-26T20:03:54Z",
-      "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
+      "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand, and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
       "date_type": "published"
     },
     {
@@ -2028,7 +2524,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-11-26T13:01:01Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：437",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：488",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2583,95 +3079,6 @@
       "date_type": "updated"
     },
     {
-      "id": "9cc617c714e654a85b35",
-      "title": "新模型：inclusionAI/Ming-Image-0.2-Design",
-      "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
-      "source": "Hugging Face · Models",
-      "source_id": "hf-models",
-      "category": "opensource",
-      "published_at": "2026-11-25T04:02:44Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：303",
-      "item_type": "model",
-      "date_type": "created"
-    },
-    {
-      "id": "3cdf86ca50c5067ebeff",
-      "title": "b12709",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12709",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-11-25T03:55:23Z",
-      "summary": "ggml-cpu: add SVE-optimized q5_0 and q5_1 dot-product kernels ( #30867 ) Merged PR 5925: SVE suooprt for ggml_vec_dot_q5_0_q8_0, ggml_vec_dot_q5_1_q8_1 SVE suooprt for ggml_vec_dot_q5_0_q8_0, ggml_vec_dot_q5_1_q8_1 perf(arm): optimize q5_0 q8_0 dot products with SVE Load high-bi…",
-      "date_type": "updated"
-    },
-    {
-      "id": "af5962719efb9e31476e",
-      "title": "b12708",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12708",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-11-25T03:40:38Z",
-      "summary": "server : include MCP image and audio data in tool results ( #32064 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/71959162 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x6…",
-      "date_type": "updated"
-    },
-    {
-      "id": "16b93766d182b11a1412",
-      "title": "b12707",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12707",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-11-25T03:26:34Z",
-      "summary": "context : prevent excessive CPU polling without OpenMP ( #32378 ) common : prevent polling while GPU computes (on Metal or without OpenMP) use AudioWorkIntervalCreate to keep the thread on P-cores Revert \"use AudioWorkIntervalCreate to keep the thread on P-cores\" This reverts co…",
-      "date_type": "updated"
-    },
-    {
-      "id": "3468643a107d2bbce953",
-      "title": "b12706",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12706",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-11-25T03:10:45Z",
-      "summary": "metal : reserve the top-k scratch only for short rows ( #32942 ) The bitonic top-k path is only faster for short rows. On M5 and M2 Ultra it wins up to 128 columns; above that the radix path is faster. Use the radix path for ncols > 128. The radix path selects in place and needs…",
-      "date_type": "updated"
-    },
-    {
-      "id": "95dc328516e74c2adbd7",
-      "title": "b12704",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12704",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-11-25T02:56:59Z",
-      "summary": "vulkan: add chunked GDN replay support ( #32721 ) vulkan: add replay support to chunked GDN shaders use atomicStore instead of atomicExchange for readability Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/71947063 macOS/iOS: macOS App…",
-      "date_type": "updated"
-    },
-    {
-      "id": "36e36ed46fb5ab67f61e",
-      "title": "b12703",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12703",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-11-25T02:46:45Z",
-      "summary": "cuda : fuse RMS_NORM + MUL + MROPE/IMROPE and tune block size ( #32500 ) cuda : support MROPE/IMROPE and tune block size in rms_norm_mul_rope cuda : use 64 threads for multi-token ncols <= 256 in rms_norm_mul_rope Assisted-by: Antigravity Website: https://llama.app Attestations:…",
-      "date_type": "updated"
-    },
-    {
-      "id": "d564abb2e4db107b98e0",
-      "title": "b12701",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12701",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-11-25T02:27:40Z",
-      "summary": "model : Inkling 2 Mini mix() weighted sum with the scores as src0 ( #32855 ) model : Inkling 2 Mini mix() weighted sum with the scores as src0 The weighted sum over the depth states has K = # of states so the old operand order ran one small mat-vec per token. Putting scores firs…",
-      "date_type": "updated"
-    },
-    {
       "id": "11304642d4ef0ee9b560",
       "title": "Yale’s Sonnenfeld: Nvidia is a ‘detriment’ to US industrial might — not a champion",
       "url": "https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion/",
@@ -2680,17 +3087,6 @@
       "category": "industry",
       "published_at": "2026-11-25T00:12:02Z",
       "summary": "Yale's Jeffrey Sonnenfeld warns that what the market cheered Monday, Jensen Huang's White House–backed return as Nvidia's CEO and board member, could prove a giant mistake, exposing the directors to \"historic\" personal liability from a growing pile of lawsuits and raising the qu…",
-      "date_type": "published"
-    },
-    {
-      "id": "df3be113c8aed13fbadf",
-      "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
-      "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-      "source": "Hugging Face Blog",
-      "source_id": "hf-blog",
-      "category": "opensource",
-      "published_at": "2026-11-25T00:00:00Z",
-      "summary": "",
       "date_type": "published"
     },
     {
@@ -2771,18 +3167,6 @@
       "date_type": "published"
     },
     {
-      "id": "a8987ab7f15a0525d9f7",
-      "title": "新模型：AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF",
-      "url": "https://huggingface.co/AtomicChat/Ternary-Bonsai-2.5-27B-Uncensored-GGUF",
-      "source": "Hugging Face · Models",
-      "source_id": "hf-models",
-      "category": "opensource",
-      "published_at": "2026-11-24T19:55:14Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：246",
-      "item_type": "model",
-      "date_type": "created"
-    },
-    {
       "id": "15de07f0ce6e60833b26",
       "title": "Agentic system personalizes physical controls to help users “DJ their art”",
       "url": "https://news.mit.edu/2026/tangimap-agentic-system-personalizes-physical-controls-help-users-dj-their-art-1124",
@@ -2792,17 +3176,6 @@
       "published_at": "2026-11-24T19:30:00Z",
       "summary": "“TangiMap” uses an AI agent to reprogram how buttons, knobs, and sliders are used, helping users do things like edit photos and perform music in a more dynamic, tactile way.",
       "date_type": "published"
-    },
-    {
-      "id": "f9d627d3683ee803b633",
-      "title": "b12681",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12681",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-11-24T19:15:56Z",
-      "summary": "vulkan: support state size 96 in ssm_scan ( #32162 ) vulkan: support state size 96 in ssm_scan Assisted-by: Claude Code vulkan: specialize ssm_scan state size Assisted-by: Codex vulkan: clarify ssm_scan constant names Assisted-by: Codex Website: https://llama.app Attestations: h…",
-      "date_type": "updated"
     },
     {
       "id": "949a815f425dc11c130e",
@@ -2816,28 +3189,6 @@
       "date_type": "published"
     },
     {
-      "id": "3a1429276f451c10cdaf",
-      "title": "b12717",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12717",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-11-24T18:47:34Z",
-      "summary": "ggml : fix SpacemiT flash attention null mask, ALiBi and softcap ( #32 …",
-      "date_type": "updated"
-    },
-    {
-      "id": "e7b83b5d3e40bc022f47",
-      "title": "b12680",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12680",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-11-24T18:46:03Z",
-      "summary": "opencl: fix GDN QK offsets ( #32747 ) Assisted-by: Codex Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/71765735 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFra…",
-      "date_type": "updated"
-    },
-    {
       "id": "b68502d162ee9e06f7de",
       "title": "Anthropic shares fall below IPO price, a worrying sign for AI startups",
       "url": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/",
@@ -2849,17 +3200,6 @@
       "date_type": "published"
     },
     {
-      "id": "c721d869f97e26980033",
-      "title": "b12679",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12679",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-11-24T18:28:24Z",
-      "summary": "opencl: add c8 q6_k coopk GEMM for up to n=8 spec verify ( #32909 ) Assisted-by: Codex Co-authored-by: Hongqiang Wang wangh@qti.qualcomm.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/71759211 macOS/iOS: macOS Apple Silicon (arm64…",
-      "date_type": "updated"
-    },
-    {
       "id": "ee49075fab924212ef40",
       "title": "David Fincher is being dragged for suspected use of AI in his latest film",
       "url": "https://www.theverge.com/entertainment/1041417/david-fincher-netflix-cliff-booth-ai-interpositive",
@@ -2869,17 +3209,6 @@
       "published_at": "2026-11-24T18:15:00Z",
       "summary": "Though David Fincher's fans had been eagerly anticipating The Further Mis-Adventures of Cliff Booth, early screenings of the Once Upon a Time in Hollywood sequel starring Brad Pitt have raised questions about whether generative AI was used in the film. People have claimed that t…",
       "date_type": "published"
-    },
-    {
-      "id": "9458878613dc3d17718f",
-      "title": "b12678",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12678",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-11-24T18:11:54Z",
-      "summary": "fix editor config in master ( #32914 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/71752017 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubun…",
-      "date_type": "updated"
     },
     {
       "id": "a15f266d5fa6e5a5fe67",
@@ -3069,17 +3398,6 @@
       "date_type": "published"
     },
     {
-      "id": "89a905d5eae9fa3ef5a8",
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "url": "https://openai.com/business/customer-stories/ifood",
-      "source": "OpenAI",
-      "source_id": "openai",
-      "category": "official",
-      "published_at": "2026-11-24T00:00:00Z",
-      "summary": "",
-      "date_type": "published"
-    },
-    {
       "id": "a3c9028eefd69cfd15ff",
       "title": "Clay helps sales teams win with Codex and ChatGPT",
       "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
@@ -3088,6 +3406,17 @@
       "category": "official",
       "published_at": "2026-11-24T00:00:00Z",
       "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+      "date_type": "published"
+    },
+    {
+      "id": "89a905d5eae9fa3ef5a8",
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "url": "https://openai.com/business/customer-stories/ifood",
+      "source": "OpenAI",
+      "source_id": "openai",
+      "category": "official",
+      "published_at": "2026-11-24T00:00:00Z",
+      "summary": "",
       "date_type": "published"
     },
     {
@@ -3377,61 +3706,6 @@
       "date_type": "published"
     },
     {
-      "id": "5876b76a766d77a51f48",
-      "title": "Trump endorses Jensen Huang’s return to Nvidia, says US has no evidence of wrongdoing",
-      "url": "https://techcrunch.com/2026/11/23/trump-endorses-jensen-huangs-return-to-nvidia-says-us-has-no-evidence-of-wrongdoing/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-11-23T15:04:01Z",
-      "summary": "The president cited the U.S. attorney general in defending Huang's return, while urging Nvidia to continue its export-control investigation.",
-      "date_type": "published"
-    },
-    {
-      "id": "10ed8c9647ecbbfb2cb0",
-      "title": "Sierra doubles valuation to $30B within six months as demand for AI in CX takes off",
-      "url": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-11-23T14:43:03Z",
-      "summary": "Enterprise customer experience company Sierra, co-founded by former Salesforce co-CEO Bret Taylor, said on Monday that it has raised $1.75 billion in a Series F round.",
-      "date_type": "published"
-    },
-    {
-      "id": "0affd11db18d863015bf",
-      "title": "Nvidia reverses course and brings Jensen Huang back as CEO",
-      "url": "https://techcrunch.com/2026/11/23/nvidia-reverses-course-and-brings-jensen-huang-back-as-ceo/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-11-23T14:21:59Z",
-      "summary": "The stunning reversal was supported by senior officials in the U.S. government.",
-      "date_type": "published"
-    },
-    {
-      "id": "d76321c82e0f0e357528",
-      "title": "Review: The Asus ProArt P16 offers a glimpse of a future powered by local AI",
-      "url": "https://arstechnica.com/reviews/2026/11/review-the-asus-proart-p16-offers-a-glimpse-of-a-future-powered-by-local-ai/",
-      "source": "Ars Technica AI",
-      "source_id": "ars-technica",
-      "category": "industry",
-      "published_at": "2026-11-23T12:00:00Z",
-      "summary": "The new Asus ProArt laptop costs up to $7,000, but it can run a gaggle of local AI agents.",
-      "date_type": "published"
-    },
-    {
-      "id": "599ec3a9c12f02c6cc12",
-      "title": "Meta Muse can do your Black Friday shopping at Walmart",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1039874/walmart-agent-gateway-meta-muse-black-friday",
-      "source": "The Verge AI",
-      "source_id": "the-verge",
-      "category": "industry",
-      "published_at": "2026-11-23T11:00:00Z",
-      "summary": "Walmart will let Meta's Muse shop on its website on your behalf, allowing the AI agent to find and purchase Black Friday deals. Tomorrow, on Tuesday November 24th, the retail giant will roll out a live implementation of the Agent Gateway it announced last month, which helps AI a…",
-      "date_type": "published"
-    },
-    {
       "id": "10878202550bbbf922d1",
       "title": "Connected intelligence for in-house legal",
       "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
@@ -3454,83 +3728,6 @@
       "date_type": "published"
     },
     {
-      "id": "e652a8cea99648519480",
-      "title": "AI-driven technique could help engineers design analog chips faster and with less expense",
-      "url": "https://news.mit.edu/2026/ai-driven-technique-could-help-engineers-design-analog-chips-faster-and-less-expensive-1123",
-      "source": "MIT News AI",
-      "source_id": "mit-ai",
-      "category": "industry",
-      "published_at": "2026-11-23T05:00:00Z",
-      "summary": "The “SLIC” training method enables a small LLM to compete with much more resource-intensive models in complex circuit design tasks.",
-      "date_type": "published"
-    },
-    {
-      "id": "04e5e033b7998e4feb3c",
-      "title": "How Notable Capital, GIC, and Baillie Gifford bet big on Anthropic before its IPO",
-      "url": "https://techcrunch.com/2026/11/22/how-notable-capital-gic-and-baillie-gifford-bet-big-on-anthropic-before-its-ipo/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-11-23T01:25:53Z",
-      "summary": "Three significant backers share what gave them conviction to bet billions on Anthropic.",
-      "date_type": "published"
-    },
-    {
-      "id": "7d27fffa3906bd9ac7f9",
-      "title": "We haven’t seen the last of the major tech outages",
-      "url": "https://www.theverge.com/tech/1039851/major-tech-outages",
-      "source": "The Verge AI",
-      "source_id": "the-verge",
-      "category": "industry",
-      "published_at": "2026-11-22T22:48:02Z",
-      "summary": "Over the last week or so, we have seen a nationwide FAA ground stop, a multi-day Outlook outage that brought entire companies to a standstill, and a banking outage at JPMorgan Chase. But the consensus is that there are more to come. Director of National Intelligence Jay Clayton …",
-      "date_type": "published"
-    },
-    {
-      "id": "90468db0d5a9c8d3332b",
-      "title": "OpenAI’s chief scientist has thoughts on how to limit AI development",
-      "url": "https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-11-22T21:14:07Z",
-      "summary": "To establish a speed limit on AI development, you need to agree on how to measure speed.",
-      "date_type": "published"
-    },
-    {
-      "id": "b51af88d58d8138dece5",
-      "title": "Why data centers are at the center of the Big Tech backlash",
-      "url": "https://techcrunch.com/2026/11/22/why-data-centers-are-at-the-center-of-the-big-tech-backlash/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-11-22T18:08:43Z",
-      "summary": "Journalist Paris Marx unpacks his new book \"Hyperscale.\"",
-      "date_type": "published"
-    },
-    {
-      "id": "28c764e2cf8a36efd027",
-      "title": "Binding of Isaac developer removes AI music from Repentance Plus",
-      "url": "https://www.theverge.com/games/1039770/binding-of-isaac-ai-music",
-      "source": "The Verge AI",
-      "source_id": "the-verge",
-      "category": "industry",
-      "published_at": "2026-11-22T17:25:20Z",
-      "summary": "The Binding of Isaac: Repentance Plus has spent the last few days getting review-bombed on Steam after it was discovered that a particular segment of the game used AI music. Reddit user ShweetsStuff discovered the songs used during a Grand Theft Auto-themed section. They found s…",
-      "date_type": "published"
-    },
-    {
-      "id": "e8029993afd719ae8379",
-      "title": "The vibe-coding revolution is coming to all the gadgets",
-      "url": "https://www.theverge.com/column/1039139/vibe-coding-gadgets-tv-camera",
-      "source": "The Verge AI",
-      "source_id": "the-verge",
-      "category": "industry",
-      "published_at": "2026-11-22T13:00:00Z",
-      "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the vibe-hacking of everything, follow David Pierce. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. How it started Li…",
-      "date_type": "published"
-    },
-    {
       "id": "1a10f1676d46fc01a909",
       "title": "Perplexity and Intelligence",
       "url": "https://openai.com/index/perplexity-and-intelligence",
@@ -3539,138 +3736,6 @@
       "category": "official",
       "published_at": "2026-11-22T00:00:00Z",
       "summary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
-      "date_type": "published"
-    },
-    {
-      "id": "7289e21f33e265e97a89",
-      "title": "Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance",
-      "url": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-11-21T21:37:10Z",
-      "summary": "Signal is limiting users' ability to take screenshots in both its Android and iOS apps.",
-      "date_type": "published"
-    },
-    {
-      "id": "8ed913cfa76c678b6975",
-      "title": "A tale of two Nvidias",
-      "url": "https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-11-21T21:07:42Z",
-      "summary": "We got two very different pictures of Nvidia — the company’s latest earnings report vs. the tech executives loudly calling for Jensen Huang’s return.",
-      "date_type": "published"
-    },
-    {
-      "id": "ec8e761e0eb8542f51ee",
-      "title": "The UN fails to agree on rules regulating ‘killer robots’",
-      "url": "https://www.theverge.com/tech/1039554/un-regulations-killer-robots",
-      "source": "The Verge AI",
-      "source_id": "the-verge",
-      "category": "industry",
-      "published_at": "2026-11-21T20:03:37Z",
-      "summary": "One of the items on the agenda for UN diplomats meeting in Geneva this week was working towards rules regarding the use of autonomous weapons, or so-called \"killer robots.\" Eventually, representatives left the meetings agreeing to \"start discussing options\" after a largely fruit…",
-      "date_type": "published"
-    },
-    {
-      "id": "d15566b2aef3b460300b",
-      "title": "Here are the top AI agents that can live in your text messages",
-      "url": "https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-11-21T17:00:00Z",
-      "summary": "We created a list of the most notable AI agents that can live in your text messages, from general assistants to agents designed for families, travel, and work.",
-      "date_type": "published"
-    },
-    {
-      "id": "53e893a48ca02ab22929",
-      "title": "Is selling an AI version of your face to this microdrama startup the future of Hollywood?",
-      "url": "https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-11-21T16:00:00Z",
-      "summary": "An actor has licensed his face to a microdrama startup — in a trend that's already popular in China. Experts question the long-term consequences if this becomes a trend in Hollywood, too.",
-      "date_type": "published"
-    },
-    {
-      "id": "3298713995b153167b47",
-      "title": "Can Anthropic afford to put safety first?",
-      "url": "https://www.theverge.com/podcast/1038701/anthropic-ipo-ai-safety-openai-nvidia-structure",
-      "source": "The Verge AI",
-      "source_id": "the-verge",
-      "category": "industry",
-      "published_at": "2026-11-21T15:00:00Z",
-      "summary": "Today, I’m talking with Hayden Field, The Verge’s senior AI reporter, about the Anthropic IPO for the third and final episode in our series about AI in real life. The AI lab behind Claude went public on the Nasdaq last Thursday. The numbers are gigantic, but not really that impo…",
-      "date_type": "published"
-    },
-    {
-      "id": "0a3e8c674a4c46f69d72",
-      "title": "Chess.com’s next move is a new hub for classic games, from mahjong to sudoku",
-      "url": "https://www.theverge.com/games/1038099/chess-classic-games-expansion-ai",
-      "source": "The Verge AI",
-      "source_id": "the-verge",
-      "category": "industry",
-      "published_at": "2026-11-21T14:00:00Z",
-      "summary": "Chess.com is ready to go a lot bigger than chess. After launching Gambit, a gambling-free poker site, earlier this year, the company is now adding 10 more games: backgammon, checkers, go, hearts, mahjong, shogi, sudoku, solitaire, xiangqi, and a Scrabble alternative called word.…",
-      "date_type": "published"
-    },
-    {
-      "id": "ae5a204aaba705d52a51",
-      "title": "Google rolls out new search homepage with AI chat history and no search button",
-      "url": "https://arstechnica.com/ai/2026/11/googles-latest-search-page-redesign-drops-the-search-button-adds-ai-sidebar/",
-      "source": "Ars Technica AI",
-      "source_id": "ars-technica",
-      "category": "industry",
-      "published_at": "2026-11-20T21:58:29Z",
-      "summary": "Google search is making it even easier to access AI tools on the search page.",
-      "date_type": "published"
-    },
-    {
-      "id": "85d0c5a4a983edfbbc04",
-      "title": "Meta reconsiders 2030 net-zero goal amid record emissions from AI data centers",
-      "url": "https://arstechnica.com/ai/2026/11/meta-reconsiders-2030-net-zero-goal-amid-record-emissions-from-ai-data-centers/",
-      "source": "Ars Technica AI",
-      "source_id": "ars-technica",
-      "category": "industry",
-      "published_at": "2026-11-20T21:47:10Z",
-      "summary": "Meta is “re-evaluating” 2030 sustainability goals. Will others follow?",
-      "date_type": "published"
-    },
-    {
-      "id": "35c2239500f319c9d3b7",
-      "title": "Q&A: Enabling more human-like interactions and understanding in multimodal foundation models",
-      "url": "https://news.mit.edu/2026/qa-enabling-more-human-interactions-understanding-multimodal-foundation-models-1120",
-      "source": "MIT News AI",
-      "source_id": "mit-ai",
-      "category": "industry",
-      "published_at": "2026-11-20T21:00:00Z",
-      "summary": "Senior Research Scientist Jim Glass discusses how his MIT-IBM Computing Research Lab collaboration connects perception and language, and addresses the shortcoming of current models.",
-      "date_type": "published"
-    },
-    {
-      "id": "cc88c546d1214b6505b4",
-      "title": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.",
-      "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
-      "source": "Ars Technica AI",
-      "source_id": "ars-technica",
-      "category": "industry",
-      "published_at": "2026-11-20T20:59:08Z",
-      "summary": "Test using prompts with unique, trackable secrets proves that data doesn't stay private.",
-      "date_type": "published"
-    },
-    {
-      "id": "b2926e8e7f4e634ac812",
-      "title": "New approach enables physically consistent AI models of chaotic systems",
-      "url": "https://news.mit.edu/new-approach-enables-physically-consistent-ai-models-chaotic-systems-1120",
-      "source": "MIT News AI",
-      "source_id": "mit-ai",
-      "category": "industry",
-      "published_at": "2026-11-20T20:00:00Z",
-      "summary": "Enforcing physics-based constraints prevents AI models from generating unreliable predictions for complex nonlinear systems in weather, climate, and turbulent flows.",
       "date_type": "published"
     },
     {
@@ -3740,17 +3805,6 @@
       "date_type": "published"
     },
     {
-      "id": "17b7a2b39f098895a220",
-      "title": "See PR scans in action",
-      "url": "https://openai.com/business/learn/pr-scans-demo",
-      "source": "OpenAI",
-      "source_id": "openai",
-      "category": "official",
-      "published_at": "2026-11-19T00:00:00Z",
-      "summary": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
-      "date_type": "published"
-    },
-    {
       "id": "a890a236270cc5e31862",
       "title": "Deploying Daybreak Red",
       "url": "https://openai.com/business/learn/deploying-daybreak-red",
@@ -3762,14 +3816,14 @@
       "date_type": "published"
     },
     {
-      "id": "82fe289fe466dcc1d4f7",
-      "title": "Explore the Codex Security Plugin",
-      "url": "https://openai.com/business/learn/codex-security-plugin-demo",
+      "id": "17b7a2b39f098895a220",
+      "title": "See PR scans in action",
+      "url": "https://openai.com/business/learn/pr-scans-demo",
       "source": "OpenAI",
       "source_id": "openai",
       "category": "official",
       "published_at": "2026-11-19T00:00:00Z",
-      "summary": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
+      "summary": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
       "date_type": "published"
     },
     {
@@ -3781,6 +3835,17 @@
       "category": "official",
       "published_at": "2026-11-19T00:00:00Z",
       "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
+      "date_type": "published"
+    },
+    {
+      "id": "82fe289fe466dcc1d4f7",
+      "title": "Explore the Codex Security Plugin",
+      "url": "https://openai.com/business/learn/codex-security-plugin-demo",
+      "source": "OpenAI",
+      "source_id": "openai",
+      "category": "official",
+      "published_at": "2026-11-19T00:00:00Z",
+      "summary": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
       "date_type": "published"
     },
     {
@@ -4343,72 +4408,6 @@
       "published_at": "2026-11-10T12:00:00Z",
       "summary": "OpenAI Academy is bringing free, hands-on ChatGPT workshops to caregivers in five U.S. cities, helping them build practical AI skills for everyday life.",
       "date_type": "published"
-    },
-    {
-      "id": "d0f9bf46fa9dba7cc8ef",
-      "title": "Opening the datasets behind our AI weather models",
-      "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
-      "source": "Google DeepMind",
-      "source_id": "deepmind",
-      "category": "official",
-      "published_at": "2026-11-10T11:13:04Z",
-      "summary": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly.",
-      "date_type": "published"
-    },
-    {
-      "id": "991ad48e8559b2fefa9f",
-      "title": "Introducing Businesses in ChatGPT",
-      "url": "https://openai.com/index/introducing-businesses-chatgpt",
-      "source": "OpenAI",
-      "source_id": "openai",
-      "category": "official",
-      "published_at": "2026-11-10T10:00:00Z",
-      "summary": "Manage your business information, get insights about how your business shows up, and turn interest into action in ChatGPT.",
-      "date_type": "published"
-    },
-    {
-      "id": "69d4d9d74efa01629a6c",
-      "title": "Closing the AI guidance gap in education",
-      "url": "https://openai.com/index/closing-ai-guidance-gap-education",
-      "source": "OpenAI",
-      "source_id": "openai",
-      "category": "official",
-      "published_at": "2026-11-10T09:00:00Z",
-      "summary": "New ThinkYoung research and lessons from OpenAI’s EMEA education partnerships on supporting teachers, AI literacy, and independent learning.",
-      "date_type": "published"
-    },
-    {
-      "id": "9092d5eb66f29547408d",
-      "title": "Singapore Airlines elevates travel & work with OpenAI technology",
-      "url": "https://openai.com/index/singapore-airlines-travel-work",
-      "source": "OpenAI",
-      "source_id": "openai",
-      "category": "official",
-      "published_at": "2026-11-10T08:00:00Z",
-      "summary": "Discover how Singapore Airlines uses OpenAI models and API to enhance customer support, travel discovery, and employee productivity, doubling CSAT for its Kris chatbot.",
-      "date_type": "published"
-    },
-    {
-      "id": "f3fc54cd1d78c100d666",
-      "title": "Work at the Frontier: AI’s effect on freelance work",
-      "url": "https://openai.com/index/ai-effect-on-freelance-work",
-      "source": "OpenAI",
-      "source_id": "openai",
-      "category": "official",
-      "published_at": "2026-11-10T07:00:00Z",
-      "summary": "New research from OpenAI and Upwork finds shifting demand for freelance work, new skill combinations, and larger budgets and more hours for AI-related projects.",
-      "date_type": "published"
-    },
-    {
-      "id": "37e4452e64c861cffe83",
-      "title": "Cogent and OpenAI build cyber defense factories for enterprises",
-      "url": "https://openai.com/index/cogent-security",
-      "source": "OpenAI",
-      "source_id": "openai",
-      "category": "official",
-      "published_at": "2026-11-10T00:00:00Z",
-      "summary": "Cogent combines OpenAI models with enterprise context to help automatically remediate vulnerabilities with agents.",
-      "date_type": "published"
     }
   ],
   "sources": [
@@ -4436,7 +4435,7 @@
       "category": "official",
       "url": "https://blog.google/technology/ai/rss/",
       "ok": true,
-      "count": 18,
+      "count": 20,
       "message": "正常"
     },
     {
@@ -4445,7 +4444,7 @@
       "category": "official",
       "url": "https://mistral.ai/news/rss",
       "ok": true,
-      "count": 4,
+      "count": 5,
       "message": "正常"
     },
     {
@@ -4481,7 +4480,7 @@
       "category": "industry",
       "url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
       "ok": true,
-      "count": 26,
+      "count": 27,
       "message": "正常"
     },
     {
@@ -4517,7 +4516,7 @@
       "category": "opensource",
       "url": "https://huggingface.co/blog/feed.xml",
       "ok": true,
-      "count": 29,
+      "count": 30,
       "message": "正常"
     },
     {

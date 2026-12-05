@@ -1,11 +1,176 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-05T10:49:05Z",
-  "last_success_at": "2026-12-05T10:49:05Z",
+  "last_attempt_at": "2026-12-05T19:19:15Z",
+  "last_success_at": "2026-12-05T19:19:15Z",
   "status": "ok",
   "successful_sources": 17,
   "total_sources": 17,
   "items": [
+    {
+      "id": "5b5935909a68680576d4",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-05T18:51:03Z",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "date_type": "published"
+    },
+    {
+      "id": "bd4eb2bab6d38593c3fb",
+      "title": "b13019",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13019",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-05T18:31:01Z",
+      "summary": "ggml-et : fix inline-asm clobbers and constraints in softmax and ssm_scan ( #33689 ) Declare written accumulator registers in the loop inline-asm clobber lists (f20/f21 in softmax_f32.c, f23 in ssm_scan_f32.c), and move the mask-save operand [ms] in softmax_pass1_range from inpu…",
+      "date_type": "updated"
+    },
+    {
+      "id": "d60f509ad1e9ac0f13f0",
+      "title": "b13018",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13018",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-05T18:12:52Z",
+      "summary": "ggml-cpu: add SVE implementation of ggml_gemv_q5_K_8x8_q8_K ( #31736 ) ggml-cpu: add SVE implementation of ggml_gemv_q5_K_8x8_q8_K Add a 256-bit SVE path for the Q5_Kx8 repacked gemv, used when ggml_cpu_get_sve_cnt() == QK8_0 and SVE I8MM is available (the repacked Q5_K dispatch…",
+      "date_type": "updated"
+    },
+    {
+      "id": "fb9be9c5a2d892fae726",
+      "title": "b13017",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13017",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-05T17:46:40Z",
+      "summary": "vulkan: optimize vision encoder performance on AMD RDNA3/4 ( #33800 ) vulkan: extend FA flip shader to handle head widths divisible by eight and partial KV tiles optimize fp16 matmul for vision decoder shapes Website: https://llama.app Attestations: https://github.com/ggml-org/l…",
+      "date_type": "updated"
+    },
+    {
+      "id": "d713d88d2fef15b8559f",
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-05T16:45:11Z",
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "date_type": "published"
+    },
+    {
+      "id": "8ea3c512a360d4e7d081",
+      "title": "v0.40.22",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0",
+      "source": "GitHub · Ollama",
+      "source_id": "github-ollama",
+      "category": "opensource",
+      "published_at": "2026-12-05T16:41:42Z",
+      "summary": "What's Changed renderers: advertise only Qwen4's reasoning effort levels by @dhiltgen in #20178 inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in #20127 mlxrunner: persist inactive conversation caches by @dhiltgen in #19745 llm: give EmbeddingGemma 2 images the referenc…",
+      "date_type": "updated"
+    },
+    {
+      "id": "1a6c2d763bdd237a6e35",
+      "title": "b13016",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13016",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-05T16:24:00Z",
+      "summary": "ggml-cpu : move f8_e4m3 dot product locals inside arch guard ( #33810 ) Fixes -Werror=unused-variable on non-AVX x86 targets introduced by #33714 . Assisted-by: dsh:llama.cpp/ggml-org/Qwen4-35B-A3B-GGUF (RTX 5090 32GB, DDR5 128GB) Website: https://llama.app Attestations: https:/…",
+      "date_type": "updated"
+    },
+    {
+      "id": "05bb72815191121f2ce2",
+      "title": "b13015: model : apply control vectors in qwen4exp (#33786)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13015",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-05T15:04:09Z",
+      "summary": "Assisted-by: Claude Opus 5.5 Co-authored-by: eltkey 221709055+eltkeyyy@users.noreply.github.com",
+      "date_type": "updated"
+    },
+    {
+      "id": "9f4c5b3a363371b36cb7",
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "source": "The Verge AI",
+      "source_id": "the-verge",
+      "category": "industry",
+      "published_at": "2026-12-05T15:00:00Z",
+      "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent …",
+      "date_type": "published"
+    },
+    {
+      "id": "774b6cc3080ebf6119d7",
+      "title": "b13014",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13014",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-05T14:43:26Z",
+      "summary": "HIP: tune Vega20 MMVQ-to-MMQ batch crossover for speculative verify (…",
+      "date_type": "updated"
+    },
+    {
+      "id": "0f8435f7de3facdfec60",
+      "title": "b13013: mtmd: enforce no_realloc (#33377)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13013",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-05T13:06:40Z",
+      "summary": "no relloc init mtmd: enforce no_realloc lift TAG_MTMD_NO_REALLOC show warn if default is less than max supported by model fix ci better default value (better ux) mtmd: build zero padding and the img_break rows without uninitialized tensors A ggml_new_tensor scaled by 0 is not ze…",
+      "date_type": "updated"
+    },
+    {
+      "id": "60f573c66244424ae8c9",
+      "title": "b13012",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13012",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-05T11:06:10Z",
+      "summary": "llama : place Gemma 4 assistant attention heads with the shared targe…",
+      "date_type": "updated"
+    },
+    {
+      "id": "6404fee88f90b991bc0b",
+      "title": "b13011: rpc : add rdma_cm setup path for IB and iWARP (#28494)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13011",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-05T10:37:25Z",
+      "summary": "The RDMA probe only matches IP-mapped GIDs, which exist on RoCE but not on native InfiniBand or iWARP, so RPC silently used TCP there. iWARP also cannot reach RTS with a manual QP transition. Fall back to rdma_cm when the GID probe fails; the data path is unchanged. The IB CM se…",
+      "date_type": "updated"
+    },
+    {
+      "id": "4404525441feb6200a75",
+      "title": "b13010",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13010",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-05T10:31:31Z",
+      "summary": "models: early token crop before gate/o_proj in last layer for 5 gated…",
+      "date_type": "updated"
+    },
+    {
+      "id": "4f74d0be62886077cb1d",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI",
+      "source_id": "openai",
+      "category": "official",
+      "published_at": "2026-12-05T09:00:00Z",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "date_type": "published"
+    },
     {
       "id": "a30d3b60c7c6953002a1",
       "title": "b13005",
@@ -70,17 +235,6 @@
       "category": "opensource",
       "published_at": "2026-12-04T23:39:55Z",
       "summary": "hexagon: add support for DSV4_HC_COMB ( #33565 ) hexagon: add DSV4_HC_COMB op hexagon: speed up DSV4_HC_PRE gated sigmoid and fix COMB mdev split hexagon: fix DSV4_HC_COMB DMA-only data path and zero in-loop spills hexagon: convert new DSV4 ops to use dma_pipeline hexagon: dsv4 …",
-      "date_type": "updated"
-    },
-    {
-      "id": "8ea3c512a360d4e7d081",
-      "title": "v0.40.22-rc0",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0",
-      "source": "GitHub · Ollama",
-      "source_id": "github-ollama",
-      "category": "opensource",
-      "published_at": "2026-12-04T23:15:13Z",
-      "summary": "llm: give EmbeddingGemma 2 images the reference 280-token budget ( #20 …",
       "date_type": "updated"
     },
     {
@@ -403,6 +557,18 @@
       "date_type": "updated"
     },
     {
+      "id": "eacd9c32bf7b6e5cf10b",
+      "title": "新模型：OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
+      "url": "https://huggingface.co/OBLITERATUS/Qwen4-35B-A3B-OBLITERATED",
+      "source": "Hugging Face · Models",
+      "source_id": "hf-models",
+      "category": "opensource",
+      "published_at": "2026-12-04T06:33:16Z",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：194",
+      "item_type": "model",
+      "date_type": "created"
+    },
+    {
       "id": "3bd2c2051b90e08ca11c",
       "title": "b12974",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12974",
@@ -421,7 +587,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-04T06:23:33Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：429",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：614",
       "item_type": "model",
       "date_type": "created"
     },
@@ -433,7 +599,19 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-04T05:56:38Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：332",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：359",
+      "item_type": "model",
+      "date_type": "created"
+    },
+    {
+      "id": "3f82bc9938c4e38d7ae7",
+      "title": "新模型：strata-engine/Qwen4-35B-A3B-Strata",
+      "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
+      "source": "Hugging Face · Models",
+      "source_id": "hf-models",
+      "category": "opensource",
+      "published_at": "2026-12-04T05:44:10Z",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：134",
       "item_type": "model",
       "date_type": "created"
     },
@@ -1446,7 +1624,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-04T03:04:45Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：229",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：256",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2250,7 +2428,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-03T04:11:31Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：1567",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：1735",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2262,7 +2440,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-03T02:46:44Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：460",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：483",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2274,7 +2452,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-03T02:45:46Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：4669",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：5026",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2716,7 +2894,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-02T00:04:35Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：377",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：392",
       "item_type": "model",
       "date_type": "created"
     },
@@ -3102,7 +3280,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-01T15:39:56Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：311",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：319",
       "item_type": "model",
       "date_type": "created"
     },
@@ -3467,7 +3645,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-11-30T18:02:07Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：387",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：422",
       "item_type": "model",
       "date_type": "created"
     },
@@ -3615,17 +3793,6 @@
       "date_type": "published"
     },
     {
-      "id": "d8ce1ccdf4ac4fcbf88f",
-      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-      "source": "Hugging Face Blog",
-      "source_id": "hf-blog",
-      "category": "opensource",
-      "published_at": "2026-11-30T15:10:01Z",
-      "summary": "",
-      "date_type": "published"
-    },
-    {
       "id": "fa8f94516a7e5965c471",
       "title": "Apple strikes deals with news publishers to make Siri AI more useful",
       "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
@@ -3659,62 +3826,6 @@
       "date_type": "published"
     },
     {
-      "id": "4c348f00339ee95b74b0",
-      "title": "OpenAI says Apple is trying to crush its hardware ambitions",
-      "url": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
-      "source": "Ars Technica AI",
-      "source_id": "ars-technica",
-      "category": "industry",
-      "published_at": "2026-11-30T14:40:03Z",
-      "summary": "The former AI partners are trading accusations as they prepare to compete in hardware.",
-      "date_type": "published"
-    },
-    {
-      "id": "dfbfbcb52e0c2ba5f3f0",
-      "title": "新模型：harness-hub/Inkling-2-Mini-pi-adapted",
-      "url": "https://huggingface.co/harness-hub/Inkling-2-Mini-pi-adapted",
-      "source": "Hugging Face · Models",
-      "source_id": "hf-models",
-      "category": "opensource",
-      "published_at": "2026-11-30T14:39:10Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：209",
-      "item_type": "model",
-      "date_type": "created"
-    },
-    {
-      "id": "5b43472e4ef28bd1dec5",
-      "title": "This startup uses AI to predict building and bridge collapses from space",
-      "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-11-30T14:23:06Z",
-      "summary": "Caelus Space uses AI and satellite images to detect tiny structural shifts.",
-      "date_type": "published"
-    },
-    {
-      "id": "47b335b0ec6b5a994f75",
-      "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-      "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-11-30T14:11:43Z",
-      "summary": "The eight-month-old startup raised a $200 million Series A led by Coatue.",
-      "date_type": "published"
-    },
-    {
-      "id": "08fba4038b5b168c1126",
-      "title": "AutoFA: Towards Targeted AI Improvement",
-      "url": "https://huggingface.co/blog/nvidia/autofa",
-      "source": "Hugging Face Blog",
-      "source_id": "hf-blog",
-      "category": "opensource",
-      "published_at": "2026-11-30T13:56:10Z",
-      "summary": "",
-      "date_type": "published"
-    },
-    {
       "id": "09bd3b0c4b550536a57e",
       "title": "Introducing Mistral Multimodal Embed",
       "url": "https://mistral.ai/news/mistral-multimodal-embed/",
@@ -3726,39 +3837,6 @@
       "date_type": "published"
     },
     {
-      "id": "f3e8694da0986bb0a49c",
-      "title": "b12859",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12859",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-11-30T11:34:55Z",
-      "summary": "ggml : clean up FA bias API ( #33178 ) ggml : validate indexed bias at op construction only The indexed-bias check already runs in ggml_flash_attn_ext_add_indexed_bias(), so the backend checks were redundant. Make the validator static in ggml.c, drop the ggml-impl.h declaration,…",
-      "date_type": "updated"
-    },
-    {
-      "id": "6852b0c2f6764cdd54ca",
-      "title": "Edge AI in wonderland",
-      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-      "source": "Hugging Face Blog",
-      "source_id": "hf-blog",
-      "category": "opensource",
-      "published_at": "2026-11-30T11:16:32Z",
-      "summary": "",
-      "date_type": "published"
-    },
-    {
-      "id": "b3e9b9e75f2d6d4b5d9b",
-      "title": "b12858",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12858",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-11-30T08:30:53Z",
-      "summary": "sycl: convert f32 to f8_e4m3 without frexpf in device code ( #33035 ) Co-authored-by: cwriter cwriter@localhost Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/73952209 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64,…",
-      "date_type": "updated"
-    },
-    {
       "id": "c342853d324ffd162b14",
       "title": "Netomi unlocks the agentic web for the enterprise",
       "url": "https://openai.com/business/customer-stories/netomi-2026",
@@ -3768,72 +3846,6 @@
       "published_at": "2026-11-30T08:00:00Z",
       "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
       "date_type": "published"
-    },
-    {
-      "id": "49de58cadf62454957b5",
-      "title": "b12857",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12857",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-11-30T07:54:01Z",
-      "summary": "vulkan: fold verify tokens and GQA heads into one flash-attention row tile ( #30190 ) vulkan: fold verify tokens and GQA heads into one flash-attention row tile vulkan: enable shape-gated query-token folding vulkan: port folding to CM2 fa shader Update scaling of accumulator in …",
-      "date_type": "updated"
-    },
-    {
-      "id": "214d07e4a940f9d13f83",
-      "title": "b12856",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12856",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-11-30T07:25:00Z",
-      "summary": "metal : avoid a second pipeline cache lookup ( #32977 ) Assisted-by: Claude Opus 5.5 Assisted-by: Codex Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/73926856 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiA…",
-      "date_type": "updated"
-    },
-    {
-      "id": "debc47dd447371794f4d",
-      "title": "b12855",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12855",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-11-30T02:07:00Z",
-      "summary": "server : include timings in Anthropic /v1/messages responses ( #30244 ) Add the timings object to the non-streaming response and to the final message_delta event of the stream, as the OpenAI chat and Responses paths already do. Clients such as llama-swap read prompt and generati…",
-      "date_type": "updated"
-    },
-    {
-      "id": "1d1b862fb23882b74a08",
-      "title": "b12854",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12854",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-11-30T01:04:47Z",
-      "summary": "common : share the kv arg parser with llama-bench ( #32831 ) Assisted-by: Codex Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/73831536 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macO…",
-      "date_type": "updated"
-    },
-    {
-      "id": "798bc96a95b5a75b8ca3",
-      "title": "b12853",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12853",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-11-30T00:24:57Z",
-      "summary": "server : pass in --json-schema to chat parsing ( #31862 ) server : apply --json-schema through the chat template server : update comment cont : move field Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/73822449 macOS/iOS: macOS Apple …",
-      "date_type": "updated"
-    },
-    {
-      "id": "ffac40122d237e785f12",
-      "title": "b12852",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12852",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-11-30T00:04:43Z",
-      "summary": "ggml-cuda: Add GCN HIP sparse fattn ( #30370 ) Assisted-by: ChatGPT Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/73817435 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64…",
-      "date_type": "updated"
     },
     {
       "id": "ed36a6f663ddfbb00cf6",
@@ -3902,17 +3914,6 @@
       "date_type": "published"
     },
     {
-      "id": "7e14b56be67443085907",
-      "title": "How Intentful uses dots to make more time for growth",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
-      "source": "OpenAI",
-      "source_id": "openai",
-      "category": "official",
-      "published_at": "2026-11-24T00:00:00Z",
-      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "date_type": "published"
-    },
-    {
       "id": "a3c9028eefd69cfd15ff",
       "title": "Clay helps sales teams win with Codex and ChatGPT",
       "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
@@ -3932,6 +3933,17 @@
       "category": "official",
       "published_at": "2026-11-24T00:00:00Z",
       "summary": "",
+      "date_type": "published"
+    },
+    {
+      "id": "7e14b56be67443085907",
+      "title": "How Intentful uses dots to make more time for growth",
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
+      "source": "OpenAI",
+      "source_id": "openai",
+      "category": "official",
+      "published_at": "2026-11-24T00:00:00Z",
+      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
       "date_type": "published"
     },
     {
@@ -4406,17 +4418,6 @@
       "published_at": "2026-11-16T00:00:00Z",
       "summary": "The King’s Trust and OpenAI launch a £1m partnership to help up to 25,000 young people across the UK build practical AI skills for work.",
       "date_type": "published"
-    },
-    {
-      "id": "3d4aeac88b69acfaa9cd",
-      "title": "At Holiday Extras, dots get to work before anyone asks",
-      "url": "https://openai.com/business/customer-stories/holiday-extras-dots",
-      "source": "OpenAI",
-      "source_id": "openai",
-      "category": "official",
-      "published_at": "2026-11-16T00:00:00Z",
-      "summary": "Dots deliver launch reports unprompted, flag issues people might miss, and talk through upcoming meetings on the commute to work.",
-      "date_type": "published"
     }
   ],
   "sources": [
@@ -4453,7 +4454,7 @@
       "category": "official",
       "url": "https://mistral.ai/news/rss",
       "ok": true,
-      "count": 9,
+      "count": 8,
       "message": "正常"
     },
     {

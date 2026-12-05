@@ -1,11 +1,33 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-05T01:51:57Z",
-  "last_success_at": "2026-12-05T01:51:57Z",
+  "last_attempt_at": "2026-12-05T10:49:05Z",
+  "last_success_at": "2026-12-05T10:49:05Z",
   "status": "ok",
   "successful_sources": 17,
   "total_sources": 17,
   "items": [
+    {
+      "id": "a30d3b60c7c6953002a1",
+      "title": "b13005",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13005",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-05T07:45:20Z",
+      "summary": "qwen4exp : normalize the MTP hidden input over the full hc*n_embd wid…",
+      "date_type": "updated"
+    },
+    {
+      "id": "f96b6b175e846f4cdfbc",
+      "title": "b13004",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13004",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-05T05:02:50Z",
+      "summary": "qwen4exp : MTP eh_proj as one matmul over all streams and tokens ( #33702 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/76737636 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS In…",
+      "date_type": "updated"
+    },
     {
       "id": "39c310c23ba3fb012435",
       "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
@@ -16,6 +38,17 @@
       "published_at": "2026-12-05T01:29:08Z",
       "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
       "date_type": "published"
+    },
+    {
+      "id": "89d2c77ef7d5703ce281",
+      "title": "b13003",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13003",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-05T01:28:38Z",
+      "summary": "opencl: add f16 fill ( #33678 )",
+      "date_type": "updated"
     },
     {
       "id": "8070e13f8298167de8bf",
@@ -37,6 +70,17 @@
       "category": "opensource",
       "published_at": "2026-12-04T23:39:55Z",
       "summary": "hexagon: add support for DSV4_HC_COMB ( #33565 ) hexagon: add DSV4_HC_COMB op hexagon: speed up DSV4_HC_PRE gated sigmoid and fix COMB mdev split hexagon: fix DSV4_HC_COMB DMA-only data path and zero in-loop spills hexagon: convert new DSV4 ops to use dma_pipeline hexagon: dsv4 …",
+      "date_type": "updated"
+    },
+    {
+      "id": "8ea3c512a360d4e7d081",
+      "title": "v0.40.22-rc0",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0",
+      "source": "GitHub · Ollama",
+      "source_id": "github-ollama",
+      "category": "opensource",
+      "published_at": "2026-12-04T23:15:13Z",
+      "summary": "llm: give EmbeddingGemma 2 images the reference 280-token budget ( #20 …",
       "date_type": "updated"
     },
     {
@@ -377,7 +421,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-04T06:23:33Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：258",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：429",
       "item_type": "model",
       "date_type": "created"
     },
@@ -389,7 +433,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-04T05:56:38Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：281",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：332",
       "item_type": "model",
       "date_type": "created"
     },
@@ -1402,7 +1446,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-04T03:04:45Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：202",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：229",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2206,7 +2250,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-03T04:11:31Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：1437",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：1567",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2218,7 +2262,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-03T02:46:44Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：440",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：460",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2230,7 +2274,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-03T02:45:46Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：4305",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：4669",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2672,7 +2716,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-02T00:04:35Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：370",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：377",
       "item_type": "model",
       "date_type": "created"
     },
@@ -3058,7 +3102,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-01T15:39:56Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：306",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：311",
       "item_type": "model",
       "date_type": "created"
     },
@@ -3423,7 +3467,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-11-30T18:02:07Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：376",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：387",
       "item_type": "model",
       "date_type": "created"
     },
@@ -3812,50 +3856,6 @@
       "published_at": "2026-11-30T00:00:00Z",
       "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
       "date_type": "published"
-    },
-    {
-      "id": "8da829c2f020810fab82",
-      "title": "b12849",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12849",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-11-29T21:11:37Z",
-      "summary": "hip: fix CU_CHECK macro shadowing causing infinite loop with VMM ( #33227 ) hip: fix CU_CHECK macro shadowing causing infinite loop with VMM hip: fix CU_CHECK macro to prevent infinite loop Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestatio…",
-      "date_type": "updated"
-    },
-    {
-      "id": "f655b64b697575e1f1fc",
-      "title": "b12851: mtmd: fix qwen3omni deepstack allow audio and video (#33041)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12851",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-11-29T18:54:32Z",
-      "summary": "fix: qwen3omni deepstack allow audio and video fix: mmproj audio broken/zero-width audio gets its own error line",
-      "date_type": "updated"
-    },
-    {
-      "id": "2ee05bae403473ae910d",
-      "title": "b12847",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12847",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-11-29T18:16:20Z",
-      "summary": "models : add MiniCPM5 MoE support ( #32644 ) models: add MiniCPM5 MoE support Assisted-by: Codex (cherry picked from commit 7f63c7e ) docs: clarify MiniCPM5 MoE DSpark startup options Assisted-by: Codex models: preserve MiniCPM5 MoE HF BOS setting convert: use the released MiniC…",
-      "date_type": "updated"
-    },
-    {
-      "id": "b31ceead976d559fd375",
-      "title": "b12846",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12846",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-11-29T17:19:20Z",
-      "summary": "webgpu: speed up prefill for flash_attn ( #33192 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/73738835 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework…",
-      "date_type": "updated"
     },
     {
       "id": "0d108e7b71c406494d2f",
@@ -4489,7 +4489,7 @@
       "category": "industry",
       "url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
       "ok": true,
-      "count": 28,
+      "count": 27,
       "message": "正常"
     },
     {
@@ -4498,7 +4498,7 @@
       "category": "papers",
       "url": "https://rss.arxiv.org/rss/cs.AI",
       "ok": true,
-      "count": 30,
+      "count": 0,
       "message": "正常"
     },
     {
@@ -4507,7 +4507,7 @@
       "category": "papers",
       "url": "https://rss.arxiv.org/rss/cs.LG",
       "ok": true,
-      "count": 30,
+      "count": 0,
       "message": "正常"
     },
     {
@@ -4516,7 +4516,7 @@
       "category": "papers",
       "url": "https://rss.arxiv.org/rss/cs.CV",
       "ok": true,
-      "count": 30,
+      "count": 0,
       "message": "正常"
     },
     {

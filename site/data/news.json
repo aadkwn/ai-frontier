@@ -1,11 +1,132 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-06T10:28:43Z",
-  "last_success_at": "2026-12-06T10:28:43Z",
+  "last_attempt_at": "2026-12-06T19:20:04Z",
+  "last_success_at": "2026-12-06T19:20:04Z",
   "status": "partial",
   "successful_sources": 16,
   "total_sources": 17,
   "items": [
+    {
+      "id": "18f6b38642a2a9b7f2c4",
+      "title": "b13034",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13034",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-06T19:16:19Z",
+      "summary": "test-mtmd-model: Fix MSVC build ( #33811 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/77169321 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: …",
+      "date_type": "updated"
+    },
+    {
+      "id": "2d5f451276cd678ec71e",
+      "title": "Apple could build an App Store for AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "source": "The Verge AI",
+      "source_id": "the-verge",
+      "category": "industry",
+      "published_at": "2026-12-06T19:11:59Z",
+      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman s…",
+      "date_type": "published"
+    },
+    {
+      "id": "98f24aada1df6f7205fe",
+      "title": "b13033",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13033",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-06T18:56:22Z",
+      "summary": "CUDA: skip the slots with id -1 in MUL_MAT_ID and ADD_ID ( #33618 ) CUDA: skip the slots with id -1 in MUL_MAT_ID and ADD_ID An id of -1 skips the slot ( #26631 ): MUL_MAT_ID gives a zero row for it and ADD_ID a copy of src0. The CUDA backend did not do this, so test-backend-ops…",
+      "date_type": "updated"
+    },
+    {
+      "id": "d0a74edfa420a9ac31e7",
+      "title": "b13035: HIP: implement a dpp path for warp_prefix_inclusive_sum (#32867)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13035",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-06T17:30:23Z",
+      "summary": "ggml-cuda: hip: change warp_prefix_inclusive_sum to dpp ggml-cuda: hip: fix DPP identity permutation encoding Update ggml/src/ggml-cuda/common.cuh Co-authored-by: uvos devnull@uvos.xyz Update ggml/src/ggml-cuda/common.cuh Co-authored-by: uvos devnull@uvos.xyz Update ggml/src/ggm…",
+      "date_type": "updated"
+    },
+    {
+      "id": "91ae6dc2d53c57a88fdd",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-06T16:32:36Z",
+      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "date_type": "published"
+    },
+    {
+      "id": "37a15557d782a08091a4",
+      "title": "YouTube is demonetizing AI music",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "source": "The Verge AI",
+      "source_id": "the-verge",
+      "category": "industry",
+      "published_at": "2026-12-06T16:21:15Z",
+      "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for fla…",
+      "date_type": "published"
+    },
+    {
+      "id": "e84b778900c7802314f7",
+      "title": "b13032",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13032",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-06T15:29:25Z",
+      "summary": "hexagon: support for mixed quant types in fused MUL_MAT_NX ( #33861 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/77125771 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x…",
+      "date_type": "updated"
+    },
+    {
+      "id": "99dc2720781b0cc5b734",
+      "title": "b13030",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13030",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-06T13:56:17Z",
+      "summary": "metal : add native F8_E4M3 support ( #33533 ) metal : add native F8_E4M3 support Add F8_E4M3 dequantization and kernels for MUL_MAT, MUL_MAT_ID, GET_ROWS, CPY, ADD and FLASH_ATTN_EXT. F8 MUL_MAT with unaligned k falls back to the mat-vec path. FLASH_ATTN_EXT covers the F16 FA he…",
+      "date_type": "updated"
+    },
+    {
+      "id": "c5cae272e64c5c0e4b8f",
+      "title": "b13029",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13029",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-06T13:37:43Z",
+      "summary": "vulkan: Disable BDA for MoltenVK ( #33865 ) vulkan: Disable BDA for MoltenVK Update ggml/src/ggml-vulkan/ggml-vulkan.cpp Co-authored-by: Ruben Ortlam picard12@live.de Co-authored-by: Ruben Ortlam picard12@live.de Website: https://llama.app Attestations: https://github.com/ggml-o…",
+      "date_type": "updated"
+    },
+    {
+      "id": "25d4dfd89bd325328713",
+      "title": "b13028",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13028",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-06T13:16:41Z",
+      "summary": "metal : fix FA kv_rows extra buffer sizing for quantized KV ( #33887 ) Assisted-by: Antigravity Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/77097505 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enable…",
+      "date_type": "updated"
+    },
+    {
+      "id": "5ccde5a7cdaaf4271022",
+      "title": "b13026",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13026",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-06T11:19:00Z",
+      "summary": "vulkan : support strided F32 inputs for OUT_PROD ( #33538 ) vulkan : support strided F32 inputs for OUT_PROD vulkan : simplify OUT_PROD support check sycl : require contiguous src0 for OUT_PROD Assisted-by: OpenAI Codex Website: https://llama.app Attestations: https://github.com…",
+      "date_type": "updated"
+    },
     {
       "id": "f96beb962294a49e4cd5",
       "title": "b13024",
@@ -82,6 +203,18 @@
       "published_at": "2026-12-05T18:31:01Z",
       "summary": "ggml-et : fix inline-asm clobbers and constraints in softmax and ssm_scan ( #33689 ) Declare written accumulator registers in the loop inline-asm clobber lists (f20/f21 in softmax_f32.c, f23 in ssm_scan_f32.c), and move the mask-save operand [ms] in softmax_pass1_range from inpu…",
       "date_type": "updated"
+    },
+    {
+      "id": "1a0b3b89eb0d40e00004",
+      "title": "新模型：ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "source": "Hugging Face · Models",
+      "source_id": "hf-models",
+      "category": "opensource",
+      "published_at": "2026-12-05T18:27:15Z",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：332",
+      "item_type": "model",
+      "date_type": "created"
     },
     {
       "id": "d60f509ad1e9ac0f13f0",
@@ -289,7 +422,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-05T00:03:40Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：206",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：229",
       "item_type": "model",
       "date_type": "created"
     },
@@ -525,6 +658,18 @@
       "date_type": "updated"
     },
     {
+      "id": "90f2a1d82c4456b04eec",
+      "title": "新模型：SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "source": "Hugging Face · Models",
+      "source_id": "hf-models",
+      "category": "opensource",
+      "published_at": "2026-12-04T14:01:48Z",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：225",
+      "item_type": "model",
+      "date_type": "created"
+    },
+    {
       "id": "c2b076fcd4c63414c92a",
       "title": "DoorDash systems were hacked using ‘automated AI tools’",
       "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
@@ -654,7 +799,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-04T06:23:33Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：817",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：1022",
       "item_type": "model",
       "date_type": "created"
     },
@@ -666,7 +811,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-04T05:56:38Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：501",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：686",
       "item_type": "model",
       "date_type": "created"
     },
@@ -678,7 +823,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-04T05:44:10Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：242",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：276",
       "item_type": "model",
       "date_type": "created"
     },
@@ -1691,7 +1836,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-04T03:04:45Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：328",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：356",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2495,7 +2640,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-03T04:11:31Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：1934",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：2051",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2507,7 +2652,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-03T02:46:44Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：528",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：543",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2519,7 +2664,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-03T02:45:46Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：5450",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：5718",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2961,7 +3106,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-02T00:04:35Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：436",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：454",
       "item_type": "model",
       "date_type": "created"
     },
@@ -3347,7 +3492,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-01T15:39:56Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：357",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：359",
       "item_type": "model",
       "date_type": "created"
     },
@@ -3518,28 +3663,6 @@
       "date_type": "published"
     },
     {
-      "id": "eb359fc9ba37a273fe72",
-      "title": "b12886",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12886",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-11-30T23:50:42Z",
-      "summary": "unicode : fix \\p{Lu} and \\p{Ll} ( #33403 )",
-      "date_type": "updated"
-    },
-    {
-      "id": "f423a27a686702ce1f76",
-      "title": "b12885",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12885",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-11-30T23:27:09Z",
-      "summary": "server : fix build ( #33410 )",
-      "date_type": "updated"
-    },
-    {
       "id": "8c0f0380fae13f4b4471",
       "title": "Anthropic says its AI hasn’t broken current encryption standards",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
@@ -3551,28 +3674,6 @@
       "date_type": "published"
     },
     {
-      "id": "08ced478e87a77cedbee",
-      "title": "b12884: llama : allow prism.hadamard folded weights for LFM3 (#33387)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12884",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-11-30T22:58:38Z",
-      "summary": "llama : allow prism.hadamard folded weights for LFM3 Add LLM_ARCH_LFM3 to the architectures that may load Hadamard-folded weights, and accept the LFM3 short-convolution projections (shortconv.in_proj, shortconv.out_proj) as foldable. Both are built through build_lora_mm in lfm-b…",
-      "date_type": "updated"
-    },
-    {
-      "id": "c9a403a9077444e4bc91",
-      "title": "b12883: opencl: support scaled mm (#33240)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12883",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-11-30T22:39:33Z",
-      "summary": "opencl: support scaled mm Assisted-by: Codex opencl: optimized a bit using grid strided kernel",
-      "date_type": "updated"
-    },
-    {
       "id": "c9c73bfea33d2e9f6b3f",
       "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
       "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
@@ -3581,17 +3682,6 @@
       "category": "industry",
       "published_at": "2026-11-30T22:19:21Z",
       "summary": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
-      "date_type": "published"
-    },
-    {
-      "id": "10d2162787d225ebcdd5",
-      "title": "State of Open Source on Hugging Face: Fall 2026",
-      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-      "source": "Hugging Face Blog",
-      "source_id": "hf-blog",
-      "category": "opensource",
-      "published_at": "2026-11-30T22:15:02Z",
-      "summary": "",
       "date_type": "published"
     },
     {
@@ -3672,62 +3762,6 @@
       "date_type": "published"
     },
     {
-      "id": "e011a20262df1a432955",
-      "title": "b12881: vulkan: add fp8 and scaled matmul support (#29791)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12881",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-11-30T18:22:22Z",
-      "summary": "vulkan: add fp8 and scaled matmul support remove supports_op rejection, reject unaligned src, fix get_rows issue add f8 copy pipelines fix test issue handle strided scale-views fixes after review use get_rows, not quant, use fastdiv for scaling shader fix test issue fix missing …",
-      "date_type": "updated"
-    },
-    {
-      "id": "ee12b196010d258b529d",
-      "title": "b12880: jinja : use python semantics for the modulo operator (#33336)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12880",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-11-30T18:15:12Z",
-      "summary": "Assisted-by: Claude",
-      "date_type": "updated"
-    },
-    {
-      "id": "fdea6a1c0e59a3c40b48",
-      "title": "b12879: llama: Fix the Clef-Flash model loading crash on arm cpus (#32962)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12879",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-11-30T18:09:20Z",
-      "summary": "fix crash while loading clef model on arm cpu Add has_lm_head() judgement in qwen35 for clef models add comment for LLM_TENSOR_OUTPUT_LEXICAL tensor type Update src/llama-arch.cpp Co-authored-by: Xuan-Son Nguyen thichthat@gmail.com",
-      "date_type": "updated"
-    },
-    {
-      "id": "9a2ddf70167e1e60640f",
-      "title": "新模型：poseljacob/Inkling-2-Mini-tweet-v5",
-      "url": "https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5",
-      "source": "Hugging Face · Models",
-      "source_id": "hf-models",
-      "category": "opensource",
-      "published_at": "2026-11-30T18:02:07Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：498",
-      "item_type": "model",
-      "date_type": "created"
-    },
-    {
-      "id": "e04182acbd0e86ab4057",
-      "title": "b12878",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12878",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-11-30T17:32:15Z",
-      "summary": "CUDA: one thread per row for soft_max and sum_rows on short rows ( #33 …",
-      "date_type": "updated"
-    },
-    {
       "id": "86a440ff410756a139d0",
       "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
       "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
@@ -3780,39 +3814,6 @@
       "category": "industry",
       "published_at": "2026-11-30T16:15:45Z",
       "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
-      "date_type": "published"
-    },
-    {
-      "id": "03f5a2031dd52d2c1d87",
-      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-11-30T15:59:45Z",
-      "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.",
-      "date_type": "published"
-    },
-    {
-      "id": "8c4623b15ddfa23aa269",
-      "title": "Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia",
-      "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-11-30T15:45:19Z",
-      "summary": "Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.",
-      "date_type": "published"
-    },
-    {
-      "id": "b4044ef81a9ea897e202",
-      "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
-      "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
-      "source": "The Verge AI",
-      "source_id": "the-verge",
-      "category": "industry",
-      "published_at": "2026-11-30T15:15:41Z",
-      "summary": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Sir…",
       "date_type": "published"
     },
     {
@@ -4491,7 +4492,7 @@
       "category": "industry",
       "url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
       "ok": true,
-      "count": 27,
+      "count": 26,
       "message": "正常"
     },
     {
@@ -4545,7 +4546,7 @@
       "category": "opensource",
       "url": "https://github.com/huggingface/transformers/releases.atom",
       "ok": true,
-      "count": 7,
+      "count": 6,
       "message": "正常"
     },
     {

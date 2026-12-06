@@ -1,11 +1,55 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-05T19:19:15Z",
-  "last_success_at": "2026-12-05T19:19:15Z",
+  "last_attempt_at": "2026-12-06T01:44:18Z",
+  "last_success_at": "2026-12-06T01:44:18Z",
   "status": "ok",
   "successful_sources": 17,
   "total_sources": 17,
   "items": [
+    {
+      "id": "419738960653c5237d05",
+      "title": "b13023",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13023",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-05T22:54:47Z",
+      "summary": "hexagon: optimized Gated Delta Net and improved fusion ( #33831 ) hexagon : optimize chunked HMX GATED_DELTA_NET prefill Eliminate vscatter/vextract, add 2-group HMX/HVX ping-pong, odd-stride VTCM bank padding, Wave 4 HVX micro-kernels, deep HMX GEMMs, dual_hvx, and ddr_spad_bas…",
+      "date_type": "updated"
+    },
+    {
+      "id": "ea1ea82aff364a7e6d64",
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "source": "The Verge AI",
+      "source_id": "the-verge",
+      "category": "industry",
+      "published_at": "2026-12-05T22:46:47Z",
+      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to can…",
+      "date_type": "published"
+    },
+    {
+      "id": "30dcb36e482c6904992c",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-05T20:22:40Z",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "date_type": "published"
+    },
+    {
+      "id": "5eba77a44ffc04eb19c8",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "source": "The Verge AI",
+      "source_id": "the-verge",
+      "category": "industry",
+      "published_at": "2026-12-05T19:49:32Z",
+      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed th…",
+      "date_type": "published"
+    },
     {
       "id": "5b5935909a68680576d4",
       "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
@@ -225,6 +269,18 @@
       "published_at": "2026-12-05T00:14:47Z",
       "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
       "date_type": "published"
+    },
+    {
+      "id": "566c899ffa75d4e0082d",
+      "title": "新模型：sliderforthewin/Looped-Qwen4-35B-A3B",
+      "url": "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B",
+      "source": "Hugging Face · Models",
+      "source_id": "hf-models",
+      "category": "opensource",
+      "published_at": "2026-12-05T00:03:40Z",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：164",
+      "item_type": "model",
+      "date_type": "created"
     },
     {
       "id": "62fe5973a4adfc0f3ce4",
@@ -587,7 +643,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-04T06:23:33Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：614",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：730",
       "item_type": "model",
       "date_type": "created"
     },
@@ -599,7 +655,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-04T05:56:38Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：359",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：415",
       "item_type": "model",
       "date_type": "created"
     },
@@ -611,7 +667,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-04T05:44:10Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：134",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：208",
       "item_type": "model",
       "date_type": "created"
     },
@@ -1624,7 +1680,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-04T03:04:45Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：256",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：302",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2428,7 +2484,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-03T04:11:31Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：1735",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：1834",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2440,7 +2496,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-03T02:46:44Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：483",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：514",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2452,7 +2508,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-03T02:45:46Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：5026",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：5228",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2794,7 +2850,7 @@
       "source_id": "openai",
       "category": "official",
       "published_at": "2026-12-02T08:00:00Z",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
       "date_type": "published"
     },
     {
@@ -2894,7 +2950,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-02T00:04:35Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：392",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：433",
       "item_type": "model",
       "date_type": "created"
     },
@@ -3280,7 +3336,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-01T15:39:56Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：319",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：355",
       "item_type": "model",
       "date_type": "created"
     },
@@ -3645,7 +3701,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-11-30T18:02:07Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：422",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：472",
       "item_type": "model",
       "date_type": "created"
     },
@@ -3716,17 +3772,6 @@
       "date_type": "published"
     },
     {
-      "id": "3d3404cbac263a43d237",
-      "title": "b12877: ggml : add HRX backend (experimental, TinyStories-15M) (#32700)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12877",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-11-30T16:16:32Z",
-      "summary": "ggml : add HRX backend (experimental, TinyStories-15M) New ggml backend for AMD GPUs using the HRX runtime. Kernels are written in Loom and JIT-compiled at first use. Ops are dispatched one node at a time; shapes and strides are passed as launch scalars. This version has only th…",
-      "date_type": "updated"
-    },
-    {
       "id": "54c0abd8cb0068271153",
       "title": "Nvidia tightens chip controls with new hires and tracking requirements",
       "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
@@ -3760,17 +3805,6 @@
       "date_type": "published"
     },
     {
-      "id": "94a4709532ba6ba7dcba",
-      "title": "b12873: gguf: reject keys and tensor names containing NUL bytes (#33355)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12873",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-11-30T15:30:43Z",
-      "summary": "gguf: reject keys and tensor names containing NUL bytes Keys and tensor names are compared as full strings when checking for duplicates, but looked up as C strings by gguf_find_key and ggml_set_name. A key such as tokenizer.chat_template0x therefore shadows the real key for llam…",
-      "date_type": "updated"
-    },
-    {
       "id": "b4044ef81a9ea897e202",
       "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
       "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
@@ -3779,39 +3813,6 @@
       "category": "industry",
       "published_at": "2026-11-30T15:15:41Z",
       "summary": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Sir…",
-      "date_type": "published"
-    },
-    {
-      "id": "e84826799faf6e6f5d49",
-      "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
-      "source": "The Verge AI",
-      "source_id": "the-verge",
-      "category": "industry",
-      "published_at": "2026-11-30T15:10:04Z",
-      "summary": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed…",
-      "date_type": "published"
-    },
-    {
-      "id": "fa8f94516a7e5965c471",
-      "title": "Apple strikes deals with news publishers to make Siri AI more useful",
-      "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-11-30T15:05:53Z",
-      "summary": "As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.",
-      "date_type": "published"
-    },
-    {
-      "id": "d56ac25a47498a790203",
-      "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
-      "source": "The Verge AI",
-      "source_id": "the-verge",
-      "category": "industry",
-      "published_at": "2026-11-30T15:03:11Z",
-      "summary": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer,…",
       "date_type": "published"
     },
     {
@@ -3914,17 +3915,6 @@
       "date_type": "published"
     },
     {
-      "id": "a3c9028eefd69cfd15ff",
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "source": "OpenAI",
-      "source_id": "openai",
-      "category": "official",
-      "published_at": "2026-11-24T00:00:00Z",
-      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-      "date_type": "published"
-    },
-    {
       "id": "89a905d5eae9fa3ef5a8",
       "title": "How iFood scales coding agents across 15,000 repositories",
       "url": "https://openai.com/business/customer-stories/ifood",
@@ -3933,6 +3923,17 @@
       "category": "official",
       "published_at": "2026-11-24T00:00:00Z",
       "summary": "",
+      "date_type": "published"
+    },
+    {
+      "id": "a3c9028eefd69cfd15ff",
+      "title": "Clay helps sales teams win with Codex and ChatGPT",
+      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "source": "OpenAI",
+      "source_id": "openai",
+      "category": "official",
+      "published_at": "2026-11-24T00:00:00Z",
+      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
       "date_type": "published"
     },
     {

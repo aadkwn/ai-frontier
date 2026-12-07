@@ -1,11 +1,121 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-06T19:20:04Z",
-  "last_success_at": "2026-12-06T19:20:04Z",
-  "status": "partial",
-  "successful_sources": 16,
+  "last_attempt_at": "2026-12-07T01:54:22Z",
+  "last_success_at": "2026-12-07T01:54:22Z",
+  "status": "ok",
+  "successful_sources": 17,
   "total_sources": 17,
   "items": [
+    {
+      "id": "682c7ba655216f8d750d",
+      "title": "b13041",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13041",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-07T00:14:40Z",
+      "summary": "server: fix for templates dropping media marker ( #33933 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/77232235 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCF…",
+      "date_type": "updated"
+    },
+    {
+      "id": "cc3c5bc5abdedd070d9c",
+      "title": "b13040",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13040",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-06T23:56:13Z",
+      "summary": "server : add named tool support for anthropic ( #33931 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/77227483 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFra…",
+      "date_type": "updated"
+    },
+    {
+      "id": "e59fcb699ad5d08064ec",
+      "title": "b13039",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13039",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-06T23:37:16Z",
+      "summary": "sycl: XMX enablement 1/4 - XMX Compat layer ( #32728 ) Co-authored-by: cwriter cwriter@localhost Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/77221998 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabl…",
+      "date_type": "updated"
+    },
+    {
+      "id": "5c236233b6a1d0b3107c",
+      "title": "b13037",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13037",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-06T22:51:47Z",
+      "summary": "CUDA: speed up im2col when IC KH KW is small ( #33791 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/77212740 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFram…",
+      "date_type": "updated"
+    },
+    {
+      "id": "4dcd4f792f96d82e2007",
+      "title": "b13036",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13036",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-06T22:38:01Z",
+      "summary": "cuda : fuse 3-op SIGMOID -> SCALE -> DSV4_HC_POST for qwen4exp ( #33707 ) Assisted-by: Antigravity Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/77209690 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI ena…",
+      "date_type": "updated"
+    },
+    {
+      "id": "d0a74edfa420a9ac31e7",
+      "title": "b13035",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13035",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-06T22:19:51Z",
+      "summary": "HIP: implement a dpp path for warp_prefix_inclusive_sum ( #32867 ) ggml-cuda: hip: change warp_prefix_inclusive_sum to dpp ggml-cuda: hip: fix DPP identity permutation encoding Update ggml/src/ggml-cuda/common.cuh Co-authored-by: uvos devnull@uvos.xyz Update ggml/src/ggml-cuda/c…",
+      "date_type": "updated"
+    },
+    {
+      "id": "2a85c7e34ed3dd7f116b",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-06T21:42:49Z",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "date_type": "published"
+    },
+    {
+      "id": "b6ed7718b1b909900c2b",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-06T21:03:40Z",
+      "summary": "This was probably inevitable.",
+      "date_type": "published"
+    },
+    {
+      "id": "5a04c1dedaceb89b51d9",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-06T20:29:22Z",
+      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "date_type": "published"
+    },
+    {
+      "id": "b4e8a581183892657a5a",
+      "title": "v0.35.0rc2: [XPU][CI]Fix (BMG) Qwen3-30B + V1 KV Connector path issue (#71451)",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc2",
+      "source": "GitHub · vLLM",
+      "source_id": "github-vllm",
+      "category": "opensource",
+      "published_at": "2026-12-06T19:43:58Z",
+      "summary": "Signed-off-by: zengxian xiangdong.zeng@intel.com Co-authored-by: vllm-agent claw@inferact.ai (cherry picked from commit 1920eae )",
+      "date_type": "updated"
+    },
     {
       "id": "18f6b38642a2a9b7f2c4",
       "title": "b13034",
@@ -37,17 +147,6 @@
       "category": "opensource",
       "published_at": "2026-12-06T18:56:22Z",
       "summary": "CUDA: skip the slots with id -1 in MUL_MAT_ID and ADD_ID ( #33618 ) CUDA: skip the slots with id -1 in MUL_MAT_ID and ADD_ID An id of -1 skips the slot ( #26631 ): MUL_MAT_ID gives a zero row for it and ADD_ID a copy of src0. The CUDA backend did not do this, so test-backend-ops…",
-      "date_type": "updated"
-    },
-    {
-      "id": "d0a74edfa420a9ac31e7",
-      "title": "b13035: HIP: implement a dpp path for warp_prefix_inclusive_sum (#32867)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13035",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-06T17:30:23Z",
-      "summary": "ggml-cuda: hip: change warp_prefix_inclusive_sum to dpp ggml-cuda: hip: fix DPP identity permutation encoding Update ggml/src/ggml-cuda/common.cuh Co-authored-by: uvos devnull@uvos.xyz Update ggml/src/ggml-cuda/common.cuh Co-authored-by: uvos devnull@uvos.xyz Update ggml/src/ggm…",
       "date_type": "updated"
     },
     {
@@ -212,7 +311,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-05T18:27:15Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：332",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：547",
       "item_type": "model",
       "date_type": "created"
     },
@@ -422,7 +521,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-05T00:03:40Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：229",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：242",
       "item_type": "model",
       "date_type": "created"
     },
@@ -665,7 +764,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-04T14:01:48Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：225",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：247",
       "item_type": "model",
       "date_type": "created"
     },
@@ -776,7 +875,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-04T06:33:16Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：194",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：345",
       "item_type": "model",
       "date_type": "created"
     },
@@ -799,7 +898,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-04T06:23:33Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：1022",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：1095",
       "item_type": "model",
       "date_type": "created"
     },
@@ -811,7 +910,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-04T05:56:38Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：686",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：723",
       "item_type": "model",
       "date_type": "created"
     },
@@ -823,7 +922,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-04T05:44:10Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：276",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：302",
       "item_type": "model",
       "date_type": "created"
     },
@@ -1836,7 +1935,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-04T03:04:45Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：356",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：378",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2640,7 +2739,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-03T04:11:31Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：2051",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：2139",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2652,7 +2751,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-03T02:46:44Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：543",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：550",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2664,7 +2763,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-03T02:45:46Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：5718",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：5868",
       "item_type": "model",
       "date_type": "created"
     },
@@ -3106,7 +3205,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-02T00:04:35Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：454",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：463",
       "item_type": "model",
       "date_type": "created"
     },
@@ -3542,17 +3641,6 @@
       "date_type": "created"
     },
     {
-      "id": "2de924d1d5805c9f0ebf",
-      "title": "b12900",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12900",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-01T14:23:02Z",
-      "summary": "server : unblock server_response readers on termination ( #33404 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/74660978 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64)…",
-      "date_type": "updated"
-    },
-    {
       "id": "80d45f56748b03f3f3ee",
       "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
       "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
@@ -3562,39 +3650,6 @@
       "published_at": "2026-12-01T14:00:00Z",
       "summary": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
       "date_type": "published"
-    },
-    {
-      "id": "4f0e0b7c495c3890e51d",
-      "title": "b12901: server: background tasks for the built-in shell tool (#33391)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12901",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-01T13:12:38Z",
-      "summary": "server: add background tasks to the built-in tools exec_shell_command can now run a command in the background (background: true), for dev servers, builds or downloads. The call returns right away with a task id, and the task keeps running until it exits or is stopped. Tasks belo…",
-      "date_type": "updated"
-    },
-    {
-      "id": "8d5e481fa22d7c15e7ef",
-      "title": "b12898",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12898",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-01T12:43:34Z",
-      "summary": "model : add Apertus v1.5 text support ( #32880 ) apertus : add v1.5 text support and vocabulary validation Assisted-by: Codex chat : add Apertus v1.5 template and tool-call parsing Assisted-by: Codex mtmd : add Apertus vision support and discrete token transport Assisted-by: Cod…",
-      "date_type": "updated"
-    },
-    {
-      "id": "7e7d85b23063375b624f",
-      "title": "b12897",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12897",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-01T12:22:12Z",
-      "summary": "vulkan: enable split-K for GQA batches above the tile row count ( #32097 ) vulkan: enable split-K for GQA steps above tile row count Assisted-by: Codex Simplify test cases for flash attention extension Removed nested loops for test cases with variable parameters and replaced wit…",
-      "date_type": "updated"
     },
     {
       "id": "9e45f8192bad72371684",
@@ -3617,28 +3672,6 @@
       "published_at": "2026-12-01T11:48:41Z",
       "summary": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\". In its announcement, Valve said it needs time to improve its build review process around a significant influx in…",
       "date_type": "published"
-    },
-    {
-      "id": "842a5aa45670a8c34191",
-      "title": "b12899: metal : keep the MUL_MAT weight scale off skipped MoE slots (#33430)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12899",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-01T10:37:31Z",
-      "summary": "metal : keep skipped MoE slots unscaled with a per-tensor scale kernel_mul_mat_scale reads the expert ids only when the weight scale is per-expert or per-channel-per-expert, so a per-tensor scale also scaled the slots of a skipped expert. The MoE matmul kernels zero those slots,…",
-      "date_type": "updated"
-    },
-    {
-      "id": "63ffb64f35fceaa87a58",
-      "title": "b12896",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12896",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-01T09:16:55Z",
-      "summary": "jinja : make functions truthy and give them no attributes ( #33419 )",
-      "date_type": "updated"
     },
     {
       "id": "13feb7d0d786a33ebdc1",
@@ -3781,39 +3814,6 @@
       "category": "official",
       "published_at": "2026-11-30T17:00:00Z",
       "summary": "",
-      "date_type": "published"
-    },
-    {
-      "id": "b991b765853a170dcca2",
-      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-11-30T17:00:00Z",
-      "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
-      "date_type": "published"
-    },
-    {
-      "id": "60eb46be189f059d6132",
-      "title": "Google backtracks on controversial AI training policy",
-      "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-11-30T16:44:41Z",
-      "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
-      "date_type": "published"
-    },
-    {
-      "id": "54c0abd8cb0068271153",
-      "title": "Nvidia tightens chip controls with new hires and tracking requirements",
-      "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-11-30T16:15:45Z",
-      "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
       "date_type": "published"
     },
     {
@@ -4437,9 +4437,9 @@
       "name": "Google DeepMind",
       "category": "official",
       "url": "https://deepmind.google/blog/rss.xml",
-      "ok": false,
-      "count": 0,
-      "message": "not well-formed (invalid token): line 1, column 0"
+      "ok": true,
+      "count": 18,
+      "message": "正常"
     },
     {
       "id": "google-ai",
@@ -4537,7 +4537,7 @@
       "category": "opensource",
       "url": "https://github.com/vllm-project/vllm/releases.atom",
       "ok": true,
-      "count": 9,
+      "count": 10,
       "message": "正常"
     },
     {

@@ -1,11 +1,165 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-11T10:19:49Z",
-  "last_success_at": "2026-12-11T10:19:49Z",
+  "last_attempt_at": "2026-12-12T04:16:25Z",
+  "last_success_at": "2026-12-12T04:16:25Z",
   "status": "partial",
   "successful_sources": 16,
   "total_sources": 17,
   "items": [
+    {
+      "id": "6913132630c2d3374908",
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-12T00:11:21Z",
+      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+      "date_type": "published"
+    },
+    {
+      "id": "bf81f85f80fb0163437b",
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "source": "The Verge AI",
+      "source_id": "the-verge",
+      "category": "industry",
+      "published_at": "2026-12-11T23:13:05Z",
+      "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI,…",
+      "date_type": "published"
+    },
+    {
+      "id": "a2eb26cd40fb67a78120",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-11T20:57:05Z",
+      "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+      "date_type": "published"
+    },
+    {
+      "id": "c530ccf1893932c2fbed",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "OpenAI",
+      "source_id": "openai",
+      "category": "official",
+      "published_at": "2026-12-11T19:00:00Z",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "date_type": "published"
+    },
+    {
+      "id": "0377ef84a0e9eaf74531",
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "source": "The Verge AI",
+      "source_id": "the-verge",
+      "category": "industry",
+      "published_at": "2026-12-11T19:00:00Z",
+      "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can …",
+      "date_type": "published"
+    },
+    {
+      "id": "b827c50a7456b365e039",
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-11T16:10:27Z",
+      "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+      "date_type": "published"
+    },
+    {
+      "id": "3ba506ed22e3b9baecbc",
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-11T16:05:06Z",
+      "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+      "date_type": "published"
+    },
+    {
+      "id": "e35f5455754c472157fa",
+      "title": "Jensen Huang had another bad day in Congress",
+      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-11T15:59:27Z",
+      "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+      "date_type": "published"
+    },
+    {
+      "id": "c7e5fbfad4d2aeeec205",
+      "title": "v0.40.22",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
+      "source": "GitHub · Ollama",
+      "source_id": "github-ollama",
+      "category": "opensource",
+      "published_at": "2026-12-11T15:53:01Z",
+      "summary": "Conversation paging Ollama's MLX runtime now pages inactive conversations to disk and restores them when you come back. Returning to a long chat after the model was unloaded, another model was used, or Ollama restarted, picks up from the last saved checkpoint instead of reproces…",
+      "date_type": "updated"
+    },
+    {
+      "id": "c15bef7450e2c4bc4043",
+      "title": "Patch release v5.27.1",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.1",
+      "source": "GitHub · Transformers",
+      "source_id": "github-transformers",
+      "category": "opensource",
+      "published_at": "2026-12-11T15:39:17Z",
+      "summary": "Patch release v5.27.1 This patch fixes a few issues for Inkling 2 and other minor problems. See the full list below: Keep the Inkling 2 Loop message gates' down_proj out of quantization ( #51740 ) by @qgallouedec Move Inkling 2's relative bias and dynamic conv into named functio…",
+      "date_type": "updated"
+    },
+    {
+      "id": "b3cba180a81f7dd03301",
+      "title": "The minimalist phones are starting to figure it out",
+      "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+      "source": "The Verge AI",
+      "source_id": "the-verge",
+      "category": "industry",
+      "published_at": "2026-12-11T15:00:00Z",
+      "summary": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light has added some of those things to its phones; the Light Pho…",
+      "date_type": "published"
+    },
+    {
+      "id": "6a56f766ef28d043fef3",
+      "title": "Meta’s Muse Charm is a little too cute",
+      "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+      "source": "The Verge AI",
+      "source_id": "the-verge",
+      "category": "industry",
+      "published_at": "2026-12-11T13:00:00Z",
+      "summary": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of hardware into your hands that isn't […]",
+      "date_type": "published"
+    },
+    {
+      "id": "afe76e65272a854f0524",
+      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "source": "The Verge AI",
+      "source_id": "the-verge",
+      "category": "industry",
+      "published_at": "2026-12-11T13:00:00Z",
+      "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their A…",
+      "date_type": "published"
+    },
+    {
+      "id": "0cfb18cf51befbd1f9cd",
+      "title": "b13190: release : remove macos-cpu x64 job (#34402)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13190",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-11T11:33:09Z",
+      "summary": "The macOS x64 release build is no longer produced, so the matrix entry is removed from the release workflow and the corresponding download link is dropped from the release notes. Assisted-by: dsh:llama.cpp/ggml-org/Qwen4-35B-A3B-GGUF (RTX 5090 32GB, DDR5 128GB)",
+      "date_type": "updated"
+    },
     {
       "id": "15192b221ddbcae2e87e",
       "title": "After outcry, Chamberlain decides it doesn’t own your data",
@@ -48,17 +202,6 @@
       "category": "opensource",
       "published_at": "2026-12-11T06:02:23Z",
       "summary": "rpc : do not run custom ops on the server ( #34302 ) The op params of a custom op are client pointers: a function and its userdata, or the id string of an internal op. The server called the backend supports_op on them, and the CPU backend read the id string of ggml_internal_top_…",
-      "date_type": "updated"
-    },
-    {
-      "id": "c7e5fbfad4d2aeeec205",
-      "title": "v0.40.22",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
-      "source": "GitHub · Ollama",
-      "source_id": "github-ollama",
-      "category": "opensource",
-      "published_at": "2026-12-11T05:31:13Z",
-      "summary": "What's Changed renderers: advertise only Qwen4's reasoning effort levels by @dhiltgen in #20178 inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in #20127 mlxrunner: persist inactive conversation caches by @dhiltgen in #19745 llm: give EmbeddingGemma 2 images the referenc…",
       "date_type": "updated"
     },
     {
@@ -1070,7 +1213,7 @@
       "source_id": "techcrunch",
       "category": "industry",
       "published_at": "2026-12-11T00:55:42Z",
-      "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+      "summary": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
       "date_type": "published"
     },
     {
@@ -1083,6 +1226,39 @@
       "published_at": "2026-12-11T00:51:42Z",
       "summary": "opencl: bug fix, do not fuse the q4_K gate/up GLU when its output ove…",
       "date_type": "updated"
+    },
+    {
+      "id": "e81222d1930030d56abf",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source": "OpenAI",
+      "source_id": "openai",
+      "category": "official",
+      "published_at": "2026-12-11T00:00:00Z",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "date_type": "published"
+    },
+    {
+      "id": "3b891474f1ec041d53fe",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "source": "Hugging Face Blog",
+      "source_id": "hf-blog",
+      "category": "opensource",
+      "published_at": "2026-12-11T00:00:00Z",
+      "summary": "",
+      "date_type": "published"
+    },
+    {
+      "id": "5232e4b68b587092bc7d",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "source": "Hugging Face Blog",
+      "source_id": "hf-blog",
+      "category": "opensource",
+      "published_at": "2026-12-11T00:00:00Z",
+      "summary": "",
+      "date_type": "published"
     },
     {
       "id": "478623b583fdfdd4bc02",
@@ -1204,6 +1380,17 @@
       "published_at": "2026-12-10T17:25:57Z",
       "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
       "date_type": "published"
+    },
+    {
+      "id": "85ff1af3f688dd959131",
+      "title": "b13178: model: add Dspark Spark2.5 support (#34316)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13178",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-10T17:23:13Z",
+      "summary": "update for #32016 Signed-off-by: Septend-fun 916953947@qq.com fix in Spark2.5 draft support Signed-off-by: Septend-fun 916953947@qq.com convert rope params name simplify spark2.5 judgement add spark draft convert refactor & fix for Spark DSpark rebase & fix fix formating issue S…",
+      "date_type": "updated"
     },
     {
       "id": "41dccbe94152f3528219",
@@ -3050,7 +3237,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-08T01:40:01Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：671",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：1137",
       "item_type": "model",
       "date_type": "created"
     },
@@ -3073,7 +3260,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-07T23:56:07Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：358",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：416",
       "item_type": "model",
       "date_type": "created"
     },
@@ -3283,7 +3470,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-07T16:20:48Z",
-      "summary": "新模型仓库 · 许可证：cc-by-4.0 · 喜欢数：326",
+      "summary": "新模型仓库 · 许可证：cc-by-4.0 · 喜欢数：383",
       "item_type": "model",
       "date_type": "created"
     },
@@ -3340,39 +3527,6 @@
       "category": "industry",
       "published_at": "2026-12-07T14:00:00Z",
       "summary": "Nobel laureate Demis Hassabis discussed the technology’s potential to transform scientific discovery in a conversation with MIT President Sally Kornbluth.",
-      "date_type": "published"
-    },
-    {
-      "id": "93be3c001e0b5cd0efa6",
-      "title": "Cohere updates its open source transcription model, launches a nano version",
-      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-12-07T14:00:00Z",
-      "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
-      "date_type": "published"
-    },
-    {
-      "id": "42799baf7de67689bbcb",
-      "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
-      "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-12-07T13:00:00Z",
-      "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption.",
-      "date_type": "published"
-    },
-    {
-      "id": "1157ce15155ee67a2c9c",
-      "title": "Welcome to the age of AI paranoia",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
-      "source": "The Verge AI",
-      "source_id": "the-verge",
-      "category": "industry",
-      "published_at": "2026-12-07T12:30:00Z",
-      "summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding into …",
       "date_type": "published"
     },
     {
@@ -3519,39 +3673,6 @@
       "date_type": "updated"
     },
     {
-      "id": "2a85c7e34ed3dd7f116b",
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-12-06T21:42:49Z",
-      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
-      "date_type": "published"
-    },
-    {
-      "id": "b6ed7718b1b909900c2b",
-      "title": "‘SNL’ lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing",
-      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-12-06T21:03:40Z",
-      "summary": "This was probably inevitable.",
-      "date_type": "published"
-    },
-    {
-      "id": "5a04c1dedaceb89b51d9",
-      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-12-06T20:29:22Z",
-      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
-      "date_type": "published"
-    },
-    {
       "id": "b4e8a581183892657a5a",
       "title": "v0.35.0rc2: [XPU][CI]Fix (BMG) Qwen3-30B + V1 KV Connector path issue (#71451)",
       "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc2",
@@ -3574,17 +3695,6 @@
       "date_type": "updated"
     },
     {
-      "id": "2d5f451276cd678ec71e",
-      "title": "Apple could build an App Store for AI agents",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-      "source": "The Verge AI",
-      "source_id": "the-verge",
-      "category": "industry",
-      "published_at": "2026-12-06T19:11:59Z",
-      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman s…",
-      "date_type": "published"
-    },
-    {
       "id": "98f24aada1df6f7205fe",
       "title": "b13033",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13033",
@@ -3594,28 +3704,6 @@
       "published_at": "2026-12-06T18:56:22Z",
       "summary": "CUDA: skip the slots with id -1 in MUL_MAT_ID and ADD_ID ( #33618 ) CUDA: skip the slots with id -1 in MUL_MAT_ID and ADD_ID An id of -1 skips the slot ( #26631 ): MUL_MAT_ID gives a zero row for it and ADD_ID a copy of src0. The CUDA backend did not do this, so test-backend-ops…",
       "date_type": "updated"
-    },
-    {
-      "id": "91ae6dc2d53c57a88fdd",
-      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-12-06T16:32:36Z",
-      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI-detection tool as “infallible.”",
-      "date_type": "published"
-    },
-    {
-      "id": "37a15557d782a08091a4",
-      "title": "YouTube is demonetizing AI music",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-      "source": "The Verge AI",
-      "source_id": "the-verge",
-      "category": "industry",
-      "published_at": "2026-12-06T16:21:15Z",
-      "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for fla…",
-      "date_type": "published"
     },
     {
       "id": "e84b778900c7802314f7",
@@ -3695,17 +3783,6 @@
       "date_type": "updated"
     },
     {
-      "id": "ea1ea82aff364a7e6d64",
-      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-      "source": "The Verge AI",
-      "source_id": "the-verge",
-      "category": "industry",
-      "published_at": "2026-12-05T22:46:47Z",
-      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to can…",
-      "date_type": "published"
-    },
-    {
       "id": "bd4eb2bab6d38593c3fb",
       "title": "b13019",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13019",
@@ -3714,62 +3791,6 @@
       "category": "opensource",
       "published_at": "2026-12-05T18:31:01Z",
       "summary": "ggml-et : fix inline-asm clobbers and constraints in softmax and ssm_scan ( #33689 ) Declare written accumulator registers in the loop inline-asm clobber lists (f20/f21 in softmax_f32.c, f23 in ssm_scan_f32.c), and move the mask-save operand [ms] in softmax_pass1_range from inpu…",
-      "date_type": "updated"
-    },
-    {
-      "id": "1a0b3b89eb0d40e00004",
-      "title": "新模型：ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "source": "Hugging Face · Models",
-      "source_id": "hf-models",
-      "category": "opensource",
-      "published_at": "2026-12-05T18:27:15Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：1538",
-      "item_type": "model",
-      "date_type": "created"
-    },
-    {
-      "id": "d60f509ad1e9ac0f13f0",
-      "title": "b13018",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13018",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-05T18:12:52Z",
-      "summary": "ggml-cpu: add SVE implementation of ggml_gemv_q5_K_8x8_q8_K ( #31736 ) ggml-cpu: add SVE implementation of ggml_gemv_q5_K_8x8_q8_K Add a 256-bit SVE path for the Q5_Kx8 repacked gemv, used when ggml_cpu_get_sve_cnt() == QK8_0 and SVE I8MM is available (the repacked Q5_K dispatch…",
-      "date_type": "updated"
-    },
-    {
-      "id": "fb9be9c5a2d892fae726",
-      "title": "b13017",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13017",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-05T17:46:40Z",
-      "summary": "vulkan: optimize vision encoder performance on AMD RDNA3/4 ( #33800 ) vulkan: extend FA flip shader to handle head widths divisible by eight and partial KV tiles optimize fp16 matmul for vision decoder shapes Website: https://llama.app Attestations: https://github.com/ggml-org/l…",
-      "date_type": "updated"
-    },
-    {
-      "id": "1a6c2d763bdd237a6e35",
-      "title": "b13016",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13016",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-05T16:24:00Z",
-      "summary": "ggml-cpu : move f8_e4m3 dot product locals inside arch guard ( #33810 ) Fixes -Werror=unused-variable on non-AVX x86 targets introduced by #33714 . Assisted-by: dsh:llama.cpp/ggml-org/Qwen4-35B-A3B-GGUF (RTX 5090 32GB, DDR5 128GB) Website: https://llama.app Attestations: https:/…",
-      "date_type": "updated"
-    },
-    {
-      "id": "05bb72815191121f2ce2",
-      "title": "b13015: model : apply control vectors in qwen4exp (#33786)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13015",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-05T15:04:09Z",
-      "summary": "Assisted-by: Claude Opus 5.5 Co-authored-by: eltkey 221709055+eltkeyyy@users.noreply.github.com",
       "date_type": "updated"
     },
     {
@@ -4387,28 +4408,6 @@
       "published_at": "2026-11-18T18:13:42Z",
       "summary": "",
       "date_type": "published"
-    },
-    {
-      "id": "00a064e6720eae62fd0b",
-      "title": "The Gemini app is now available on lower-memory Android devices.",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
-      "source": "Google AI",
-      "source_id": "google-ai",
-      "category": "official",
-      "published_at": "2026-11-18T17:00:00Z",
-      "summary": "",
-      "date_type": "published"
-    },
-    {
-      "id": "184d931227f2504de1a3",
-      "title": "The Silent Consensus",
-      "url": "https://openai.com/index/the-silent-consensus",
-      "source": "OpenAI",
-      "source_id": "openai",
-      "category": "official",
-      "published_at": "2026-11-18T10:00:00Z",
-      "summary": "Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain control of their institutions.",
-      "date_type": "published"
     }
   ],
   "sources": [
@@ -4526,7 +4525,7 @@
       "category": "opensource",
       "url": "https://github.com/vllm-project/vllm/releases.atom",
       "ok": true,
-      "count": 10,
+      "count": 9,
       "message": "正常"
     },
     {
@@ -4535,7 +4534,7 @@
       "category": "opensource",
       "url": "https://github.com/huggingface/transformers/releases.atom",
       "ok": true,
-      "count": 7,
+      "count": 8,
       "message": "正常"
     },
     {

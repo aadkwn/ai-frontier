@@ -1,11 +1,33 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-12T19:50:55Z",
-  "last_success_at": "2026-12-12T19:50:55Z",
+  "last_attempt_at": "2026-12-13T08:40:05Z",
+  "last_success_at": "2026-12-13T08:40:05Z",
   "status": "ok",
   "successful_sources": 17,
   "total_sources": 17,
   "items": [
+    {
+      "id": "16c7fd1a4f79129e8aa6",
+      "title": "b13235",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13235",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-13T02:39:20Z",
+      "summary": "hexagon: support for GGML_HEXAGON_STUB build for testing host-side of…",
+      "date_type": "updated"
+    },
+    {
+      "id": "448c1ad557ea839cd771",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-12T20:50:56Z",
+      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "date_type": "published"
+    },
     {
       "id": "6cdfccfe5e211bc722cc",
       "title": "Researchers derailed AI cyberattacks with video games",
@@ -1679,6 +1701,18 @@
       "date_type": "published"
     },
     {
+      "id": "cf323c6eba2f5923be20",
+      "title": "新模型：SteelmanLabs/Dexter-1-0.8B",
+      "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
+      "source": "Hugging Face · Models",
+      "source_id": "hf-models",
+      "category": "opensource",
+      "published_at": "2026-12-10T13:37:26Z",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：215",
+      "item_type": "model",
+      "date_type": "created"
+    },
+    {
       "id": "026070c9613ba4139f9f",
       "title": "b13173: ggml-zdnn: tile flash attention kv by nnpa_max_dim_idx_size (#34118)",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13173",
@@ -2192,7 +2226,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-09T21:59:57Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：200",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：234",
       "item_type": "model",
       "date_type": "created"
     },
@@ -3326,7 +3360,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-08T01:40:01Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：1185",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：1213",
       "item_type": "model",
       "date_type": "created"
     },
@@ -3349,7 +3383,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-07T23:56:07Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：429",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：437",
       "item_type": "model",
       "date_type": "created"
     },
@@ -3504,20 +3538,9 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-07T18:55:29Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：274",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：334",
       "item_type": "model",
       "date_type": "created"
-    },
-    {
-      "id": "f3ce020785b14be694de",
-      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-      "source": "The Verge AI",
-      "source_id": "the-verge",
-      "category": "industry",
-      "published_at": "2026-12-07T18:26:12Z",
-      "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow…",
-      "date_type": "published"
     },
     {
       "id": "e247d10d144848f42203",
@@ -3560,7 +3583,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-07T16:20:48Z",
-      "summary": "新模型仓库 · 许可证：cc-by-4.0 · 喜欢数：393",
+      "summary": "新模型仓库 · 许可证：cc-by-4.0 · 喜欢数：404",
       "item_type": "model",
       "date_type": "created"
     },
@@ -3782,28 +3805,6 @@
       "category": "opensource",
       "published_at": "2026-12-06T13:37:43Z",
       "summary": "vulkan: Disable BDA for MoltenVK ( #33865 ) vulkan: Disable BDA for MoltenVK Update ggml/src/ggml-vulkan/ggml-vulkan.cpp Co-authored-by: Ruben Ortlam picard12@live.de Co-authored-by: Ruben Ortlam picard12@live.de Website: https://llama.app Attestations: https://github.com/ggml-o…",
-      "date_type": "updated"
-    },
-    {
-      "id": "25d4dfd89bd325328713",
-      "title": "b13028",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13028",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-06T13:16:41Z",
-      "summary": "metal : fix FA kv_rows extra buffer sizing for quantized KV ( #33887 ) Assisted-by: Antigravity Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/77097505 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enable…",
-      "date_type": "updated"
-    },
-    {
-      "id": "5ccde5a7cdaaf4271022",
-      "title": "b13026",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13026",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-06T11:19:00Z",
-      "summary": "vulkan : support strided F32 inputs for OUT_PROD ( #33538 ) vulkan : support strided F32 inputs for OUT_PROD vulkan : simplify OUT_PROD support check sycl : require contiguous src0 for OUT_PROD Assisted-by: OpenAI Codex Website: https://llama.app Attestations: https://github.com…",
       "date_type": "updated"
     },
     {
@@ -4482,7 +4483,7 @@
       "category": "industry",
       "url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
       "ok": true,
-      "count": 30,
+      "count": 28,
       "message": "正常"
     },
     {
@@ -4491,7 +4492,7 @@
       "category": "papers",
       "url": "https://rss.arxiv.org/rss/cs.AI",
       "ok": true,
-      "count": 30,
+      "count": 0,
       "message": "正常"
     },
     {

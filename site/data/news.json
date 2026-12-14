@@ -1,11 +1,99 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-13T08:40:05Z",
-  "last_success_at": "2026-12-13T08:40:05Z",
-  "status": "ok",
-  "successful_sources": 17,
+  "last_attempt_at": "2026-12-14T01:01:48Z",
+  "last_success_at": "2026-12-14T01:01:48Z",
+  "status": "partial",
+  "successful_sources": 16,
   "total_sources": 17,
   "items": [
+    {
+      "id": "7d9bd49f7a3238b9e721",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-13T21:51:05Z",
+      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "date_type": "published"
+    },
+    {
+      "id": "23d7e87b65e56ef8b531",
+      "title": "b13254",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13254",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-13T21:49:22Z",
+      "summary": "opencl: only fuse q4_K gate/up GLU for GLU ops the kernel implements …",
+      "date_type": "updated"
+    },
+    {
+      "id": "dd2749e4ad3172eac5d8",
+      "title": "b13253",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13253",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-13T21:48:26Z",
+      "summary": "opencl: add A7 DP4A GEMM for Q4_0, Q4_K, Q5_K, Q6_K and Q8_0 ( #32510 )",
+      "date_type": "updated"
+    },
+    {
+      "id": "7a434f315a532a2b5d34",
+      "title": "b13252: opencl: check weight widths in fused norm and rms_norm (#34535)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13252",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-13T21:47:27Z",
+      "summary": "The fused kernels assume full-width w and b (rms_norm can only repeat w by whole float4s), so narrower ones were read wrongly or out of bounds. Do not fuse them. Also reject non-F32 norms instead of asserting. This fixes wrong results with Talkie and Muse Spark, which can be rep…",
+      "date_type": "updated"
+    },
+    {
+      "id": "147ee710fd9342b7d31e",
+      "title": "Claude users’ biggest request is AI safety",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-13T19:33:17Z",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "date_type": "published"
+    },
+    {
+      "id": "3a08db5bba24055b4c9c",
+      "title": "b13250: CUDA: FA mask scan reads a mask shared by every sequence (#34597)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13250",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-13T19:17:19Z",
+      "summary": "CUDA: FA mask scan reads a mask shared by every sequence flash_attn_mask_to_KV_max stepped through the mask by sequence*nb[3] while the attention kernels read it at (sequence % ne33)*nb[3]. With one mask shared by several Q sequences (mask->ne[3] == 1, Q->ne[3] > 1) the scan rea…",
+      "date_type": "updated"
+    },
+    {
+      "id": "5c4642ceada790708415",
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-13T16:00:00Z",
+      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "date_type": "published"
+    },
+    {
+      "id": "2cc31cfc788505769965",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-13T15:00:00Z",
+      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "date_type": "published"
+    },
     {
       "id": "16c7fd1a4f79129e8aa6",
       "title": "b13235",
@@ -1708,7 +1796,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-10T13:37:26Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：215",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：265",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2226,7 +2314,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-09T21:59:57Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：234",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：293",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2779,6 +2867,18 @@
       "published_at": "2026-12-08T23:06:51Z",
       "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
       "date_type": "published"
+    },
+    {
+      "id": "ddaaf9106a6cc173ea95",
+      "title": "新模型：Cloudflare/clef-2",
+      "url": "https://huggingface.co/Cloudflare/clef-2",
+      "source": "Hugging Face · Models",
+      "source_id": "hf-models",
+      "category": "opensource",
+      "published_at": "2026-12-08T22:06:42Z",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：226",
+      "item_type": "model",
+      "date_type": "created"
     },
     {
       "id": "c2958e2e2ca572e75f4e",
@@ -3360,7 +3460,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-08T01:40:01Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：1213",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：1368",
       "item_type": "model",
       "date_type": "created"
     },
@@ -3383,20 +3483,9 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-07T23:56:07Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：437",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：488",
       "item_type": "model",
       "date_type": "created"
-    },
-    {
-      "id": "f4bbeef1469b43ded7e2",
-      "title": "Instinct and DoorDash team up for agent-led deliveries",
-      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-12-07T23:21:34Z",
-      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
-      "date_type": "published"
     },
     {
       "id": "3e67b0bca277faaf8e1c",
@@ -3432,17 +3521,6 @@
       "date_type": "updated"
     },
     {
-      "id": "25e08989eeb469a03d4b",
-      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-12-07T21:23:35Z",
-      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
-      "date_type": "published"
-    },
-    {
       "id": "9d613605809dcd2854fe",
       "title": "b13054",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13054",
@@ -3476,17 +3554,6 @@
       "date_type": "updated"
     },
     {
-      "id": "99aa42efd920fcb460fd",
-      "title": "Suno wants to redefine what counts as AI-generated music with new label",
-      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-12-07T20:00:00Z",
-      "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process.",
-      "date_type": "published"
-    },
-    {
       "id": "092eb7f6e8c3904fc1c9",
       "title": "b13050",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13050",
@@ -3509,17 +3576,6 @@
       "date_type": "updated"
     },
     {
-      "id": "ccd3bcffa5f19053ec66",
-      "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
-      "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
-      "source": "Ars Technica AI",
-      "source_id": "ars-technica",
-      "category": "industry",
-      "published_at": "2026-12-07T19:02:43Z",
-      "summary": "Iran posted photos and video of a beached US Saronic Corsair drone boat.",
-      "date_type": "published"
-    },
-    {
       "id": "4260cdd9dab78a3f6901",
       "title": "b13047",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13047",
@@ -3538,7 +3594,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-07T18:55:29Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：334",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：422",
       "item_type": "model",
       "date_type": "created"
     },
@@ -3583,7 +3639,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-07T16:20:48Z",
-      "summary": "新模型仓库 · 许可证：cc-by-4.0 · 喜欢数：404",
+      "summary": "新模型仓库 · 许可证：cc-by-4.0 · 喜欢数：450",
       "item_type": "model",
       "date_type": "created"
     },
@@ -3750,61 +3806,6 @@
       "category": "opensource",
       "published_at": "2026-12-06T19:43:58Z",
       "summary": "Signed-off-by: zengxian xiangdong.zeng@intel.com Co-authored-by: vllm-agent claw@inferact.ai (cherry picked from commit 1920eae )",
-      "date_type": "updated"
-    },
-    {
-      "id": "18f6b38642a2a9b7f2c4",
-      "title": "b13034",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13034",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-06T19:16:19Z",
-      "summary": "test-mtmd-model: Fix MSVC build ( #33811 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/77169321 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: …",
-      "date_type": "updated"
-    },
-    {
-      "id": "98f24aada1df6f7205fe",
-      "title": "b13033",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13033",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-06T18:56:22Z",
-      "summary": "CUDA: skip the slots with id -1 in MUL_MAT_ID and ADD_ID ( #33618 ) CUDA: skip the slots with id -1 in MUL_MAT_ID and ADD_ID An id of -1 skips the slot ( #26631 ): MUL_MAT_ID gives a zero row for it and ADD_ID a copy of src0. The CUDA backend did not do this, so test-backend-ops…",
-      "date_type": "updated"
-    },
-    {
-      "id": "e84b778900c7802314f7",
-      "title": "b13032",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13032",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-06T15:29:25Z",
-      "summary": "hexagon: support for mixed quant types in fused MUL_MAT_NX ( #33861 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/77125771 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x…",
-      "date_type": "updated"
-    },
-    {
-      "id": "99dc2720781b0cc5b734",
-      "title": "b13030",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13030",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-06T13:56:17Z",
-      "summary": "metal : add native F8_E4M3 support ( #33533 ) metal : add native F8_E4M3 support Add F8_E4M3 dequantization and kernels for MUL_MAT, MUL_MAT_ID, GET_ROWS, CPY, ADD and FLASH_ATTN_EXT. F8 MUL_MAT with unaligned k falls back to the mat-vec path. FLASH_ATTN_EXT covers the F16 FA he…",
-      "date_type": "updated"
-    },
-    {
-      "id": "c5cae272e64c5c0e4b8f",
-      "title": "b13029",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13029",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-06T13:37:43Z",
-      "summary": "vulkan: Disable BDA for MoltenVK ( #33865 ) vulkan: Disable BDA for MoltenVK Update ggml/src/ggml-vulkan/ggml-vulkan.cpp Co-authored-by: Ruben Ortlam picard12@live.de Co-authored-by: Ruben Ortlam picard12@live.de Website: https://llama.app Attestations: https://github.com/ggml-o…",
       "date_type": "updated"
     },
     {
@@ -4428,9 +4429,9 @@
       "name": "Google DeepMind",
       "category": "official",
       "url": "https://deepmind.google/blog/rss.xml",
-      "ok": true,
-      "count": 20,
-      "message": "正常"
+      "ok": false,
+      "count": 0,
+      "message": "not well-formed (invalid token): line 1, column 0"
     },
     {
       "id": "google-ai",
@@ -4447,7 +4448,7 @@
       "category": "official",
       "url": "https://mistral.ai/news/rss",
       "ok": true,
-      "count": 8,
+      "count": 7,
       "message": "正常"
     },
     {
@@ -4528,7 +4529,7 @@
       "category": "opensource",
       "url": "https://github.com/vllm-project/vllm/releases.atom",
       "ok": true,
-      "count": 8,
+      "count": 7,
       "message": "正常"
     },
     {
@@ -4537,7 +4538,7 @@
       "category": "opensource",
       "url": "https://github.com/huggingface/transformers/releases.atom",
       "ok": true,
-      "count": 8,
+      "count": 7,
       "message": "正常"
     },
     {

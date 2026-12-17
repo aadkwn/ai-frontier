@@ -1,11 +1,220 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-17T13:16:04Z",
-  "last_success_at": "2026-12-17T13:16:04Z",
+  "last_attempt_at": "2026-12-17T18:30:14Z",
+  "last_success_at": "2026-12-17T18:30:14Z",
   "status": "ok",
   "successful_sources": 17,
   "total_sources": 17,
   "items": [
+    {
+      "id": "c6e30482fdcec9cfc9d4",
+      "title": "b13432",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13432",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-17T18:30:14Z",
+      "summary": "cuda, ggml : fix compiler warnings ( #34896 ) cuda : fix unused variable warnings fattn-mma-f16.cuh: KV_indirection is only used by the multi-stage loading path, so declare it there instead of at function scope mmvf.cu: mark the FP8 path tmpx_gate as maybe_unused, matching the B…",
+      "date_type": "updated"
+    },
+    {
+      "id": "a7698175fa0aa77818f3",
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-17T18:29:37Z",
+      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "date_type": "published"
+    },
+    {
+      "id": "26bf876358f1e7adae81",
+      "title": "You can use Claude to dictate text in other apps and websites now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "source": "The Verge AI",
+      "source_id": "the-verge",
+      "category": "industry",
+      "published_at": "2026-12-17T18:12:25Z",
+      "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a …",
+      "date_type": "published"
+    },
+    {
+      "id": "e5f0b4156fa3d4def0af",
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-17T18:09:35Z",
+      "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+      "date_type": "published"
+    },
+    {
+      "id": "96e93181cf895db75f24",
+      "title": "Meta’s Muse wants to be the voice of your app",
+      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-17T18:00:31Z",
+      "summary": "The same model powering Muse's voice interactions is now available to developers.",
+      "date_type": "published"
+    },
+    {
+      "id": "0cdb6ac63772f77f75a7",
+      "title": "Claude will now let you trigger tasks and write emails by voice",
+      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-17T18:00:08Z",
+      "summary": "Claude can also now live translate a conversation with another person",
+      "date_type": "published"
+    },
+    {
+      "id": "ee706ac258555a120e84",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "source": "Hugging Face Blog",
+      "source_id": "hf-blog",
+      "category": "opensource",
+      "published_at": "2026-12-17T17:52:43Z",
+      "summary": "",
+      "date_type": "published"
+    },
+    {
+      "id": "aa3ea7c82288f40e2443",
+      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-17T17:42:57Z",
+      "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+      "date_type": "published"
+    },
+    {
+      "id": "87588e29dd0215bb9508",
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "source": "OpenAI",
+      "source_id": "openai",
+      "category": "official",
+      "published_at": "2026-12-17T17:00:00Z",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "date_type": "published"
+    },
+    {
+      "id": "c55ac896ce09b9587d80",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "source": "Google AI",
+      "source_id": "google-ai",
+      "category": "official",
+      "published_at": "2026-12-17T17:00:00Z",
+      "summary": "",
+      "date_type": "published"
+    },
+    {
+      "id": "e5453592470cc1dfb238",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "source": "Google AI",
+      "source_id": "google-ai",
+      "category": "official",
+      "published_at": "2026-12-17T17:00:00Z",
+      "summary": "",
+      "date_type": "published"
+    },
+    {
+      "id": "1469eee7245802b591ff",
+      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-17T17:00:00Z",
+      "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+      "date_type": "published"
+    },
+    {
+      "id": "a12bc9dd0fdde736c93c",
+      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-17T15:21:16Z",
+      "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+      "date_type": "published"
+    },
+    {
+      "id": "5fecc9d7a6dd8665369b",
+      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "source": "The Verge AI",
+      "source_id": "the-verge",
+      "category": "industry",
+      "published_at": "2026-12-17T15:00:00Z",
+      "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her ext…",
+      "date_type": "published"
+    },
+    {
+      "id": "e8802cddc07290ff57f8",
+      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-17T14:30:22Z",
+      "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
+      "date_type": "published"
+    },
+    {
+      "id": "e99ab91a6db5fad816f7",
+      "title": "b13418",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13418",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-17T14:27:59Z",
+      "summary": "CUDA: avoid J=32 MMQ register spills on RDNA3 ( #31751 ) hip : avoid RDNA3 MMQ spills in the J=32 kernel hip : use a constexpr unroll count for the J=32 MMQ loop Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/82889200 macOS/iOS: macOS…",
+      "date_type": "updated"
+    },
+    {
+      "id": "5780ebee5f59eacf55d8",
+      "title": "What artists taught us about creative tools in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "source": "Google AI",
+      "source_id": "google-ai",
+      "category": "official",
+      "published_at": "2026-12-17T14:00:00Z",
+      "summary": "",
+      "date_type": "published"
+    },
+    {
+      "id": "40dbfac25aab41f7b3a4",
+      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "source": "The Verge AI",
+      "source_id": "the-verge",
+      "category": "industry",
+      "published_at": "2026-12-17T13:30:00Z",
+      "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in thei…",
+      "date_type": "published"
+    },
+    {
+      "id": "1a8d3ec6ae55cde725b0",
+      "title": "b13433: models: add Aion Instruct support (#34205)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13433",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-17T13:19:43Z",
+      "summary": "Aion Instruct model conversion. Assisted-by: MAI Code 2 Copilot-Session: 38acba01-b4c6-4bbd-94a5-b00e76ebd44f Aion Instruct model runtime. Assisted-by: MAI Code 2 Copilot-Session: 38acba01-b4c6-4bbd-94a5-b00e76ebd44f Aion Instruct architecture coverage tests. Assisted-by: MAI Co…",
+      "date_type": "updated"
+    },
     {
       "id": "e469dee19f2c6fbff133",
       "title": "b13417",
@@ -29,6 +238,17 @@
       "date_type": "updated"
     },
     {
+      "id": "d2c5683a0005f2549e5f",
+      "title": "Mistral 5. Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "source": "Mistral AI",
+      "source_id": "mistral",
+      "category": "official",
+      "published_at": "2026-12-17T12:00:06Z",
+      "summary": "",
+      "date_type": "published"
+    },
+    {
       "id": "cdd6332d9fef4dced80f",
       "title": "Open models had a moment this year: Here's what you need to know about them.",
       "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
@@ -48,17 +268,6 @@
       "category": "opensource",
       "published_at": "2026-12-17T11:44:23Z",
       "summary": "vulkan: compile shaderc with optimizations even in a debug build to avoid CI slowdown ( #34988 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/82814114 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabl…",
-      "date_type": "updated"
-    },
-    {
-      "id": "e99ab91a6db5fad816f7",
-      "title": "b13418: CUDA: avoid J=32 MMQ register spills on RDNA3 (#31751)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13418",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-17T10:32:46Z",
-      "summary": "hip : avoid RDNA3 MMQ spills in the J=32 kernel hip : use a constexpr unroll count for the J=32 MMQ loop",
       "date_type": "updated"
     },
     {
@@ -1261,6 +1470,28 @@
       "date_type": "published"
     },
     {
+      "id": "995fb32450b59999efcb",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "source": "Hugging Face Blog",
+      "source_id": "hf-blog",
+      "category": "opensource",
+      "published_at": "2026-12-17T00:00:00Z",
+      "summary": "",
+      "date_type": "published"
+    },
+    {
+      "id": "41ca1e71c1d1023b9e2c",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "source": "Hugging Face Blog",
+      "source_id": "hf-blog",
+      "category": "opensource",
+      "published_at": "2026-12-17T00:00:00Z",
+      "summary": "",
+      "date_type": "published"
+    },
+    {
       "id": "7906ab145e5e73447f1e",
       "title": "b13393",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13393",
@@ -2049,7 +2280,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-16T02:51:33Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：338",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：363",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2941,7 +3172,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-14T13:04:55Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：451",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：455",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2953,7 +3184,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-14T13:00:05Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：350",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：362",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2965,7 +3196,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-14T12:56:12Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：520",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：532",
       "item_type": "model",
       "date_type": "created"
     },
@@ -3025,17 +3256,6 @@
       "date_type": "updated"
     },
     {
-      "id": "5410625b4f9dcddccce5",
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "source": "OpenAI",
-      "source_id": "openai",
-      "category": "official",
-      "published_at": "2026-12-14T00:00:00Z",
-      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-      "date_type": "published"
-    },
-    {
       "id": "be7dd943d58146611d41",
       "title": "How teams across MIXI build software with Codex",
       "url": "https://openai.com/business/customer-stories/mixi-codex",
@@ -3044,6 +3264,17 @@
       "category": "official",
       "published_at": "2026-12-14T00:00:00Z",
       "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "date_type": "published"
+    },
+    {
+      "id": "5410625b4f9dcddccce5",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "source": "OpenAI",
+      "source_id": "openai",
+      "category": "official",
+      "published_at": "2026-12-14T00:00:00Z",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
       "date_type": "published"
     },
     {
@@ -3274,7 +3505,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-12T15:40:56Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：3440",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：3513",
       "item_type": "model",
       "date_type": "created"
     },
@@ -3363,7 +3594,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-11T17:00:39Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：317",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：322",
       "item_type": "model",
       "date_type": "created"
     },
@@ -3610,61 +3841,6 @@
       "date_type": "published"
     },
     {
-      "id": "b9382a098cc3bf6a4ce4",
-      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "source": "The Verge AI",
-      "source_id": "the-verge",
-      "category": "industry",
-      "published_at": "2026-12-10T21:28:16Z",
-      "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"retain ownership\" of the computer systems i…",
-      "date_type": "published"
-    },
-    {
-      "id": "f556b4ec62ae5c113753",
-      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
-      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-12-10T21:20:03Z",
-      "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
-      "date_type": "published"
-    },
-    {
-      "id": "017c58d8b6d8bb81c52d",
-      "title": "Google engineer resigns over ‘reckless pace of AI development’",
-      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-12-10T21:14:59Z",
-      "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
-      "date_type": "published"
-    },
-    {
-      "id": "2f2294c7a403b140e3aa",
-      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
-      "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
-      "source": "Ars Technica AI",
-      "source_id": "ars-technica",
-      "category": "industry",
-      "published_at": "2026-12-10T19:48:22Z",
-      "summary": "Panos Panay hints at smart glasses and various form factors.",
-      "date_type": "published"
-    },
-    {
-      "id": "a894a8967ae817681e2b",
-      "title": "Google’s new Gemini transcription models are built right into the app",
-      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-      "source": "The Verge AI",
-      "source_id": "the-verge",
-      "category": "industry",
-      "published_at": "2026-12-10T19:29:32Z",
-      "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, accord…",
-      "date_type": "published"
-    },
-    {
       "id": "413991a54afca56ae059",
       "title": "The Open Data Behind Nemotron Models",
       "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
@@ -3676,39 +3852,6 @@
       "date_type": "published"
     },
     {
-      "id": "11ef95ff670bb277983f",
-      "title": "Gemini in Chrome can now automatically apply saved AI skills",
-      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-12-10T18:49:39Z",
-      "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
-      "date_type": "published"
-    },
-    {
-      "id": "6b94948123ab2faaca14",
-      "title": "Cryptography for normies",
-      "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
-      "source": "The Verge AI",
-      "source_id": "the-verge",
-      "category": "industry",
-      "published_at": "2026-12-10T17:37:01Z",
-      "summary": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcements, press releases, news stories, and social media rumors a…",
-      "date_type": "published"
-    },
-    {
-      "id": "446eb411de6aa7c5f2d9",
-      "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
-      "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
-      "source": "Ars Technica AI",
-      "source_id": "ars-technica",
-      "category": "industry",
-      "published_at": "2026-12-10T17:25:57Z",
-      "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
-      "date_type": "published"
-    },
-    {
       "id": "85ff1af3f688dd959131",
       "title": "b13178: model: add Dspark Spark2.5 support (#34316)",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13178",
@@ -3717,17 +3860,6 @@
       "category": "opensource",
       "published_at": "2026-12-10T17:23:13Z",
       "summary": "update for #32016 Signed-off-by: Septend-fun 916953947@qq.com fix in Spark2.5 draft support Signed-off-by: Septend-fun 916953947@qq.com convert rope params name simplify spark2.5 judgement add spark draft convert refactor & fix for Spark DSpark rebase & fix fix formating issue S…",
-      "date_type": "updated"
-    },
-    {
-      "id": "41dccbe94152f3528219",
-      "title": "b13177: server: add service mode, control endpoint via .sock (#31489)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13177",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-10T17:19:22Z",
-      "summary": "server: add service mode, control endpoint via .sock server: build with path.string() and type the service test helpers server: hold a file lock for the service instead of trusting its pid app: unbuffer the detached service output, MSVC rejects _IOLBF server: skip the service te…",
       "date_type": "updated"
     },
     {
@@ -3775,39 +3907,6 @@
       "date_type": "published"
     },
     {
-      "id": "19da22fe1ca90469864d",
-      "title": "Instinct brings its AI agent to Google Messages with RCS support",
-      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-12-10T16:39:55Z",
-      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
-      "date_type": "published"
-    },
-    {
-      "id": "17374fe56ecf91b39a04",
-      "title": "b13146",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13146",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-10T16:25:47Z",
-      "summary": "moe-cache : look up and fill the cache within the graph ( #33963 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/79355293 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64)…",
-      "date_type": "updated"
-    },
-    {
-      "id": "9aca352e4ec008d9d93e",
-      "title": "b13176: vulkan : fix scalar flash attention for narrow KV tiles (#33779)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13176",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-10T16:09:48Z",
-      "summary": "Assisted-by: Codex",
-      "date_type": "updated"
-    },
-    {
       "id": "2ffb2d4390ec3e1f250c",
       "title": "Our work with the Farm Bureau to support U.S. farmers",
       "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
@@ -3815,39 +3914,6 @@
       "source_id": "google-ai",
       "category": "official",
       "published_at": "2026-12-10T16:00:00Z",
-      "summary": "",
-      "date_type": "published"
-    },
-    {
-      "id": "6ab5a7d659abe0f6bbf6",
-      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-      "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-12-10T16:00:00Z",
-      "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
-      "date_type": "published"
-    },
-    {
-      "id": "047c12a4b764056e578a",
-      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-12-10T15:20:13Z",
-      "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
-      "date_type": "published"
-    },
-    {
-      "id": "33270ab39ee3c0db26b8",
-      "title": "Training the next Olmo with Google Cloud TPUs",
-      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-      "source": "Hugging Face Blog",
-      "source_id": "hf-blog",
-      "category": "opensource",
-      "published_at": "2026-12-10T15:05:52Z",
       "summary": "",
       "date_type": "published"
     },
@@ -3861,17 +3927,6 @@
       "published_at": "2026-12-10T15:00:00Z",
       "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
       "date_type": "published"
-    },
-    {
-      "id": "309c519c77da0965b776",
-      "title": "b13174: dflash : load and apply optional attention biases (#34254)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13174",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-10T14:59:41Z",
-      "summary": "Assisted-by: Gemini",
-      "date_type": "updated"
     },
     {
       "id": "cf030aa2cfc262793e89",
@@ -4356,61 +4411,6 @@
       "published_at": "2026-11-30T08:00:00Z",
       "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
       "date_type": "published"
-    },
-    {
-      "id": "ed36a6f663ddfbb00cf6",
-      "title": "People must remain in control of the future",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "source": "OpenAI",
-      "source_id": "openai",
-      "category": "official",
-      "published_at": "2026-11-30T00:00:00Z",
-      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-      "date_type": "published"
-    },
-    {
-      "id": "a435f3dde9cf1dba2e55",
-      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "source": "OpenAI",
-      "source_id": "openai",
-      "category": "official",
-      "published_at": "2026-11-30T00:00:00Z",
-      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-      "date_type": "published"
-    },
-    {
-      "id": "0d108e7b71c406494d2f",
-      "title": "How Gemini is changing the game for Golden State's organization and fans.",
-      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-      "source": "Google AI",
-      "source_id": "google-ai",
-      "category": "official",
-      "published_at": "2026-11-24T16:00:00Z",
-      "summary": "",
-      "date_type": "published"
-    },
-    {
-      "id": "10ef75306f1db512480f",
-      "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-      "source": "Google DeepMind",
-      "source_id": "deepmind",
-      "category": "official",
-      "published_at": "2026-11-24T13:07:53Z",
-      "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-      "date_type": "published"
-    },
-    {
-      "id": "ac2f786b30f6d45772c4",
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "source": "OpenAI",
-      "source_id": "openai",
-      "category": "official",
-      "published_at": "2026-11-24T13:00:00Z",
-      "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-      "date_type": "published"
     }
   ],
   "sources": [
@@ -4447,7 +4447,7 @@
       "category": "official",
       "url": "https://mistral.ai/news/rss",
       "ok": true,
-      "count": 7,
+      "count": 8,
       "message": "正常"
     },
     {

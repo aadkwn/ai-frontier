@@ -1,11 +1,110 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-17T05:59:04Z",
-  "last_success_at": "2026-12-17T05:59:04Z",
+  "last_attempt_at": "2026-12-17T13:16:04Z",
+  "last_success_at": "2026-12-17T13:16:04Z",
   "status": "ok",
   "successful_sources": 17,
   "total_sources": 17,
   "items": [
+    {
+      "id": "e469dee19f2c6fbff133",
+      "title": "b13417",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13417",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-17T12:58:23Z",
+      "summary": "cuda : support noncontiguous inputs for argmax and cross entropy loss ( #34591 ) cuda : support noncontiguous inputs for argmax and cross entropy loss Assisted-by: Gemini 4 Hydrogen support non-contiguous inputs for CPU backend fix webgpu _supports_op Website: https://llama.app …",
+      "date_type": "updated"
+    },
+    {
+      "id": "0d0cce199c670ab06e7d",
+      "title": "b13415",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13415",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-17T12:17:49Z",
+      "summary": "quantize : improve the automatic type allocation with degrade-one delta-KL ( #33794 ) Automatically determine if bias error is significant Reduce compute time by parallelising tensor processing - courtesy of https://github.com/ddh0 Add quant types Add --keep-bpw-state option Ref…",
+      "date_type": "updated"
+    },
+    {
+      "id": "cdd6332d9fef4dced80f",
+      "title": "Open models had a moment this year: Here's what you need to know about them.",
+      "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+      "source": "Ars Technica AI",
+      "source_id": "ars-technica",
+      "category": "industry",
+      "published_at": "2026-12-17T12:00:05Z",
+      "summary": "Experts explain why open models don’t work quite like open source software.",
+      "date_type": "published"
+    },
+    {
+      "id": "164cacce69d66c4ca5e8",
+      "title": "b13414",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13414",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-17T11:44:23Z",
+      "summary": "vulkan: compile shaderc with optimizations even in a debug build to avoid CI slowdown ( #34988 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/82814114 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabl…",
+      "date_type": "updated"
+    },
+    {
+      "id": "e99ab91a6db5fad816f7",
+      "title": "b13418: CUDA: avoid J=32 MMQ register spills on RDNA3 (#31751)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13418",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-17T10:32:46Z",
+      "summary": "hip : avoid RDNA3 MMQ spills in the J=32 kernel hip : use a constexpr unroll count for the J=32 MMQ loop",
+      "date_type": "updated"
+    },
+    {
+      "id": "555026bf66e514e3b100",
+      "title": "b13413",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13413",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-17T09:33:23Z",
+      "summary": "metal : touching memory ranges do not intersect ( #34985 ) The concurrency check compares half-open [p0, p1) ranges but used mr.p1 >= cmp.p0, so a range that ends exactly where another begins counted as overlapping and the node got a barrier it does not need. Assisted-by: Claude…",
+      "date_type": "updated"
+    },
+    {
+      "id": "1a0dc6982b21159fe85d",
+      "title": "b13412",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13412",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-17T08:31:35Z",
+      "summary": "Enable Gate/Up/Swiglu fusion ( #34973 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/82725634 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubun…",
+      "date_type": "updated"
+    },
+    {
+      "id": "bdf2b7a42165dfb3bc79",
+      "title": "b13411",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13411",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-17T08:11:02Z",
+      "summary": "ggml-alloc : don't insert zero-size blocks into the free list ( #34898 ) Co-authored-by: praneshgo 227579474+praneshgo@users.noreply.github.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/82717124 macOS/iOS: macOS Apple Silicon (ar…",
+      "date_type": "updated"
+    },
+    {
+      "id": "be01241a7057e784f7bc",
+      "title": "b13410",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13410",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-17T07:49:06Z",
+      "summary": "ggml-cpu : ignore skipped nodes in ggml_graph_plan ( #34957 ) Nodes without GGML_TENSOR_FLAG_COMPUTE are not computed, so they should not raise the thread count or the work size. Since #34579 the unselected mixed-embedding branch (DUP, SET_ROWS) stays in the CPU split with the t…",
+      "date_type": "updated"
+    },
     {
       "id": "b77d6fce16e72cc54da8",
       "title": "b13409",
@@ -1151,6 +1250,17 @@
       "date_type": "updated"
     },
     {
+      "id": "a9e79e8ade0e86345d99",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "source": "OpenAI",
+      "source_id": "openai",
+      "category": "official",
+      "published_at": "2026-12-17T00:00:00Z",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "date_type": "published"
+    },
+    {
       "id": "7906ab145e5e73447f1e",
       "title": "b13393",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13393",
@@ -1939,7 +2049,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-16T02:51:33Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：311",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：338",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2197,17 +2307,6 @@
       "date_type": "published"
     },
     {
-      "id": "e86aae62215a24bc76a7",
-      "title": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "source": "OpenAI",
-      "source_id": "openai",
-      "category": "official",
-      "published_at": "2026-12-15T18:00:00Z",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "date_type": "published"
-    },
-    {
       "id": "4e15380ee7ce05b52ce0",
       "title": "The judgement bubble",
       "url": "https://openai.com/index/the-judgement-bubble",
@@ -2216,6 +2315,17 @@
       "category": "official",
       "published_at": "2026-12-15T18:00:00Z",
       "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "date_type": "published"
+    },
+    {
+      "id": "e86aae62215a24bc76a7",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source": "OpenAI",
+      "source_id": "openai",
+      "category": "official",
+      "published_at": "2026-12-15T18:00:00Z",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
       "date_type": "published"
     },
     {
@@ -2831,7 +2941,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-14T13:04:55Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：439",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：451",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2843,7 +2953,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-14T13:00:05Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：343",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：350",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2855,7 +2965,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-14T12:56:12Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：508",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：520",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2915,14 +3025,14 @@
       "date_type": "updated"
     },
     {
-      "id": "cf43bdf1328935a67eb6",
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "id": "5410625b4f9dcddccce5",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
       "source": "OpenAI",
       "source_id": "openai",
       "category": "official",
       "published_at": "2026-12-14T00:00:00Z",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
       "date_type": "published"
     },
     {
@@ -2937,14 +3047,14 @@
       "date_type": "published"
     },
     {
-      "id": "5410625b4f9dcddccce5",
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "id": "cf43bdf1328935a67eb6",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
       "source": "OpenAI",
       "source_id": "openai",
       "category": "official",
       "published_at": "2026-12-14T00:00:00Z",
-      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
       "date_type": "published"
     },
     {
@@ -3164,7 +3274,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-12T15:40:56Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：3340",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：3440",
       "item_type": "model",
       "date_type": "created"
     },
@@ -3244,6 +3354,18 @@
       "published_at": "2026-12-11T19:00:00Z",
       "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can …",
       "date_type": "published"
+    },
+    {
+      "id": "2d874f0b8a19528cc924",
+      "title": "新模型：ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "source": "Hugging Face · Models",
+      "source_id": "hf-models",
+      "category": "opensource",
+      "published_at": "2026-12-11T17:00:39Z",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：317",
+      "item_type": "model",
+      "date_type": "created"
     },
     {
       "id": "b827c50a7456b365e039",
@@ -3741,17 +3863,6 @@
       "date_type": "published"
     },
     {
-      "id": "32862f55b034ae5ab0ed",
-      "title": "Meet the man who designed Anthropic’s wild corporate structure",
-      "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
-      "source": "The Verge AI",
-      "source_id": "the-verge",
-      "category": "industry",
-      "published_at": "2026-12-10T15:00:00Z",
-      "summary": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of the board, a single share of stock owned by the seven found…",
-      "date_type": "published"
-    },
-    {
       "id": "309c519c77da0965b776",
       "title": "b13174: dflash : load and apply optional attention biases (#34254)",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13174",
@@ -3785,62 +3896,6 @@
       "date_type": "published"
     },
     {
-      "id": "cf323c6eba2f5923be20",
-      "title": "新模型：SteelmanLabs/Dexter-1-0.8B",
-      "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
-      "source": "Hugging Face · Models",
-      "source_id": "hf-models",
-      "category": "opensource",
-      "published_at": "2026-12-10T13:37:26Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：574",
-      "item_type": "model",
-      "date_type": "created"
-    },
-    {
-      "id": "026070c9613ba4139f9f",
-      "title": "b13173: ggml-zdnn: tile flash attention kv by nnpa_max_dim_idx_size (#34118)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13173",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-10T13:36:32Z",
-      "summary": "Signed-off-by: Aaron Teo aaron.teo1@ibm.com",
-      "date_type": "updated"
-    },
-    {
-      "id": "678db151f7d7a721dcd8",
-      "title": "b13172: model : rename Kolibri to Bienenelfe (#34301)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13172",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-10T13:30:27Z",
-      "summary": "Rename Kolibri model to Bienenelfe Model needs to be renamed because of legal reasons. The official vLLM plugin and currently also being renamed in HF Transformers. This change is backward compatible, the ols LLM_ARCH_KOLIBRI1 is still accepted, but all internal names are change…",
-      "date_type": "updated"
-    },
-    {
-      "id": "120c00c665e61361b217",
-      "title": "b13145",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13145",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-10T12:57:44Z",
-      "summary": "deepseek41: prompt processing optimization ( #33578 ) deepseek41: prompt processing optimization deepseek41 : fix multi-ubatch SWA masking and rollback margin Assisted-by: Antigravity deepseek41: added support for the DSpark model deepseek41: bug fix for the stale KV for DSpark …",
-      "date_type": "updated"
-    },
-    {
-      "id": "a71badc966665af6d1c5",
-      "title": "b13144",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13144",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-10T12:35:30Z",
-      "summary": "ggml : BF16 for the DSV4 hc_pre and hc_post ops (CPU, CUDA) and CUDA REPEAT ( #34062 ) ggml : BF16 for the DSV4 hc_pre and hc_post ops (CPU, CUDA) and CUDA REPEAT CUDA : drop the _f32 suffix of the templated dsv4 hc_pre and hc_post kernels Website: https://llama.app Attestations…",
-      "date_type": "updated"
-    },
-    {
       "id": "262bf506e3e1dae9622e",
       "title": "Additional privacy information for Australian users",
       "url": "https://openai.com/policies/au-privacy-information",
@@ -3852,39 +3907,6 @@
       "date_type": "published"
     },
     {
-      "id": "379afef63de78e250fe3",
-      "title": "b13141",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13141",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-10T10:45:13Z",
-      "summary": "ggml : use a separate host weight copy for each split ( #33256 ) ggml : use a separate host weight copy for each split ggml : address review findings for per-split host weight copies Assisted-by: Gemini 4 Neon ggml : add co-author trailer Co-authored-by: erdincyasar erdincyasar@…",
-      "date_type": "updated"
-    },
-    {
-      "id": "83f53d7fcbd43b0dff8a",
-      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "source": "Hugging Face Blog",
-      "source_id": "hf-blog",
-      "category": "opensource",
-      "published_at": "2026-12-10T09:18:08Z",
-      "summary": "",
-      "date_type": "published"
-    },
-    {
-      "id": "3c60b89de574f0c9d914",
-      "title": "b13156: qwen4exp : attend to the QSA selection through K/V row lists (#33007)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13156",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-10T09:02:47Z",
-      "summary": "qwen4exp : attend to the QSA selection through K/V row lists QSA built its selection as a [n_kv, n_tokens] mask over the whole unified cache. Flash attention then scanned every cell (F16 KV, sparse index compaction) or read every cell (quantized KV), so attention slowed down wit…",
-      "date_type": "updated"
-    },
-    {
       "id": "4009cd96dd7293702503",
       "title": "Reconstructing molecular structures with AI",
       "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
@@ -3894,17 +3916,6 @@
       "published_at": "2026-12-10T08:00:00Z",
       "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
       "date_type": "published"
-    },
-    {
-      "id": "0e4c77065862f3ca950d",
-      "title": "b13154",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13154",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-10T07:39:12Z",
-      "summary": "CUDA: fix int warp_reduce_sum for width != 32 ( #34212 )",
-      "date_type": "updated"
     },
     {
       "id": "24af17d4f6e9c01a9376",
@@ -4094,17 +4105,6 @@
       "date_type": "published"
     },
     {
-      "id": "4cb875fa8c036c79f5f0",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "source": "OpenAI",
-      "source_id": "openai",
-      "category": "official",
-      "published_at": "2026-12-03T14:00:00Z",
-      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "date_type": "published"
-    },
-    {
       "id": "3a538bff38163b686dee",
       "title": "3 Gemini holiday trends — and prompts to try",
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
@@ -4113,6 +4113,17 @@
       "category": "official",
       "published_at": "2026-12-03T14:00:00Z",
       "summary": "",
+      "date_type": "published"
+    },
+    {
+      "id": "4cb875fa8c036c79f5f0",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "source": "OpenAI",
+      "source_id": "openai",
+      "category": "official",
+      "published_at": "2026-12-03T14:00:00Z",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
       "date_type": "published"
     },
     {
@@ -4399,17 +4410,6 @@
       "category": "official",
       "published_at": "2026-11-24T13:00:00Z",
       "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-      "date_type": "published"
-    },
-    {
-      "id": "7758c04a629331bf9638",
-      "title": "Searching for distant planets with Astra",
-      "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-      "source": "OpenAI",
-      "source_id": "openai",
-      "category": "official",
-      "published_at": "2026-11-24T11:00:00Z",
-      "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
       "date_type": "published"
     }
   ],

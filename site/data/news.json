@@ -1,11 +1,66 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-18T09:43:26Z",
-  "last_success_at": "2026-12-18T09:43:26Z",
-  "status": "ok",
-  "successful_sources": 17,
+  "last_attempt_at": "2026-12-18T16:18:09Z",
+  "last_success_at": "2026-12-18T16:18:09Z",
+  "status": "partial",
+  "successful_sources": 16,
   "total_sources": 17,
   "items": [
+    {
+      "id": "89e5ed66400dbe232190",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-18T16:00:00Z",
+      "summary": "The feature is powered by a new model called GPT-Live-1.2",
+      "date_type": "published"
+    },
+    {
+      "id": "2628fdf97d94628e7889",
+      "title": "v0.36.0rc1",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc1",
+      "source": "GitHub · vLLM",
+      "source_id": "github-vllm",
+      "category": "opensource",
+      "published_at": "2026-12-18T13:18:22Z",
+      "summary": "[CI/Build] Backport CUDA release runtime locks and torch backend sele…",
+      "date_type": "updated"
+    },
+    {
+      "id": "7d4d9ecdf3e686847ec4",
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "source": "The Verge AI",
+      "source_id": "the-verge",
+      "category": "industry",
+      "published_at": "2026-12-18T13:00:03Z",
+      "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so.…",
+      "date_type": "published"
+    },
+    {
+      "id": "182ff1cbef59848416b4",
+      "title": "b13465: ggml-hip : compress the embedded device code by default (#35094)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13465",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-18T12:33:01Z",
+      "summary": "The release build for 23 GPU targets embeds ~2.1 GB of uncompressed device code in .hip_fatbin, which lld places between .rodata and .text. Since #33180 added the bias_indexed FA MMA f16 variants this grew past the +-2 GiB reach of R_X86_64_PC32 relocations and linking libggml-h…",
+      "date_type": "updated"
+    },
+    {
+      "id": "2b8a02d82bd53e7522b5",
+      "title": "b13464",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13464",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-18T11:25:20Z",
+      "summary": "common : reduce compile time of arg.cpp ( #35051 )",
+      "date_type": "updated"
+    },
     {
       "id": "cc8fa86e1e08f7c00a60",
       "title": "b13458: ggml-hrx: statically link runtime and Loom compiler from source (#34843)",
@@ -38,6 +93,17 @@
       "published_at": "2026-12-18T08:20:15Z",
       "summary": "sycl: Replace deprecated functions/forms with SYCL 2020 alternative (…",
       "date_type": "updated"
+    },
+    {
+      "id": "59a3bc9939b05d6be576",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI",
+      "source_id": "openai",
+      "category": "official",
+      "published_at": "2026-12-18T08:00:00Z",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "date_type": "published"
     },
     {
       "id": "e22dc7205555ed58b44b",
@@ -1152,7 +1218,7 @@
     },
     {
       "id": "7746de6878ba81a6a938",
-      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
       "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
       "source": "TechCrunch AI",
       "source_id": "techcrunch",
@@ -1193,6 +1259,17 @@
       "published_at": "2026-12-18T00:21:20Z",
       "summary": "model : support built-in MTP for NemoChonk ( #35052 )",
       "date_type": "updated"
+    },
+    {
+      "id": "69748ed582278ac19b50",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "source": "Hugging Face Blog",
+      "source_id": "hf-blog",
+      "category": "opensource",
+      "published_at": "2026-12-18T00:00:00Z",
+      "summary": "",
+      "date_type": "published"
     },
     {
       "id": "0cb8377f4e9063fb56ca",
@@ -2720,7 +2797,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-16T02:51:33Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：443",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：462",
       "item_type": "model",
       "date_type": "created"
     },
@@ -3594,53 +3671,6 @@
       "date_type": "published"
     },
     {
-      "id": "b4b2034640e35ea85ce7",
-      "title": "b13265",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13265",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-14T13:13:16Z",
-      "summary": "vulkan: compile shaders on demand with shaderc ( #33639 ) vulkan: compile shaders on demand with Shaderc Embed GLSL sources and compile each shader variant on first use. Cache the SPIR-V across pipelines and devices. Build a pinned Shaderc from source and allow static ggml consu…",
-      "date_type": "updated"
-    },
-    {
-      "id": "4fc0b43d0c65cf8bf689",
-      "title": "新模型：AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
-      "url": "https://huggingface.co/AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
-      "source": "Hugging Face · Models",
-      "source_id": "hf-models",
-      "category": "opensource",
-      "published_at": "2026-12-14T13:04:55Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：502",
-      "item_type": "model",
-      "date_type": "created"
-    },
-    {
-      "id": "9514504dc2ba3d99d573",
-      "title": "新模型：unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
-      "url": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
-      "source": "Hugging Face · Models",
-      "source_id": "hf-models",
-      "category": "opensource",
-      "published_at": "2026-12-14T13:00:05Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：407",
-      "item_type": "model",
-      "date_type": "created"
-    },
-    {
-      "id": "cc9849d55b6d6311b4a1",
-      "title": "新模型：OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
-      "url": "https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
-      "source": "Hugging Face · Models",
-      "source_id": "hf-models",
-      "category": "opensource",
-      "published_at": "2026-12-14T12:56:12Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：581",
-      "item_type": "model",
-      "date_type": "created"
-    },
-    {
       "id": "98cb62bde7e76e145a13",
       "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
       "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
@@ -3663,17 +3693,6 @@
       "date_type": "published"
     },
     {
-      "id": "be7dd943d58146611d41",
-      "title": "How teams across MIXI build software with Codex",
-      "url": "https://openai.com/business/customer-stories/mixi-codex",
-      "source": "OpenAI",
-      "source_id": "openai",
-      "category": "official",
-      "published_at": "2026-12-14T00:00:00Z",
-      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-      "date_type": "published"
-    },
-    {
       "id": "5410625b4f9dcddccce5",
       "title": "At CodeRabbit, a designer turns ideas into software with Codex",
       "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
@@ -3693,6 +3712,17 @@
       "category": "official",
       "published_at": "2026-12-14T00:00:00Z",
       "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "date_type": "published"
+    },
+    {
+      "id": "be7dd943d58146611d41",
+      "title": "How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "source": "OpenAI",
+      "source_id": "openai",
+      "category": "official",
+      "published_at": "2026-12-14T00:00:00Z",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
       "date_type": "published"
     },
     {
@@ -3803,28 +3833,6 @@
       "category": "industry",
       "published_at": "2026-12-12T17:24:57Z",
       "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours …",
-      "date_type": "published"
-    },
-    {
-      "id": "a9c456a3b56e835a632b",
-      "title": "AI fan films have none of their low-budget predecessors’ human charm",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-      "source": "The Verge AI",
-      "source_id": "the-verge",
-      "category": "industry",
-      "published_at": "2026-12-12T12:00:00Z",
-      "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the lat…",
-      "date_type": "published"
-    },
-    {
-      "id": "6913132630c2d3374908",
-      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-12-12T00:11:21Z",
-      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
       "date_type": "published"
     },
     {
@@ -4398,17 +4406,6 @@
       "published_at": "2026-11-30T12:00:18Z",
       "summary": "Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment.",
       "date_type": "published"
-    },
-    {
-      "id": "c342853d324ffd162b14",
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "source": "OpenAI",
-      "source_id": "openai",
-      "category": "official",
-      "published_at": "2026-11-30T08:00:00Z",
-      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-      "date_type": "published"
     }
   ],
   "sources": [
@@ -4426,9 +4423,9 @@
       "name": "Google DeepMind",
       "category": "official",
       "url": "https://deepmind.google/blog/rss.xml",
-      "ok": true,
-      "count": 24,
-      "message": "正常"
+      "ok": false,
+      "count": 0,
+      "message": "not well-formed (invalid token): line 1, column 0"
     },
     {
       "id": "google-ai",
@@ -4526,7 +4523,7 @@
       "category": "opensource",
       "url": "https://github.com/vllm-project/vllm/releases.atom",
       "ok": true,
-      "count": 8,
+      "count": 9,
       "message": "正常"
     },
     {

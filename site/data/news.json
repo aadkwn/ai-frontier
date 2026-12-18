@@ -1,11 +1,132 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-17T22:50:35Z",
-  "last_success_at": "2026-12-17T22:50:35Z",
-  "status": "partial",
-  "successful_sources": 16,
+  "last_attempt_at": "2026-12-18T02:24:59Z",
+  "last_success_at": "2026-12-18T02:24:59Z",
+  "status": "ok",
+  "successful_sources": 17,
   "total_sources": 17,
   "items": [
+    {
+      "id": "4603ecd0bfff99931944",
+      "title": "v0.40.24",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc2",
+      "source": "GitHub · Ollama",
+      "source_id": "github-ollama",
+      "category": "opensource",
+      "published_at": "2026-12-18T02:19:08Z",
+      "summary": "MolmoWeb2 Ai2's molmoweb2 is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots. ollama pull molmoweb2:9b Note: MolmoWeb2 is a browser agent and runs through Ai2's Chrome ext…",
+      "date_type": "updated"
+    },
+    {
+      "id": "113da273bba86d61f951",
+      "title": "b13449: sycl: Delay recording graph until it is likely to pay off (#34145)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13449",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-18T02:12:44Z",
+      "summary": "Signed-off-by: Todd Malsbary todd.malsbary@intel.com",
+      "date_type": "updated"
+    },
+    {
+      "id": "9f85da13e9371d8e1530",
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "source": "The Verge AI",
+      "source_id": "the-verge",
+      "category": "industry",
+      "published_at": "2026-12-18T02:01:55Z",
+      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of …",
+      "date_type": "published"
+    },
+    {
+      "id": "7746de6878ba81a6a938",
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-18T01:32:25Z",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "date_type": "published"
+    },
+    {
+      "id": "19a6b5fb8cba925f38d1",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-18T01:02:00Z",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "date_type": "published"
+    },
+    {
+      "id": "069dde50819744c0a6f0",
+      "title": "v0.40.24-rc1: server: abort interrupted cloud responses after gin recovery (#20566)",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc1",
+      "source": "GitHub · Ollama",
+      "source_id": "github-ollama",
+      "category": "opensource",
+      "published_at": "2026-12-18T00:39:27Z",
+      "summary": "server: abort interrupted cloud responses after gin recovery server: combine early cloud response failure tests Co-authored-by: milennalim 6766266+milennalim@users.noreply.github.com",
+      "date_type": "updated"
+    },
+    {
+      "id": "cfd1104a8f08de47ea25",
+      "title": "b13448",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13448",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-18T00:21:20Z",
+      "summary": "model : support built-in MTP for NemoChonk ( #35052 )",
+      "date_type": "updated"
+    },
+    {
+      "id": "0cb8377f4e9063fb56ca",
+      "title": "b13447: qwen4exp : reject PLE metadata with overlapping head ranges (#34916)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13447",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-17T23:58:35Z",
+      "summary": "A GGUF with PLE integers rounded during conversion (e.g. through bf16) passes the row-count check but makes heads read each other's rows. Fail at load time instead of running with degraded quality. Assisted-by: Claude Opus 5.5",
+      "date_type": "updated"
+    },
+    {
+      "id": "80fcf795a4d49beecca3",
+      "title": "b13446: app: llama serve now uses service mode (#34350)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13446",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-17T23:34:08Z",
+      "summary": "app: llama serve now uses service mode nits from 34328 nits: shorter msg app: llama serve waits for the unload on Ctrl+C app, server: llama serve holds its model through the log stream Proposal on top of the service mode, to discuss; revert if it does not fit. A terminal now hol…",
+      "date_type": "updated"
+    },
+    {
+      "id": "9dd315e7d2693f6e3157",
+      "title": "b13445: server: allow shared-prefix prompt across slots (#32358)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13445",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-17T23:19:45Z",
+      "summary": "server: allow shared-prefix prompt across slots ability to \"mark split point\" for shared-prefix prompts server : reuse checkpoints from slots past the shared prefix server : test prompt sharing with multi-turn conversations llama : read KV rows in position order for single-seque…",
+      "date_type": "updated"
+    },
+    {
+      "id": "2a314de7e8671607f3d5",
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "source": "Hugging Face Blog",
+      "source_id": "hf-blog",
+      "category": "opensource",
+      "published_at": "2026-12-17T22:51:03Z",
+      "summary": "",
+      "date_type": "published"
+    },
     {
       "id": "35b54e5f8243a43ebd6e",
       "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
@@ -16,17 +137,6 @@
       "published_at": "2026-12-17T22:16:36Z",
       "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
       "date_type": "published"
-    },
-    {
-      "id": "fceabfe70e34b6329aeb",
-      "title": "v0.40.24",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0",
-      "source": "GitHub · Ollama",
-      "source_id": "github-ollama",
-      "category": "opensource",
-      "published_at": "2026-12-17T22:05:01Z",
-      "summary": "What's Changed Pi: use the Ollama plugin by @hoyyeva in #19798 openai: preserve numeric constraints in Responses tool schemas by @Sampsonyu in #20564 openai: resolve tool names from preceding calls by @milennalim in #20587 discover: include macOS swap-outs in memory pressure by …",
-      "date_type": "updated"
     },
     {
       "id": "67e19ec4d6aafe2d62bb",
@@ -92,6 +202,17 @@
       "category": "opensource",
       "published_at": "2026-12-17T20:29:46Z",
       "summary": "Assisted-by: Claude",
+      "date_type": "updated"
+    },
+    {
+      "id": "fceabfe70e34b6329aeb",
+      "title": "v0.40.24-rc0: model/renderers: support MolmoWeb2 browser actions (#20604)",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0",
+      "source": "GitHub · Ollama",
+      "source_id": "github-ollama",
+      "category": "opensource",
+      "published_at": "2026-12-17T20:00:19Z",
+      "summary": "Render MolmoWeb2 prompts with thinking disabled and preserve browser actions as assistant text so the agent can replay them verbatim. Keep literal markup in typed text and avoid advertising generic tools or thinking inherited from Qwen3.5.",
       "date_type": "updated"
     },
     {
@@ -2478,7 +2599,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-16T02:51:33Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：391",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：424",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2736,17 +2857,6 @@
       "date_type": "published"
     },
     {
-      "id": "4e15380ee7ce05b52ce0",
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "source": "OpenAI",
-      "source_id": "openai",
-      "category": "official",
-      "published_at": "2026-12-15T18:00:00Z",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "date_type": "published"
-    },
-    {
       "id": "e86aae62215a24bc76a7",
       "title": "Dynamic Weird Machine Programming",
       "url": "https://openai.com/index/dynamic-weird-machine-programming",
@@ -2755,6 +2865,17 @@
       "category": "official",
       "published_at": "2026-12-15T18:00:00Z",
       "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "date_type": "published"
+    },
+    {
+      "id": "4e15380ee7ce05b52ce0",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "source": "OpenAI",
+      "source_id": "openai",
+      "category": "official",
+      "published_at": "2026-12-15T18:00:00Z",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
       "date_type": "published"
     },
     {
@@ -3370,7 +3491,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-14T13:04:55Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：475",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：490",
       "item_type": "model",
       "date_type": "created"
     },
@@ -3382,7 +3503,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-14T13:00:05Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：384",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：401",
       "item_type": "model",
       "date_type": "created"
     },
@@ -3394,7 +3515,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-14T12:56:12Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：550",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：570",
       "item_type": "model",
       "date_type": "created"
     },
@@ -3630,17 +3751,6 @@
       "date_type": "published"
     },
     {
-      "id": "16c7fd1a4f79129e8aa6",
-      "title": "b13235",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13235",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-13T02:39:20Z",
-      "summary": "hexagon: support for GGML_HEXAGON_STUB build for testing host-side of…",
-      "date_type": "updated"
-    },
-    {
       "id": "448c1ad557ea839cd771",
       "title": "Google may have paused its work with data-labeling startup Mercor",
       "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
@@ -3696,18 +3806,6 @@
       "date_type": "published"
     },
     {
-      "id": "050531955e6e3c091bb9",
-      "title": "新模型：deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "source": "Hugging Face · Models",
-      "source_id": "hf-models",
-      "category": "opensource",
-      "published_at": "2026-12-12T15:40:56Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：3569",
-      "item_type": "model",
-      "date_type": "created"
-    },
-    {
       "id": "a9c456a3b56e835a632b",
       "title": "AI fan films have none of their low-budget predecessors’ human charm",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
@@ -3719,17 +3817,6 @@
       "date_type": "published"
     },
     {
-      "id": "e6c7cc9fc2ba7bb1578c",
-      "title": "b13209",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13209",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-12T03:57:21Z",
-      "summary": "opencl: drop the cvt.cl printf workaround on the Adreno 850 compiler …",
-      "date_type": "updated"
-    },
-    {
       "id": "6913132630c2d3374908",
       "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
       "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
@@ -3738,28 +3825,6 @@
       "category": "industry",
       "published_at": "2026-12-12T00:11:21Z",
       "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-      "date_type": "published"
-    },
-    {
-      "id": "bf81f85f80fb0163437b",
-      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-      "source": "The Verge AI",
-      "source_id": "the-verge",
-      "category": "industry",
-      "published_at": "2026-12-11T23:13:05Z",
-      "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI,…",
-      "date_type": "published"
-    },
-    {
-      "id": "a2eb26cd40fb67a78120",
-      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-12-11T20:57:05Z",
-      "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
       "date_type": "published"
     },
     {
@@ -3774,51 +3839,6 @@
       "date_type": "published"
     },
     {
-      "id": "0377ef84a0e9eaf74531",
-      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-      "source": "The Verge AI",
-      "source_id": "the-verge",
-      "category": "industry",
-      "published_at": "2026-12-11T19:00:00Z",
-      "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can …",
-      "date_type": "published"
-    },
-    {
-      "id": "2d874f0b8a19528cc924",
-      "title": "新模型：ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B-GSQ-RCO-GGUF",
-      "source": "Hugging Face · Models",
-      "source_id": "hf-models",
-      "category": "opensource",
-      "published_at": "2026-12-11T17:00:39Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：337",
-      "item_type": "model",
-      "date_type": "created"
-    },
-    {
-      "id": "c7e5fbfad4d2aeeec205",
-      "title": "v0.40.22",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
-      "source": "GitHub · Ollama",
-      "source_id": "github-ollama",
-      "category": "opensource",
-      "published_at": "2026-12-11T15:53:01Z",
-      "summary": "Conversation paging Ollama's MLX runtime now pages inactive conversations to disk and restores them when you come back. Returning to a long chat after the model was unloaded, another model was used, or Ollama restarted, picks up from the last saved checkpoint instead of reproces…",
-      "date_type": "updated"
-    },
-    {
-      "id": "c15bef7450e2c4bc4043",
-      "title": "Patch release v5.27.1",
-      "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.1",
-      "source": "GitHub · Transformers",
-      "source_id": "github-transformers",
-      "category": "opensource",
-      "published_at": "2026-12-11T15:39:17Z",
-      "summary": "Patch release v5.27.1 This patch fixes a few issues for Inkling 2 and other minor problems. See the full list below: Keep the Inkling 2 Loop message gates' down_proj out of quantization ( #51740 ) by @qgallouedec Move Inkling 2's relative bias and dynamic conv into named functio…",
-      "date_type": "updated"
-    },
-    {
       "id": "34c9d7b5e73b0d86ce30",
       "title": "Easing power grid congestion",
       "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
@@ -3828,28 +3848,6 @@
       "published_at": "2026-12-11T14:59:34Z",
       "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
       "date_type": "published"
-    },
-    {
-      "id": "0cfb18cf51befbd1f9cd",
-      "title": "b13190: release : remove macos-cpu x64 job (#34402)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13190",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-11T11:33:09Z",
-      "summary": "The macOS x64 release build is no longer produced, so the matrix entry is removed from the release workflow and the corresponding download link is dropped from the release notes. Assisted-by: dsh:llama.cpp/ggml-org/Qwen4-35B-A3B-GGUF (RTX 5090 32GB, DDR5 128GB)",
-      "date_type": "updated"
-    },
-    {
-      "id": "fc7e616bfb5dcb16a2b8",
-      "title": "b13171",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13171",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-11T06:54:11Z",
-      "summary": "vulkan : support LIGHTNING_INDEXER on devices without fp16 ( #33937 ) vulkan : support LIGHTNING_INDEXER on devices without fp16 Assisted-by: Claude Opus 5.5 vulkan : compute the exact lightning indexer shared memory size Assisted-by: Claude Opus 5.5 vulkan : use FLOAT16 and FLO…",
-      "date_type": "updated"
     },
     {
       "id": "e81222d1930030d56abf",
@@ -4428,9 +4426,9 @@
       "name": "Google DeepMind",
       "category": "official",
       "url": "https://deepmind.google/blog/rss.xml",
-      "ok": false,
-      "count": 0,
-      "message": "not well-formed (invalid token): line 1, column 0"
+      "ok": true,
+      "count": 24,
+      "message": "正常"
     },
     {
       "id": "google-ai",

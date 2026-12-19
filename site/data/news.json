@@ -1,11 +1,66 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-19T00:35:14Z",
-  "last_success_at": "2026-12-19T00:35:14Z",
+  "last_attempt_at": "2026-12-19T06:20:26Z",
+  "last_success_at": "2026-12-19T06:20:26Z",
   "status": "ok",
   "successful_sources": 17,
   "total_sources": 17,
   "items": [
+    {
+      "id": "783330f5ce10fab9d900",
+      "title": "b13499",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13499",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-19T02:58:51Z",
+      "summary": "models : apply the attention output gate to the strided view, drop th…",
+      "date_type": "updated"
+    },
+    {
+      "id": "1b7be3e7a23f7d7a7f70",
+      "title": "b13494",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13494",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-19T02:33:53Z",
+      "summary": "webgpu : enable tuning wg_size for MMVQ path ( #33423 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/83779821 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubunt…",
+      "date_type": "updated"
+    },
+    {
+      "id": "3ce72f373871e59b26d6",
+      "title": "b13492",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13492",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-19T01:53:47Z",
+      "summary": "sycl : add to support bf16 in GEMV and support permuted tensors of fp16 and bf16 ( #34671 ) Co-authored-by: Neo na@example.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/83771194 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple …",
+      "date_type": "updated"
+    },
+    {
+      "id": "94ab57a0838c6b3a0041",
+      "title": "b13491",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13491",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-19T01:39:00Z",
+      "summary": "add debug var GGML_SYCL_ENABLE_COMMU_FAST to disable commu_fast method in -sm tensor case ( #33609 ) Co-authored-by: Neo na@example.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/83768044 macOS/iOS: macOS Apple Silicon (arm64) mac…",
+      "date_type": "updated"
+    },
+    {
+      "id": "fa8e0c0a5827fe97c3d9",
+      "title": "b13489",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13489",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-19T01:08:15Z",
+      "summary": "model : support Glimmer 1.5 vision and video (mtmd + converter) ( #35153 ) Adds the muse-glimmer-1.5 projector type: row-major ij position encoding for images, and video support with exact pt=2 temporal patch embedding (v.patch_embd.weight and v.patch_embd.weight.1) plus pre-shu…",
+      "date_type": "updated"
+    },
     {
       "id": "d28fc1877bc1c49fc87a",
       "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
@@ -29,6 +84,17 @@
       "date_type": "published"
     },
     {
+      "id": "9734e14255673954815c",
+      "title": "b13496: mtmd : write the video buffer to ffmpeg in chunks (#34199)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13496",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-18T22:46:02Z",
+      "summary": "mtmd : write the video buffer to ffmpeg in chunks A single fwrite of 4 GiB or more fails on Windows without writing anything, so ffprobe got an empty stream and videos over 4 GiB sent as a buffer could not be loaded. Write the buffer in 16 MiB chunks and stop on a short write, w…",
+      "date_type": "updated"
+    },
+    {
       "id": "459b9f1e320ff2ad340c",
       "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
       "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
@@ -38,6 +104,28 @@
       "published_at": "2026-12-18T22:37:33Z",
       "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"re…",
       "date_type": "published"
+    },
+    {
+      "id": "00dfbdcd43aa93c4fbb4",
+      "title": "b13495",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13495",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-18T22:27:55Z",
+      "summary": "vocab : replace std::regex with a dedicated pre-tokenizer regex engin…",
+      "date_type": "updated"
+    },
+    {
+      "id": "6990286fd4b8a72d9201",
+      "title": "b13493: sycl : support add() ut for f16_fp32 to fix the ut crash (#34567)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13493",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-18T22:20:40Z",
+      "summary": "Co-authored-by: Neo na@example.com",
+      "date_type": "updated"
     },
     {
       "id": "5600f3c41c060f453b48",
@@ -71,6 +159,17 @@
       "published_at": "2026-12-18T21:59:31Z",
       "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
       "date_type": "published"
+    },
+    {
+      "id": "5396a5960686ef6da9d4",
+      "title": "b13490",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13490",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-18T21:53:51Z",
+      "summary": "opencl: optimization and enhancement on dp4a MoE GEMMs, MoE on the Ad…",
+      "date_type": "updated"
     },
     {
       "id": "f7a0e2eee2b39cf8f707",
@@ -3017,7 +3116,19 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-16T02:51:33Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：493",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：510",
+      "item_type": "model",
+      "date_type": "created"
+    },
+    {
+      "id": "d0fe86f569d520032e6d",
+      "title": "新模型：naklecha/caramel-2",
+      "url": "https://huggingface.co/naklecha/caramel-2",
+      "source": "Hugging Face · Models",
+      "source_id": "hf-models",
+      "category": "opensource",
+      "published_at": "2026-12-16T01:37:18Z",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：278",
       "item_type": "model",
       "date_type": "created"
     },
@@ -3539,28 +3650,6 @@
       "date_type": "published"
     },
     {
-      "id": "6b7db18af427ff74c159",
-      "title": "v0.36.0rc0",
-      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc0",
-      "source": "GitHub · vLLM",
-      "source_id": "github-vllm",
-      "category": "opensource",
-      "published_at": "2026-12-15T07:03:10Z",
-      "summary": "[Bugfix][Rust Frontend] Keep a token-ID prompt that ends mid-characte…",
-      "date_type": "updated"
-    },
-    {
-      "id": "9814daa1c38afca1a5e3",
-      "title": "b13329: CUDA: one warp per row for BF16 mat-vecs with short rows (#34392)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13329",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-15T06:43:59Z",
-      "summary": "Co-authored-by: praneshgo 227579474+praneshgo@users.noreply.github.com",
-      "date_type": "updated"
-    },
-    {
       "id": "297804c941d40c1c012f",
       "title": "AI use is accelerating. So is the gap between companies.",
       "url": "https://openai.com/index/enterprise-ai-in-2027",
@@ -3572,39 +3661,6 @@
       "date_type": "published"
     },
     {
-      "id": "c4c323ddd9f8689d3d43",
-      "title": "b13326",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13326",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-15T01:39:44Z",
-      "summary": "opencl: fix missing element squaring in RMSNorm ( #28027 )",
-      "date_type": "updated"
-    },
-    {
-      "id": "2ae4040cbaa9929c0daf",
-      "title": "b13323: llama : enable Hadamard-folded weights for Qwen4-Exp (#34647)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13323",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-15T01:05:34Z",
-      "summary": "Assisted-by: Cursor Co-authored-by: sdonthireddi 298737620+sdonthireddi@users.noreply.github.com",
-      "date_type": "updated"
-    },
-    {
-      "id": "1ed248dd82beeb86a342",
-      "title": "b13322: model : use erf GELU for Spark and DFlash (#34431)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13322",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-15T01:03:52Z",
-      "summary": "Assisted-by: Codex",
-      "date_type": "updated"
-    },
-    {
       "id": "c2212ada8cb53f000789",
       "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
       "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
@@ -3614,61 +3670,6 @@
       "published_at": "2026-12-15T00:46:47Z",
       "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
       "date_type": "published"
-    },
-    {
-      "id": "1e8315f87ebad291c626",
-      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-      "url": "https://huggingface.co/blog/diffusersjs",
-      "source": "Hugging Face Blog",
-      "source_id": "hf-blog",
-      "category": "opensource",
-      "published_at": "2026-12-15T00:00:00Z",
-      "summary": "",
-      "date_type": "published"
-    },
-    {
-      "id": "b8d15c129b8995d54fb4",
-      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
-      "url": "https://huggingface.co/blog/phonon-small",
-      "source": "Hugging Face Blog",
-      "source_id": "hf-blog",
-      "category": "opensource",
-      "published_at": "2026-12-15T00:00:00Z",
-      "summary": "",
-      "date_type": "published"
-    },
-    {
-      "id": "507e72fe9d40e38152c0",
-      "title": "b13319",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13319",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-14T23:44:27Z",
-      "summary": "mtmd: support fishaudio/fish-audio-realtime1-mini (audio in, text out…",
-      "date_type": "updated"
-    },
-    {
-      "id": "1b92b6399c5d79ebdf7b",
-      "title": "b13318: HIP: use 2 rows per block in MMVQ for RDNA2 at 2-8 columns (#34732)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13318",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-14T23:21:51Z",
-      "summary": "hip: use 2 rows per block in MMVQ for RDNA2 at 2-8 columns Give RDNA2 its own MMVQ parameter table entry. RDNA3.5 and RDNA4_M keep the default parameters. Assisted-by: Claude Code (Claude Opus 5.5) Update mmvq.cu",
-      "date_type": "updated"
-    },
-    {
-      "id": "2779bb32e5388a9b8dd1",
-      "title": "b13317: opencl: fix static buf crash and memory leak (#34628)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13317",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-14T22:54:32Z",
-      "summary": "opencl: remove function-local static ggml_cl_buffer In dynamic builds the static dtor runs at process detach and call clReleaseMemObject after the driver is unloaded, causing crashes at exit. Use locals for the readback buffers. Keep the cumsum and transpose scratch in the backe…",
-      "date_type": "updated"
     },
     {
       "id": "e818a8ac823d6cfca177",
@@ -4487,7 +4488,7 @@
       "category": "papers",
       "url": "https://rss.arxiv.org/rss/cs.AI",
       "ok": true,
-      "count": 30,
+      "count": 0,
       "message": "正常"
     },
     {
@@ -4496,7 +4497,7 @@
       "category": "papers",
       "url": "https://rss.arxiv.org/rss/cs.LG",
       "ok": true,
-      "count": 30,
+      "count": 0,
       "message": "正常"
     },
     {
@@ -4505,7 +4506,7 @@
       "category": "papers",
       "url": "https://rss.arxiv.org/rss/cs.CV",
       "ok": true,
-      "count": 30,
+      "count": 0,
       "message": "正常"
     },
     {

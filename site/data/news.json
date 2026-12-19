@@ -1,11 +1,143 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-19T06:20:26Z",
-  "last_success_at": "2026-12-19T06:20:26Z",
+  "last_attempt_at": "2026-12-19T13:17:47Z",
+  "last_success_at": "2026-12-19T13:17:47Z",
   "status": "ok",
   "successful_sources": 17,
   "total_sources": 17,
   "items": [
+    {
+      "id": "ed5da3246c18808ddc17",
+      "title": "b13512",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13512",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-19T13:17:36Z",
+      "summary": "vulkan: keep Q2_K mul_mat_vecq on the per-column path ( #34335 ) Assisted-by: Claude Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/83903057 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED…",
+      "date_type": "updated"
+    },
+    {
+      "id": "4729c439971f43863697",
+      "title": "b13511",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13511",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-19T13:08:15Z",
+      "summary": "vulkan: optimize small im2col rows ( #34171 ) vulkan: faster im2col for small IC KH KW When IC KH KW < 512, an im2col workgroup covers 512 consecutive values of an output row instead of the values of one output position. Before, the qwen4exp PLE conv (IC KH KW = 4) used one work…",
+      "date_type": "updated"
+    },
+    {
+      "id": "b90502634573b200514b",
+      "title": "Our favorite Installer things of 2026",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "source": "The Verge AI",
+      "source_id": "the-verge",
+      "category": "industry",
+      "published_at": "2026-12-19T13:00:00Z",
+      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers an…",
+      "date_type": "published"
+    },
+    {
+      "id": "d16cbf520dc148e86f0a",
+      "title": "b13510",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13510",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-19T12:55:53Z",
+      "summary": "vulkan: check batch offset alignment in the cm2 matmul fast path ( #34424 ) The cm2 fast path uses 16-byte aligned loads for f16/f32 A and for B. It checks that the row strides are multiples of 8 elements, but not the batch offsets. A batched A view with an odd batch stride then…",
+      "date_type": "updated"
+    },
+    {
+      "id": "38e1686d99eff3c32bd7",
+      "title": "b13509",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13509",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-19T12:42:51Z",
+      "summary": "mtmd : fix Muse Glimmer video frame sampling to match Transformers ( #35170 ) Sample each half from its nearest endpoint in float32 and keep the last index exact. Clamp single-frame inputs after temporal rounding. Leave Qwen3VL and LFM3 rounding unchanged. Assisted-by: OpenAI Co…",
+      "date_type": "updated"
+    },
+    {
+      "id": "073f3c1b10bce16aed48",
+      "title": "b13508",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13508",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-19T12:27:43Z",
+      "summary": "vulkan : add narrow-N tile configs ( #34507 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/83892665 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU…",
+      "date_type": "updated"
+    },
+    {
+      "id": "d36b280017d0fe2c5210",
+      "title": "b13507",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13507",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-19T12:07:58Z",
+      "summary": "vulkan: separate the codegen branch labels with semicolons ( #35034 ) The label of a generated epilogue with branches listed the branches with commas, like MUL_MAT+RESHAPE+[CONT+ADD,CONT,x]. test-fusion writes these labels into its CSV baseline, and its reader splits each line a…",
+      "date_type": "updated"
+    },
+    {
+      "id": "e476a82f77bba0d75ec0",
+      "title": "b13506",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13506",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-19T11:51:38Z",
+      "summary": "vulkan: grow FA scratch buffer in larger steps ( #34871 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/83886528 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubu…",
+      "date_type": "updated"
+    },
+    {
+      "id": "e4ba5d115e129fc7b818",
+      "title": "b13505",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13505",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-19T11:28:50Z",
+      "summary": "tests: use the MUL_MAT low-precision tolerances for MUL_MAT_EPILOGUE ( #34955 ) The f8_e4m3 MUL_MAT_EPILOGUE cases with n=5 failed in 19 of 20 runs on Vulkan (RTX 5090 and RTX 4070), with NMSE 5.2e-4 to 7e-4 against the 5e-4 limit. With fp8 cooperative matrix support and a weigh…",
+      "date_type": "updated"
+    },
+    {
+      "id": "b1d51638d5fe021a940e",
+      "title": "b13504",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13504",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-19T10:10:13Z",
+      "summary": "opencl : fix group norm fusion and partial groups ( #35169 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/83867658 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: …",
+      "date_type": "updated"
+    },
+    {
+      "id": "59755e1fab7a092e60c4",
+      "title": "b13513: vulkan: optimize scalar flash_attn for AMD RDNA (#34153)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13513",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-19T10:10:02Z",
+      "summary": "vulkan: optimize scalar flash_attn for discrete AMD RDNA Assisted-by: Gemini vulkan: drop !uma guard on RDNA scalar flash_attn tuning vulkan: run shmem check on RDNA scalar FA tuning and deduplicate V load Assisted-by: Gemini",
+      "date_type": "updated"
+    },
+    {
+      "id": "3db5a452fa2a1039bf98",
+      "title": "v0.40.25",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0",
+      "source": "GitHub · Ollama",
+      "source_id": "github-ollama",
+      "category": "opensource",
+      "published_at": "2026-12-19T09:09:59Z",
+      "summary": "What's Changed mlxrunner: draft the next block behind a lone verification by @jaingaurav in #20590 mlxrunner: add NemoChonk (Mistral 5) with quantized trunk import by @jaingaurav in #20649 cmd: skip opening a browser for signin on headless Linux by @BruceMacD in #20662 mlxrunner…",
+      "date_type": "updated"
+    },
     {
       "id": "783330f5ce10fab9d900",
       "title": "b13499",
@@ -137,6 +269,18 @@
       "published_at": "2026-12-18T22:19:44Z",
       "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
       "date_type": "published"
+    },
+    {
+      "id": "e53ded78efc3e44973e6",
+      "title": "新模型：unsloth/Muse-Glimmer-1.5-30B-GGUF",
+      "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
+      "source": "Hugging Face · Models",
+      "source_id": "hf-models",
+      "category": "opensource",
+      "published_at": "2026-12-18T22:10:22Z",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：222",
+      "item_type": "model",
+      "date_type": "created"
     },
     {
       "id": "88025a066ce02832c2d2",
@@ -3116,7 +3260,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-16T02:51:33Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：510",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：522",
       "item_type": "model",
       "date_type": "created"
     },
@@ -3128,7 +3272,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-16T01:37:18Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：278",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：286",
       "item_type": "model",
       "date_type": "created"
     },
@@ -3186,61 +3330,6 @@
       "published_at": "2026-12-15T23:35:00Z",
       "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
       "date_type": "published"
-    },
-    {
-      "id": "7ddb10f81801ee61e988",
-      "title": "b13358",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13358",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-15T23:24:23Z",
-      "summary": "mtmd : cast F32 K/V to F16 before attention permutation ( #34737 ) mtmd : cast F32 K/V to F16 before attention permutation Assisted-by: Codex mtmd : always cast before permute and skip cast when already F16 Assisted-by: Codex Website: https://llama.app Attestations: https://gith…",
-      "date_type": "updated"
-    },
-    {
-      "id": "dd67bcd2e1fb9530db78",
-      "title": "b13357",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13357",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-15T23:06:08Z",
-      "summary": "cuda : keep MUL_MAT_ID tiles contiguous per expert ( #34805 ) Signed-off-by: ynankani ynankani@nvidia.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/81918041 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, Kleid…",
-      "date_type": "updated"
-    },
-    {
-      "id": "5df3271a9d94a9ebd28a",
-      "title": "b13356",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13356",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-15T22:48:50Z",
-      "summary": "ci : split SpacemiT cross-build workflow and enable PR triggers ( #34763 ) ci : split SpacemiT cross-build workflow and enable PR triggers Move the SpacemiT RISC-V cross-build job from build-cross.yml into a dedicated build-riscv-spacemit.yml workflow with push and pull_request …",
-      "date_type": "updated"
-    },
-    {
-      "id": "124ed1fe3629966e521e",
-      "title": "b13355",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13355",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-15T22:30:12Z",
-      "summary": "ggml-cpu : support quantized and asymmetric KV in tiled flash attention ( #33664 ) Assisted-by: Antigravity (Gemini) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/81903698 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (a…",
-      "date_type": "updated"
-    },
-    {
-      "id": "ab41b303da590eed5859",
-      "title": "b13350",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13350",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-15T21:59:27Z",
-      "summary": "rpc : erase the cached graphs on the server when a buffer is freed ( #34669 ) rpc : erase the cached graphs on the server when a buffer is freed Since #34054 the client forgets its graph uids on FREE_BUFFER, but the server only set the graph pointers of its cached entries to nul…",
-      "date_type": "updated"
     },
     {
       "id": "cb54ba7291cbad397c24",
@@ -3364,17 +3453,6 @@
       "date_type": "published"
     },
     {
-      "id": "470c3da240f30e89a189",
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "source": "Hugging Face Blog",
-      "source_id": "hf-blog",
-      "category": "opensource",
-      "published_at": "2026-12-15T18:00:53Z",
-      "summary": "",
-      "date_type": "published"
-    },
-    {
       "id": "65243fa546e0dd39e442",
       "title": "Google announces Lyria 4 music AI with more \"creative control\"",
       "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
@@ -3460,39 +3538,6 @@
       "category": "industry",
       "published_at": "2026-12-15T16:03:16Z",
       "summary": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools.…",
-      "date_type": "published"
-    },
-    {
-      "id": "b0322f4778df8572a953",
-      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-      "source": "Hugging Face Blog",
-      "source_id": "hf-blog",
-      "category": "opensource",
-      "published_at": "2026-12-15T15:47:52Z",
-      "summary": "",
-      "date_type": "published"
-    },
-    {
-      "id": "6b05fc76e990de8afd87",
-      "title": "b13353",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13353",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-15T15:34:19Z",
-      "summary": "Use large scratch space used during prefill as MOE cache during decod…",
-      "date_type": "updated"
-    },
-    {
-      "id": "a83e276b86e03943633c",
-      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-      "source": "Hugging Face Blog",
-      "source_id": "hf-blog",
-      "category": "opensource",
-      "published_at": "2026-12-15T15:13:08Z",
-      "summary": "",
       "date_type": "published"
     },
     {
@@ -3584,17 +3629,6 @@
       "date_type": "published"
     },
     {
-      "id": "cb0261941a04eb5c120c",
-      "title": "b13331",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13331",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-15T11:39:33Z",
-      "summary": "rpc : add a single-op SUPPORTS_OP command ( #34414 ) rpc : add a single-op SUPPORTS_OP command ggml_backend_rpc_device_supports_op used to wrap the op in a one-node graph and send it with the graph-based command. That serialized the whole dependency tree of the op, while the ser…",
-      "date_type": "updated"
-    },
-    {
       "id": "02aa10514418946c9052",
       "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
       "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
@@ -3606,17 +3640,6 @@
       "date_type": "published"
     },
     {
-      "id": "202cddc09292039ddbfc",
-      "title": "b13327",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13327",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-15T10:34:05Z",
-      "summary": "opencl : do not infer is_causal in ggml_cl_flash_attn_prefill_bin ( #34756 ) Assisted-by: Antigravity Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/81547870 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI …",
-      "date_type": "updated"
-    },
-    {
       "id": "5efddc4eda891ef0d9d4",
       "title": "Gemini Decision 2: A frontier decision model",
       "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
@@ -3626,17 +3649,6 @@
       "published_at": "2026-12-15T09:55:26Z",
       "summary": "",
       "date_type": "published"
-    },
-    {
-      "id": "7db19d6127e72b5341bc",
-      "title": "b13332",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13332",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-15T08:28:09Z",
-      "summary": "cuda : fuse a BF16 rope with its F32 cast, BF16 input for rms_norm_mu…",
-      "date_type": "updated"
     },
     {
       "id": "4e8d7ac29fe69b03c9dc",
@@ -3856,17 +3868,6 @@
       "category": "industry",
       "published_at": "2026-12-14T15:00:00Z",
       "summary": "Today, I’m talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversations about what Stack Overflow is and who it’s for have been radically different every time. That’s because of AI, of course; agents are n…",
-      "date_type": "published"
-    },
-    {
-      "id": "98cb62bde7e76e145a13",
-      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
-      "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
-      "source": "Ars Technica AI",
-      "source_id": "ars-technica",
-      "category": "industry",
-      "published_at": "2026-12-14T12:00:59Z",
-      "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
       "date_type": "published"
     },
     {

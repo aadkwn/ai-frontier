@@ -1,11 +1,143 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-19T13:17:47Z",
-  "last_success_at": "2026-12-19T13:17:47Z",
+  "last_attempt_at": "2026-12-19T18:29:13Z",
+  "last_success_at": "2026-12-19T18:29:13Z",
   "status": "ok",
   "successful_sources": 17,
   "total_sources": 17,
   "items": [
+    {
+      "id": "682e402de5832f49189f",
+      "title": "b13523",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13523",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-19T17:47:35Z",
+      "summary": "vulkan: support MUL_MAT/MUL_MAT_ID with bfloat16 activations/dst and bfloat16 SET_ROWS ( #34878 ) vulkan: add mat-vec bfloat16 activation + output support support bfloat16 output for MUL_MAT and MUL_MAT_ID support bfloat16 activations in mmq support scaled matmul with bfloat16 o…",
+      "date_type": "updated"
+    },
+    {
+      "id": "e6fa9fb4ef9ee4462495",
+      "title": "b13522",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13522",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-19T17:23:30Z",
+      "summary": "vulkan: fused MoE expert kernels (gate+up, down + expert sum) ( #33745 ) vulkan: fused MoE expert kernels (gate+up, down + expert sum) New shader mul_mat_vec_moe.comp for MoE decode, for any weight type with dequantize4, with its own block layouts for q4_K, q5_K and q6_K: MOE_GA…",
+      "date_type": "updated"
+    },
+    {
+      "id": "4d0516c33cfae6a50cc3",
+      "title": "b13521",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13521",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-19T17:02:04Z",
+      "summary": "vulkan: capture and reuse command buffers ( #34011 ) vulkan: reuse recorded command buffers for repeated graphs Port of PR 24720 (command buffer reuse) onto current master. The second graph_compute of a graph is captured into reusable command buffers, and later calls with the sa…",
+      "date_type": "updated"
+    },
+    {
+      "id": "3a02459bf76366b0893b",
+      "title": "b13520",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13520",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-19T16:48:26Z",
+      "summary": "Vulkan : Fails the graph when device is lost instead of aborting ( #27183 ) Vulkan : Fails the graph when device is lost instead of aborting Assisted-by: Fable 5.2 on OpenCode vulkan : log the device loss only once Assisted-by: Fable 5.2 on OpenCode vulkan : handle device loss i…",
+      "date_type": "updated"
+    },
+    {
+      "id": "2330851ea78fcb1996f4",
+      "title": "b13524: CUDA: MMQ re-quant of q2_k to q8_0 on load (#35103)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13524",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-19T16:35:23Z",
+      "summary": "cuda: convert Q2_K to Q8_0 on load for MMQ MMA path hip: use ggml_hip_perm for Q2_K MMQ tile load to avoid scratch spills hip: always prefer MMQ for Q2_K on MFMA and WMMA cuda: optimize Q2_K to Q8_0 tile load with Q8.8 fixed-point, pow2 scale, and byte_perm cuda: document Q2_K t…",
+      "date_type": "updated"
+    },
+    {
+      "id": "62c97f096b7159cd6d16",
+      "title": "b13519",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13519",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-19T16:31:20Z",
+      "summary": "model: avoid redundant SWA ggml_cont copies in inkling2 ( #35177 ) Signed-off-by: (っ◔◡◔)っ ♥ VARIEN ♥ webmaster@antimeme.io Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/83942362 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Sili…",
+      "date_type": "updated"
+    },
+    {
+      "id": "d0e0645e4f33e4a911e8",
+      "title": "b13518",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13518",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-19T16:06:34Z",
+      "summary": "models : enable NemoChonk recurrent rollback ( #35206 ) models : enable NemoChonk recurrent rollback Assisted-by: dsh:llama.cpp/ggml-org/NemoChonk-Nano-95B-A7B-Preview-GGUF (RTX 5090 32GB, DDR5 128GB) models : add rs_replay follow-up TODO Assisted-by: dsh:llama.cpp/ggml-org/Nemo…",
+      "date_type": "updated"
+    },
+    {
+      "id": "8b5c3a710c1a1034e1a8",
+      "title": "b13517",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13517",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-19T15:02:41Z",
+      "summary": "server: drop u8path() ( #35218 ) The app manifest selects UTF-8 as the process code page on Windows, so a std::string converts to a path directly, as in the rest of the server. Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/83923336 m…",
+      "date_type": "updated"
+    },
+    {
+      "id": "a077186f78fc98deaefc",
+      "title": "The year AI got better, and the backlash got worse",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "source": "The Verge AI",
+      "source_id": "the-verge",
+      "category": "industry",
+      "published_at": "2026-12-19T15:00:00Z",
+      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the p…",
+      "date_type": "published"
+    },
+    {
+      "id": "265d16df8bf5dd02e733",
+      "title": "b13516",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13516",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-19T14:45:45Z",
+      "summary": "llama: re-create the KV cache when flash attention resolves to disabled (performance and layout bug) ( #26460 ) context : recreate the memory with transposed V when auto flash attention resolves to disabled context : tie the memory recreate to the flash attention resolve resolve…",
+      "date_type": "updated"
+    },
+    {
+      "id": "32e84c36c2a6e3bfd100",
+      "title": "b13515",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13515",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-19T14:30:14Z",
+      "summary": "server : report allocated n_ctx as context_length in router /v1/models ( #34276 ) server : report allocated n_ctx as context_length in router /v1/models In router mode, the top-level context_length of a loaded model was set to n_ctx_train (the trained maximum) instead of the all…",
+      "date_type": "updated"
+    },
+    {
+      "id": "b17f2fbfd07a386d2c3c",
+      "title": "Of course AI can’t make GTA VI",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "source": "The Verge AI",
+      "source_id": "the-verge",
+      "category": "industry",
+      "published_at": "2026-12-19T14:00:00Z",
+      "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafte…",
+      "date_type": "published"
+    },
     {
       "id": "ed5da3246c18808ddc17",
       "title": "b13512",
@@ -278,7 +410,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-18T22:10:22Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：222",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：277",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2241,6 +2373,18 @@
       "date_type": "updated"
     },
     {
+      "id": "5aedd2e12f57a080c747",
+      "title": "新模型：GeneralReasoning/Relic-Y2K-20B-Chat",
+      "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
+      "source": "Hugging Face · Models",
+      "source_id": "hf-models",
+      "category": "opensource",
+      "published_at": "2026-12-17T10:34:34Z",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：212",
+      "item_type": "model",
+      "date_type": "created"
+    },
+    {
       "id": "555026bf66e514e3b100",
       "title": "b13413",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13413",
@@ -3154,94 +3298,6 @@
       "date_type": "published"
     },
     {
-      "id": "b45e142bd3b860c83f7f",
-      "title": "v1.2.0",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-16T10:53:20Z",
-      "summary": "Overview llama.cpp v1.2.0 adds clef-2, Cohere Transcribe 2.0, NVIDIA Nemotron 3.5 Decision 8B BF16 and DSpark drafts for Spark 2.5, renames Kolibri to Bienenelfe, and extends the MoE cache with in-graph expert lookup, pipelined direct I/O and reuse of the prefill scratch space d…",
-      "date_type": "updated"
-    },
-    {
-      "id": "a373acac624b945f3de5",
-      "title": "proto-v0.7.0: vllm-proto 0.7.0",
-      "url": "https://github.com/vllm-project/vllm/releases/tag/proto-v0.7.0",
-      "source": "GitHub · vLLM",
-      "source_id": "github-vllm",
-      "category": "opensource",
-      "published_at": "2026-12-16T07:44:31Z",
-      "summary": "Tested against vLLM main at 1735c38 ( #74864 ): cargo publish --locked --dry-run, and cargo test -p vllm-server --lib grpc:: (122 passed).",
-      "date_type": "updated"
-    },
-    {
-      "id": "9c7bb4d79a1a639c1ac1",
-      "title": "v0.40.23-rc2: ci: install Windows dependencies from the runner temp dir (#20565)",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc2",
-      "source": "GitHub · Ollama",
-      "source_id": "github-ollama",
-      "category": "opensource",
-      "published_at": "2026-12-16T06:11:28Z",
-      "summary": "ci: install Windows dependencies from the runner temp dir Windows refuses to delete a file that a lingering installer child still has open, which flaked the Windows build on its cleanup step. Download to $env:RUNNER_TEMP instead and leave the file for the runner to discard. ci: …",
-      "date_type": "updated"
-    },
-    {
-      "id": "5b42a8b2a43004a3f931",
-      "title": "b13361",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13361",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-16T06:05:21Z",
-      "summary": "cuda : fuse a BF16 residual into MMVQ/MMVF ( #33381 ) cuda : fuse a BF16 residual into MMVQ/MMVF cuda : read a BF16 bias through x_bias with a runtime type check, drop x_res Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/82055838 macO…",
-      "date_type": "updated"
-    },
-    {
-      "id": "4dc660a9a705df8c6e18",
-      "title": "b13362",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13362",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-16T05:17:11Z",
-      "summary": "ggml : BF16 for SSM_CONV and the q, k, v of GATED_DELTA_NET (CPU, CUD…",
-      "date_type": "updated"
-    },
-    {
-      "id": "88e43fb9a8965ba6e40f",
-      "title": "b13360",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13360",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-16T04:39:39Z",
-      "summary": "sycl : share the ESIMD dequant GEMM k loop as grouped_gemm_core ( #32733 ) Co-authored-by: cwriter cwriter@localhost Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/82031543 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (a…",
-      "date_type": "updated"
-    },
-    {
-      "id": "38a350827d764ea8491b",
-      "title": "v0.40.23-rc1: mlx: add Nemotron 3.5 Decision 8B support (#20553)",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc1",
-      "source": "GitHub · Ollama",
-      "source_id": "github-ollama",
-      "category": "opensource",
-      "published_at": "2026-12-16T04:13:44Z",
-      "summary": "Score each System One question with a bidirectional Ministral read and use the checkpoint's label tokens. Reuse Llama weights and MLP layers without changing causal Llama attention or its cache behavior. Import the decision metadata and trained template for BF16 and mixed NVFP4 …",
-      "date_type": "updated"
-    },
-    {
-      "id": "cbe05872caa479f93c58",
-      "title": "b13359",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13359",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-16T04:10:00Z",
-      "summary": "sycl: report per-tile memory on multi-tile PVC and refuse buffers that exceed VRAM. \\n\\nAssisted-by: Claude Fable 5.2 ( #34435 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/82022691 macOS/iOS: macOS Apple Silicon (arm64) macOS Appl…",
-      "date_type": "updated"
-    },
-    {
       "id": "559b11a7864c08811fde",
       "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
       "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
@@ -3251,30 +3307,6 @@
       "published_at": "2026-12-16T03:42:00Z",
       "summary": "The Muse app will be available only on iOS in India at launch.",
       "date_type": "published"
-    },
-    {
-      "id": "4637619f00312d795eb4",
-      "title": "新模型：LoyalAI/loyal-6gb",
-      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
-      "source": "Hugging Face · Models",
-      "source_id": "hf-models",
-      "category": "opensource",
-      "published_at": "2026-12-16T02:51:33Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：522",
-      "item_type": "model",
-      "date_type": "created"
-    },
-    {
-      "id": "d0fe86f569d520032e6d",
-      "title": "新模型：naklecha/caramel-2",
-      "url": "https://huggingface.co/naklecha/caramel-2",
-      "source": "Hugging Face · Models",
-      "source_id": "hf-models",
-      "category": "opensource",
-      "published_at": "2026-12-16T01:37:18Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：286",
-      "item_type": "model",
-      "date_type": "created"
     },
     {
       "id": "b9e09e746230010f2793",
@@ -3296,17 +3328,6 @@
       "category": "official",
       "published_at": "2026-12-16T00:00:00Z",
       "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-      "date_type": "published"
-    },
-    {
-      "id": "21f8014500f758da6189",
-      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-      "url": "https://huggingface.co/blog/tokenizers-v1-release",
-      "source": "Hugging Face Blog",
-      "source_id": "hf-blog",
-      "category": "opensource",
-      "published_at": "2026-12-16T00:00:00Z",
-      "summary": "",
       "date_type": "published"
     },
     {
@@ -3846,28 +3867,6 @@
       "category": "industry",
       "published_at": "2026-12-14T17:00:00Z",
       "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gate…",
-      "date_type": "published"
-    },
-    {
-      "id": "34e3f7bbc21577ad158e",
-      "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
-      "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
-      "source": "The Verge AI",
-      "source_id": "the-verge",
-      "category": "industry",
-      "published_at": "2026-12-14T15:27:04Z",
-      "summary": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico. Internal documents revealed as part of c…",
-      "date_type": "published"
-    },
-    {
-      "id": "4d2081e7300d2add1478",
-      "title": "Stack Overflow’s boss insists it isn’t dying",
-      "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
-      "source": "The Verge AI",
-      "source_id": "the-verge",
-      "category": "industry",
-      "published_at": "2026-12-14T15:00:00Z",
-      "summary": "Today, I’m talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversations about what Stack Overflow is and who it’s for have been radically different every time. That’s because of AI, of course; agents are n…",
       "date_type": "published"
     },
     {
@@ -4480,7 +4479,7 @@
       "category": "industry",
       "url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
       "ok": true,
-      "count": 26,
+      "count": 25,
       "message": "正常"
     },
     {

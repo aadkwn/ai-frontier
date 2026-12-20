@@ -1,20 +1,119 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-20T18:29:54Z",
-  "last_success_at": "2026-12-20T18:29:54Z",
-  "status": "partial",
-  "successful_sources": 16,
+  "last_attempt_at": "2026-12-20T22:28:26Z",
+  "last_success_at": "2026-12-20T22:28:26Z",
+  "status": "ok",
+  "successful_sources": 17,
   "total_sources": 17,
   "items": [
     {
+      "id": "249bd46fc37396637eed",
+      "title": "b13559",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13559",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-20T22:24:03Z",
+      "summary": "model : add Quark (QuarkForCausalLM) ( #34041 ) model : add Quark (QuarkForCausalLM) Quark is a 16-layer hybrid: 12 local layers that blend sliding-window attention (window 256, per-head sinks) with a gated short convolution, and 4 global GQA layers. Values of every layer get a …",
+      "date_type": "updated"
+    },
+    {
+      "id": "b1c7bd314ee3ee60a942",
+      "title": "b13558",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13558",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-20T21:51:45Z",
+      "summary": "opencl: perf optimization, int8 attention scores for head 512, shared score work at head 256 on Adreno 850 ( #35324 ) opencl: int8 attention scores for head 512 in the coopmat flash-attention prefill Head 512 with f16 K/V (the global layers of gemma-4 E4B) stayed on the generic …",
+      "date_type": "updated"
+    },
+    {
+      "id": "3c8ab643b440952f2cf5",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-20T21:48:42Z",
+      "summary": "\"If it replaces human creativity, then there's a problem.\"",
+      "date_type": "published"
+    },
+    {
+      "id": "249b807290d8efdcef25",
+      "title": "b13557",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13557",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-20T21:35:54Z",
+      "summary": "opencl: gated delta net chunked prefill and recurrent-cache fusions, mamba2 ssm_scan row fold ( #30183 ) opencl: chunkwise gated delta net prefill and mamba2 ssm_scan row fold opencl: write the gated_delta_net state snapshots straight into the recurrent cache opencl: read the ga…",
+      "date_type": "updated"
+    },
+    {
+      "id": "b9d250238f3380f8cfda",
+      "title": "b13556",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13556",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-20T21:15:58Z",
+      "summary": "opencl : use 32-bit transpose when restoring Q4_0 bin-kernel weights ( #35298 ) Assisted-by: Antigravity Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84291863 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, Kleidi…",
+      "date_type": "updated"
+    },
+    {
+      "id": "4792c1bb8f4a321ab4a2",
+      "title": "US Senate passes new chip export controls",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-20T21:05:06Z",
+      "summary": "The House could take up the bill on Monday.",
+      "date_type": "published"
+    },
+    {
+      "id": "7ac54f9127d49a86d867",
+      "title": "b13555",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13555",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-20T20:55:11Z",
+      "summary": "opencl: treat Adreno 850 with an unparsed compiler version as E17 ( #30555 ) Newer Adreno 850 drivers report the compiler as a changelist (\"OpenCL 3.0 QUALCOMM build: 900.0 Compiler 7327125/3\") instead of \"E17.51.xx\". get_adreno_cl_compiler_version() cannot parse that, so the de…",
+      "date_type": "updated"
+    },
+    {
+      "id": "b2a33e05c5d7adbd4267",
+      "title": "b13554",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13554",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-20T20:37:26Z",
+      "summary": "opencl: fuse the residual add into the following rms_norm * w ( #30184 ) Every pre-norm in a transformer block is add(residual) -> rms_norm -> mul(w), and the add ran as its own dispatch. Fold it into the norm: one kernel writes s = a + b (still the residual stream) and y = rmsn…",
+      "date_type": "updated"
+    },
+    {
+      "id": "acbe32381b2641aa50ab",
+      "title": "b13552",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13552",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-20T20:19:07Z",
+      "summary": "hexagon: utilize a ggml toolchain manifest ( #34965 ) feat(hexagon): consume the ggml toolchain manifest Keep Hexagon SDK and Android container selection with the integrated ggml backend. Share metadata discovery and actual compiler validation between setup tooling, build script…",
+      "date_type": "updated"
+    },
+    {
       "id": "cc2ec8897be049b9355a",
-      "title": "b13551: CUDA: MMQ re-quant iq2_s to q8_0 on load (#35307)",
+      "title": "b13551",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13551",
       "source": "GitHub · llama.cpp",
       "source_id": "github-llamacpp",
       "category": "opensource",
-      "published_at": "2026-12-20T18:26:03Z",
-      "summary": "cuda: re-quantize IQ2_S to Q8_0 on load for MMQ MMA path cuda: use c=2 (exact max sub-block) for IQ2_S Q8_0 repacking",
+      "published_at": "2026-12-20T20:00:34Z",
+      "summary": "CUDA: MMQ re-quant iq2_s to q8_0 on load ( #35307 ) cuda: re-quantize IQ2_S to Q8_0 on load for MMQ MMA path cuda: use c=2 (exact max sub-block) for IQ2_S Q8_0 repacking Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84276774 macOS/iO…",
       "date_type": "updated"
     },
     {
@@ -630,7 +729,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-18T22:33:28Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：462",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：496",
       "item_type": "model",
       "date_type": "created"
     },
@@ -675,7 +774,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-18T22:10:22Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：433",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：455",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2645,7 +2744,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-17T10:34:34Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：286",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：306",
       "item_type": "model",
       "date_type": "created"
     },
@@ -3002,39 +3101,6 @@
       "date_type": "updated"
     },
     {
-      "id": "e554881844e2f6f799d5",
-      "title": "b13403",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13403",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-17T02:50:00Z",
-      "summary": "opencl: release events ( #34781 ) these events are created but never released Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/82617733 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XC…",
-      "date_type": "updated"
-    },
-    {
-      "id": "7e52b6c9c2e63c0dda7d",
-      "title": "b13401",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13401",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-17T02:29:26Z",
-      "summary": "mtmd : fix remaining reallocs (kimi k2.5/k3.1, granite4 vision, deepseek-ocr) ( #34947 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/82610533 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISA…",
-      "date_type": "updated"
-    },
-    {
-      "id": "792757aeecc0f550a1a0",
-      "title": "b13400",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13400",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-17T02:09:44Z",
-      "summary": "opencl: fetch the Adreno binary kernel library for Android on ARM64 ( #34530 ) opencl: fetch the Adreno binary kernel library for Android on ARM64 too The configure-time fetch of the Adreno binary kernel library only covered Windows on ARM64. Qualcomm now publishes an Android AR…",
-      "date_type": "updated"
-    },
-    {
       "id": "cde4124590239b2ed055",
       "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
       "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
@@ -3057,17 +3123,6 @@
       "date_type": "published"
     },
     {
-      "id": "e19bfad4c253d8986566",
-      "title": "b13394",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13394",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-17T00:06:56Z",
-      "summary": "tests: Make test-backend-tensor non-system-ggml-dependent ( #32432 ) Because of ../ggml/src/ggml-backend-impl.h Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/82557663 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64,…",
-      "date_type": "updated"
-    },
-    {
       "id": "a9e79e8ade0e86345d99",
       "title": "PerfectTed is making AI everyone’s advantage",
       "url": "https://openai.com/business/customer-stories/perfectted",
@@ -3077,39 +3132,6 @@
       "published_at": "2026-12-17T00:00:00Z",
       "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
       "date_type": "published"
-    },
-    {
-      "id": "995fb32450b59999efcb",
-      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "source": "Hugging Face Blog",
-      "source_id": "hf-blog",
-      "category": "opensource",
-      "published_at": "2026-12-17T00:00:00Z",
-      "summary": "",
-      "date_type": "published"
-    },
-    {
-      "id": "41ca1e71c1d1023b9e2c",
-      "title": "SmolSwarm: learning to collaborate through self-distillation",
-      "url": "https://huggingface.co/blog/smolswarm",
-      "source": "Hugging Face Blog",
-      "source_id": "hf-blog",
-      "category": "opensource",
-      "published_at": "2026-12-17T00:00:00Z",
-      "summary": "",
-      "date_type": "published"
-    },
-    {
-      "id": "7906ab145e5e73447f1e",
-      "title": "b13393",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13393",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-16T23:48:25Z",
-      "summary": "vulkan: generated epilogue fusion ( #33412 ) vulkan: generated epilogue fusion (codegen) Elementwise ops that follow a big op (the anchor) are fused into it as an epilogue compiled at runtime with the Vulkan backend's built-in Shaderc. GGML_VULKAN_CODEGEN enables it at build tim…",
-      "date_type": "updated"
     },
     {
       "id": "3c21eefd68205009f49c",
@@ -3827,17 +3849,6 @@
       "date_type": "published"
     },
     {
-      "id": "341d3d008424672a7032",
-      "title": "Apple is delaying Siri Recap and Live Rewind",
-      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
-      "source": "The Verge AI",
-      "source_id": "the-verge",
-      "category": "industry",
-      "published_at": "2026-12-14T18:16:12Z",
-      "summary": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback fr…",
-      "date_type": "published"
-    },
-    {
       "id": "db0dc8bb8f4891559202",
       "title": "Meet Skydive",
       "url": "https://openai.com/index/meet-skydive",
@@ -3857,17 +3868,6 @@
       "category": "official",
       "published_at": "2026-12-14T18:00:00Z",
       "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-      "date_type": "published"
-    },
-    {
-      "id": "aaecc70a8be937ebe4f7",
-      "title": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
-      "url": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
-      "source": "MIT News AI",
-      "source_id": "mit-ai",
-      "category": "industry",
-      "published_at": "2026-12-14T18:00:00Z",
-      "summary": "As the college’s inaugural dean, Huttenlocher advanced research and educational programs at the forefront of computing and AI, reaching broadly across the Institute.",
       "date_type": "published"
     },
     {
@@ -4425,9 +4425,9 @@
       "name": "Google DeepMind",
       "category": "official",
       "url": "https://deepmind.google/blog/rss.xml",
-      "ok": false,
-      "count": 0,
-      "message": "not well-formed (invalid token): line 1, column 0"
+      "ok": true,
+      "count": 23,
+      "message": "正常"
     },
     {
       "id": "google-ai",
@@ -4480,7 +4480,7 @@
       "category": "industry",
       "url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
       "ok": true,
-      "count": 23,
+      "count": 21,
       "message": "正常"
     },
     {

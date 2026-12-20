@@ -1,11 +1,77 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-20T13:27:05Z",
-  "last_success_at": "2026-12-20T13:27:05Z",
-  "status": "ok",
-  "successful_sources": 17,
+  "last_attempt_at": "2026-12-20T18:29:54Z",
+  "last_success_at": "2026-12-20T18:29:54Z",
+  "status": "partial",
+  "successful_sources": 16,
   "total_sources": 17,
   "items": [
+    {
+      "id": "cc2ec8897be049b9355a",
+      "title": "b13551: CUDA: MMQ re-quant iq2_s to q8_0 on load (#35307)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13551",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-20T18:26:03Z",
+      "summary": "cuda: re-quantize IQ2_S to Q8_0 on load for MMQ MMA path cuda: use c=2 (exact max sub-block) for IQ2_S Q8_0 repacking",
+      "date_type": "updated"
+    },
+    {
+      "id": "91a0b0132a701cacb416",
+      "title": "b13550",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13550",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-20T18:21:07Z",
+      "summary": "ggml-cuda : simplify MMVQ kernel launches ( #35142 ) Compute the grid and block dimensions once and pass the kernel arguments through a single launch site. Share the fusion check with the multi-token MoE path and keep the existing small-K and GB10 specializations. Assisted-by: C…",
+      "date_type": "updated"
+    },
+    {
+      "id": "3856b089fcb2acaaa86d",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-20T17:26:34Z",
+      "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "date_type": "published"
+    },
+    {
+      "id": "2e3e88990e695f299eee",
+      "title": "b13549",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13549",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-20T17:25:25Z",
+      "summary": "model : default GPT-NeoX to GELU_ERF and save/load hidden activation metadata ( #33441 ) default gpt-neox to gelu_erf and save/load hidden activation metadata add warning Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84245180 macOS/i…",
+      "date_type": "updated"
+    },
+    {
+      "id": "e31198c1f048eeac30e9",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-20T16:10:00Z",
+      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+      "date_type": "published"
+    },
+    {
+      "id": "6e3ab1131948a39b6d29",
+      "title": "b13548",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13548",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-20T14:26:40Z",
+      "summary": "CUDA: MMQ re-quant iq2_xs to q8_0 on load ( #35243 ) cuda: re-quantize IQ2_XS to Q8_0 on load for MMQ MMA path cuda: document IQ2_XS byte permutation data layout in MMQ cuda: use c=2 (exact max sub-block) for IQ2_XS Q8_0 repacking Website: https://llama.app Attestations: https:/…",
+      "date_type": "updated"
+    },
     {
       "id": "07e56bd0005860dac522",
       "title": "b13547",
@@ -15,17 +81,6 @@
       "category": "opensource",
       "published_at": "2026-12-20T13:02:38Z",
       "summary": "CUDA: add launch_bounds to rms_norm_f32 ( #34667 ) CUDA: add launch_bounds to rms_norm_f32 rms_norm_f32 is launched with up to 1024 threads per block, but without launch_bounds the compiler does not limit register usage. On sm_50 some 1024-thread instantiations use 72 registers/…",
-      "date_type": "updated"
-    },
-    {
-      "id": "6e3ab1131948a39b6d29",
-      "title": "b13548: CUDA: MMQ re-quant iq2_xs to q8_0 on load (#35243)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13548",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-20T13:02:19Z",
-      "summary": "cuda: re-quantize IQ2_XS to Q8_0 on load for MMQ MMA path cuda: document IQ2_XS byte permutation data layout in MMQ cuda: use c=2 (exact max sub-block) for IQ2_XS Q8_0 repacking",
       "date_type": "updated"
     },
     {
@@ -575,7 +630,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-18T22:33:28Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：417",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：462",
       "item_type": "model",
       "date_type": "created"
     },
@@ -620,7 +675,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-18T22:10:22Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：406",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：433",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2590,7 +2645,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-17T10:34:34Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：282",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：286",
       "item_type": "model",
       "date_type": "created"
     },
@@ -3057,28 +3112,6 @@
       "date_type": "updated"
     },
     {
-      "id": "19b3892ca379c0d070d4",
-      "title": "b13392",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13392",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-16T23:27:09Z",
-      "summary": "vulkan: use the Intel xe_fa prefill kernel for quantized K/V ( #34246 ) vulkan: use the Intel xe_fa prefill kernel for dequantized K/V Quantized K/V prefill already dequantizes K/V into an f16 scratch when neq1 >= 64. Feed that scratch to the xe_fa prefill kernel instead of the …",
-      "date_type": "updated"
-    },
-    {
-      "id": "1792b1010180cb6bd8e0",
-      "title": "b13391",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13391",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-16T23:09:40Z",
-      "summary": "vulkan: run IQ1/IQ2 quants through the integer-dot matmul ( #34096 ) vulkan: run IQ1/IQ2 quants through the integer-dot matmul The Vulkan backend builds mul_mmq only for the legacy and K quants plus iq3_s, iq4_nl and iq4_xs, so the IQ1/IQ2 types fall back to the LUT decode with …",
-      "date_type": "updated"
-    },
-    {
       "id": "3c21eefd68205009f49c",
       "title": "Google launches Titanium, its first dedicated frontier cyber model",
       "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
@@ -3121,17 +3154,6 @@
       "published_at": "2026-12-16T20:38:07Z",
       "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
       "date_type": "published"
-    },
-    {
-      "id": "44308d3a7209351ddfdb",
-      "title": "v0.40.23-rc4: mlxrunner: bypass the file cache for near-capacity Metal loads (#20593)",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc4",
-      "source": "GitHub · Ollama",
-      "source_id": "github-ollama",
-      "category": "opensource",
-      "published_at": "2026-12-16T20:31:46Z",
-      "summary": "Loading weights can retain the same data in the filesystem cache and in MLX buffers. Near capacity, the extra copy can drive macOS into memory compression before inference starts. Use the Metal working-set limit and host memory headroom to select aligned uncached reads for large…",
-      "date_type": "updated"
     },
     {
       "id": "f2fa605e58ec3ccf4577",
@@ -3849,28 +3871,6 @@
       "date_type": "published"
     },
     {
-      "id": "a8f9f6b7470cac8adbd5",
-      "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
-      "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
-      "source": "The Verge AI",
-      "source_id": "the-verge",
-      "category": "industry",
-      "published_at": "2026-12-14T17:37:01Z",
-      "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the com…",
-      "date_type": "published"
-    },
-    {
-      "id": "89c2f170fe24c70ce34b",
-      "title": "The free Gemini Agent begins rolling out in Gemini app today",
-      "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
-      "source": "Ars Technica AI",
-      "source_id": "ars-technica",
-      "category": "industry",
-      "published_at": "2026-12-14T17:00:04Z",
-      "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
-      "date_type": "published"
-    },
-    {
       "id": "062ab09e0119b326dbd6",
       "title": "Preserving human understanding in the age of superintelligence",
       "url": "https://openai.com/index/preserving-human-understanding",
@@ -4425,9 +4425,9 @@
       "name": "Google DeepMind",
       "category": "official",
       "url": "https://deepmind.google/blog/rss.xml",
-      "ok": true,
-      "count": 24,
-      "message": "正常"
+      "ok": false,
+      "count": 0,
+      "message": "not well-formed (invalid token): line 1, column 0"
     },
     {
       "id": "google-ai",
@@ -4480,7 +4480,7 @@
       "category": "industry",
       "url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
       "ok": true,
-      "count": 24,
+      "count": 23,
       "message": "正常"
     },
     {

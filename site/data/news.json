@@ -1,11 +1,132 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-20T06:27:58Z",
-  "last_success_at": "2026-12-20T06:27:58Z",
+  "last_attempt_at": "2026-12-20T13:27:05Z",
+  "last_success_at": "2026-12-20T13:27:05Z",
   "status": "ok",
   "successful_sources": 17,
   "total_sources": 17,
   "items": [
+    {
+      "id": "07e56bd0005860dac522",
+      "title": "b13547",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13547",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-20T13:02:38Z",
+      "summary": "CUDA: add launch_bounds to rms_norm_f32 ( #34667 ) CUDA: add launch_bounds to rms_norm_f32 rms_norm_f32 is launched with up to 1024 threads per block, but without launch_bounds the compiler does not limit register usage. On sm_50 some 1024-thread instantiations use 72 registers/…",
+      "date_type": "updated"
+    },
+    {
+      "id": "6e3ab1131948a39b6d29",
+      "title": "b13548: CUDA: MMQ re-quant iq2_xs to q8_0 on load (#35243)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13548",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-20T13:02:19Z",
+      "summary": "cuda: re-quantize IQ2_XS to Q8_0 on load for MMQ MMA path cuda: document IQ2_XS byte permutation data layout in MMQ cuda: use c=2 (exact max sub-block) for IQ2_XS Q8_0 repacking",
+      "date_type": "updated"
+    },
+    {
+      "id": "97ff3229afae567c40f2",
+      "title": "b13546",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13546",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-20T12:44:51Z",
+      "summary": "opencl: flash attention using on-chip global mem for Adreno ( #34784 ) opencl: add flash attention prefill in on-chip global memory One kernel runs the whole prefill and keeps its state in on-chip global memory. It takes large F16 KV batches on Adreno A8X and X2E, other calls us…",
+      "date_type": "updated"
+    },
+    {
+      "id": "c830746904f9be9c2d46",
+      "title": "b13545",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13545",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-20T12:28:21Z",
+      "summary": "opencl: flash-attention optimization, using co-operative matrix engine with int8 for attention score for Adreno 850 ( #35277 ) opencl: keep Q4_K in the plain layout when the coopmat GEMM is loaded Loading the Adreno 850 coopmat GEMM moved Q4_K weights to the binary layout, so de…",
+      "date_type": "updated"
+    },
+    {
+      "id": "de25d84159c2b7992d12",
+      "title": "b13544",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13544",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-20T12:14:32Z",
+      "summary": "opencl : fix unused ids_aligned warning when Adreno kernels are disabled ( #35269 ) Assisted-by: Codex Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84176801 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI…",
+      "date_type": "updated"
+    },
+    {
+      "id": "8eb530568dbecf8eab5c",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "source": "The Verge AI",
+      "source_id": "the-verge",
+      "category": "industry",
+      "published_at": "2026-12-20T11:59:15Z",
+      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the fie…",
+      "date_type": "published"
+    },
+    {
+      "id": "ededfd7bd89e71dadce3",
+      "title": "b13543",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13543",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-20T11:50:58Z",
+      "summary": "opencl: fix the IM2COL BF16 issue and a few others in the current test-backend-ops for OpenCL ( #35265 ) opencl: decline IM2COL with a result type other than F16/F32 test-backend-ops now asks for a BF16 IM2COL result. supports_op took every IM2COL and the kernel asserted on the …",
+      "date_type": "updated"
+    },
+    {
+      "id": "b7e56c87653deeb79e9d",
+      "title": "b13542",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13542",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-20T11:33:42Z",
+      "summary": "metal: add TQ1_0 ternary matmul support ( #35093 ) Co-authored-by: staccDOTsol 22843601+staccDOTsol@users.noreply.github.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84168728 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Si…",
+      "date_type": "updated"
+    },
+    {
+      "id": "3108d8ce53e11a665387",
+      "title": "b13541",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13541",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-20T11:17:29Z",
+      "summary": "metal : copy transposed sources in tiles ( #34426 ) metal : copy transposed sources in tiles A source that is contiguous along dim 1, as in ggml_cont(ggml_transpose(x)), goes through the regular copy kernel with strided reads. For f32/f16 sources and destinations, copy it throug…",
+      "date_type": "updated"
+    },
+    {
+      "id": "4f189b278fa65d7d9076",
+      "title": "b13540",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13540",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-20T11:04:57Z",
+      "summary": "metal: require contiguous inputs for CONV_TRANSPOSE_1D in supports_op ( #35121 ) metal: require contiguous inputs for CONV_TRANSPOSE_1D in supports_op The Metal CONV_TRANSPOSE_1D kernel asserts that both inputs are contiguous, but supports_op returned true for non-contiguous ten…",
+      "date_type": "updated"
+    },
+    {
+      "id": "a988181a827bfc85db15",
+      "title": "b13539",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13539",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-20T10:48:15Z",
+      "summary": "opencl: speculative decoding verify path on X2 Elite and Adreno A8X ( #35161 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84159943 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS X…",
+      "date_type": "updated"
+    },
     {
       "id": "b1b6fefe9d1c838d8c41",
       "title": "b13537",
@@ -454,7 +575,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-18T22:33:28Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：347",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：417",
       "item_type": "model",
       "date_type": "created"
     },
@@ -499,7 +620,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-18T22:10:22Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：361",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：406",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2469,7 +2590,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-17T10:34:34Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：271",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：282",
       "item_type": "model",
       "date_type": "created"
     },
@@ -3024,50 +3145,6 @@
       "date_type": "published"
     },
     {
-      "id": "cbbcda11c76e8501c9d8",
-      "title": "v0.40.23-rc3: mlx: add GLM 5.3 and 5.3 Flash support (#20439)",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc3",
-      "source": "GitHub · Ollama",
-      "source_id": "github-ollama",
-      "category": "opensource",
-      "published_at": "2026-12-16T19:56:31Z",
-      "summary": "api: preserve nested tool argument order Preserve nested JSON object order when tool arguments are decoded, edited, and replayed in history. Found while testing inkling-2-mini, where ordering affects publisher-compatible prompts. Retain mutable values and existing scalar/error s…",
-      "date_type": "updated"
-    },
-    {
-      "id": "894511dee8fc1dc11958",
-      "title": "b13395: grammar : skip successor expansion without matching candidates (#34438)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13395",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-16T19:48:01Z",
-      "summary": "Candidate rejection examines a grammar stack one code point at a time. At each step, it records the rejected candidates and collects those that matched a complete code point in next . Only those candidates can use the successor stack at the next depth. If next is empty, return t…",
-      "date_type": "updated"
-    },
-    {
-      "id": "eb455b7745d3378d6a6e",
-      "title": "b13390: vulkan: use the idle thread groups for small-K K-quant mat-vec (#34261)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13390",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-16T19:41:52Z",
-      "summary": "vulkan: use the idle thread groups for small-K K-quant mat-vec The K-quant mat-vec shaders give each superblock to 16 threads, so with less superblocks per row than thread groups (K = 256 or 512 with 64-thread workgroups) the spare groups were idle. Give them other rows of the w…",
-      "date_type": "updated"
-    },
-    {
-      "id": "d999c12a2d3709c8511b",
-      "title": "b13389",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13389",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-16T19:40:53Z",
-      "summary": "vulkan: use the context fence when the perf logger waits for the grap…",
-      "date_type": "updated"
-    },
-    {
       "id": "c0a2bc366fa1e4fb4196",
       "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
       "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
@@ -3088,17 +3165,6 @@
       "published_at": "2026-12-16T18:47:34Z",
       "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
       "date_type": "published"
-    },
-    {
-      "id": "a850919165c2718efbd7",
-      "title": "b13388: sycl: port CUDA's Inkling 2 fusions (#34401)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13388",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-16T18:46:12Z",
-      "summary": "Co-authored-by: Titaniumtown titaniumtown@proton.me",
-      "date_type": "updated"
     },
     {
       "id": "a34afa437a6d9b46b67b",
@@ -3156,28 +3222,6 @@
       "date_type": "published"
     },
     {
-      "id": "1f3ef87b0abd6cb09ae4",
-      "title": "b13386: llama: no_realloc for all decision models (#34579)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13386",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-16T17:24:09Z",
-      "summary": "llama: no_realloc for all decision models also test audio mention test in skill llama: only pin mixed embd to CPU if GET_ROWS runs there, fix python lint fix type check in server-test-decision.py",
-      "date_type": "updated"
-    },
-    {
-      "id": "62cdd330af17428fd818",
-      "title": "b13378",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13378",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-16T16:43:56Z",
-      "summary": "tests: read the disk cache log as UTF-8 and order the files ( #34907 ) open() uses cp1252 on the Windows runner, so test_cache_disk_ram_first fails with a UnicodeDecodeError on the server log. In test-server-component, two files written in a row can have the same mtime, so the o…",
-      "date_type": "updated"
-    },
-    {
       "id": "7d6eb1fe070a1c38d6ba",
       "title": "OpenAI thinks AI agents need to get simpler",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
@@ -3187,17 +3231,6 @@
       "published_at": "2026-12-16T16:33:19Z",
       "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle rea…",
       "date_type": "published"
-    },
-    {
-      "id": "844a025c67c5aa631ffd",
-      "title": "b13377",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13377",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-16T16:28:45Z",
-      "summary": "server : fix stringop-overflow warning in d1_number_groups ( #34908 ) toks holds exactly one token at this point, so build the group from it instead of copying the vector. GCC 13 and 14 also analyze the multi-element copy path and report a false overflow. Website: https://llama.…",
-      "date_type": "updated"
     },
     {
       "id": "ec20092f3711ddfada3f",
@@ -3233,17 +3266,6 @@
       "date_type": "published"
     },
     {
-      "id": "8e5f6101e297d8959b15",
-      "title": "b13375",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13375",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-16T15:42:00Z",
-      "summary": "vulkan : keep copy sources valid across device transfers ( #34489 ) Lock both devices across cross-device staging allocation, copy and readback. Fall back to a synchronous copy when a queued read could outlive the temporary compute buffer of a synchronous producer. Assisted-by: …",
-      "date_type": "updated"
-    },
-    {
       "id": "d03961aee73e1cc716d3",
       "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
       "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
@@ -3253,17 +3275,6 @@
       "published_at": "2026-12-16T15:34:04Z",
       "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
       "date_type": "published"
-    },
-    {
-      "id": "d95962e1238212fc1ffa",
-      "title": "b13382: qwen4 : Qwen4-35B-A3B - fix Dflash2 support (#33695)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13382",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-16T15:07:37Z",
-      "summary": "qwen4 : convert the RadixArk DFlash2 source checkpoint Use the Qwen4 tokenizer during draft export and capture the mixed attention inputs expected by the Qwen4-35B-A3B drafter. Document conversion from the published Safetensors checkpoint with the in-tree converter. The capture …",
-      "date_type": "updated"
     },
     {
       "id": "22171ce007e44ec9c328",
@@ -3860,17 +3871,6 @@
       "date_type": "published"
     },
     {
-      "id": "b614dacc701a2053782e",
-      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-12-14T17:00:00Z",
-      "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
-      "date_type": "published"
-    },
-    {
       "id": "062ab09e0119b326dbd6",
       "title": "Preserving human understanding in the age of superintelligence",
       "url": "https://openai.com/index/preserving-human-understanding",
@@ -4444,7 +4444,7 @@
       "category": "official",
       "url": "https://mistral.ai/news/rss",
       "ok": true,
-      "count": 8,
+      "count": 7,
       "message": "正常"
     },
     {

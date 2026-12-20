@@ -1,11 +1,22 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-20T01:04:17Z",
-  "last_success_at": "2026-12-20T01:04:17Z",
+  "last_attempt_at": "2026-12-20T06:27:58Z",
+  "last_success_at": "2026-12-20T06:27:58Z",
   "status": "ok",
   "successful_sources": 17,
   "total_sources": 17,
   "items": [
+    {
+      "id": "b1b6fefe9d1c838d8c41",
+      "title": "b13537",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13537",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-20T01:31:52Z",
+      "summary": "sycl: add pragma to suppress compiler warning ( #35186 )",
+      "date_type": "updated"
+    },
     {
       "id": "335f9d6fd3d12e7273fc",
       "title": "b13526",
@@ -443,7 +454,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-18T22:33:28Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：300",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：347",
       "item_type": "model",
       "date_type": "created"
     },
@@ -488,7 +499,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-18T22:10:22Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：335",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：361",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2458,7 +2469,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-17T10:34:34Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：259",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：271",
       "item_type": "model",
       "date_type": "created"
     },
@@ -3252,17 +3263,6 @@
       "category": "opensource",
       "published_at": "2026-12-16T15:07:37Z",
       "summary": "qwen4 : convert the RadixArk DFlash2 source checkpoint Use the Qwen4 tokenizer during draft export and capture the mixed attention inputs expected by the Qwen4-35B-A3B drafter. Document conversion from the published Safetensors checkpoint with the in-tree converter. The capture …",
-      "date_type": "updated"
-    },
-    {
-      "id": "5f110d7b3d714616b837",
-      "title": "b13381: load_tensors: disable mmap prefetch on oversized models (#34074)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13381",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-16T14:20:17Z",
-      "summary": "model : skip mmap prefetch for offloaded models larger than host RAM Assisted-by: Codex fixup! model : skip mmap prefetch for offloaded models larger than host RAM Assisted-by: Codex model : compare the non-lazy bytes against host RAM for mmap prefetch Lazy tensors are never pre…",
       "date_type": "updated"
     },
     {

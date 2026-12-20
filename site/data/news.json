@@ -1,11 +1,22 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-19T22:13:37Z",
-  "last_success_at": "2026-12-19T22:13:37Z",
-  "status": "partial",
-  "successful_sources": 16,
+  "last_attempt_at": "2026-12-20T01:04:17Z",
+  "last_success_at": "2026-12-20T01:04:17Z",
+  "status": "ok",
+  "successful_sources": 17,
   "total_sources": 17,
   "items": [
+    {
+      "id": "335f9d6fd3d12e7273fc",
+      "title": "b13526",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13526",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-19T22:45:35Z",
+      "summary": "CUDA: group the Q heads for the indexed bias in the mma FA kernel on Turing and newer ( #33995 ) CUDA: group the Q heads for the indexed bias in the mma FA kernel on Turing and newer CUDA: wrap padded Q heads with fastmodulo instead of copying the bias and sinks CUDA: pass ne12 …",
+      "date_type": "updated"
+    },
     {
       "id": "bbb8c416511fd2aa7a01",
       "title": "v0.40.25",
@@ -84,14 +95,14 @@
       "date_type": "updated"
     },
     {
-      "id": "335f9d6fd3d12e7273fc",
-      "title": "b13526",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13526",
+      "id": "0253258c38a09639808a",
+      "title": "b13527",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13527",
       "source": "GitHub · llama.cpp",
       "source_id": "github-llamacpp",
       "category": "opensource",
-      "published_at": "2026-12-19T17:14:41Z",
-      "summary": "CUDA: group the Q heads for the indexed bias in the mma FA kernel on …",
+      "published_at": "2026-12-19T17:16:01Z",
+      "summary": "vulkan: avoid 8-bit vector pack/unpack, which miscompiles on multiple…",
       "date_type": "updated"
     },
     {
@@ -425,6 +436,18 @@
       "date_type": "published"
     },
     {
+      "id": "09fca61342bb10579164",
+      "title": "新模型：AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+      "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+      "source": "Hugging Face · Models",
+      "source_id": "hf-models",
+      "category": "opensource",
+      "published_at": "2026-12-18T22:33:28Z",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：300",
+      "item_type": "model",
+      "date_type": "created"
+    },
+    {
       "id": "00dfbdcd43aa93c4fbb4",
       "title": "b13495",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13495",
@@ -465,7 +488,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-18T22:10:22Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：314",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：335",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2435,7 +2458,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-17T10:34:34Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：232",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：259",
       "item_type": "model",
       "date_type": "created"
     },
@@ -3240,28 +3263,6 @@
       "category": "opensource",
       "published_at": "2026-12-16T14:20:17Z",
       "summary": "model : skip mmap prefetch for offloaded models larger than host RAM Assisted-by: Codex fixup! model : skip mmap prefetch for offloaded models larger than host RAM Assisted-by: Codex model : compare the non-lazy bytes against host RAM for mmap prefetch Lazy tensors are never pre…",
-      "date_type": "updated"
-    },
-    {
-      "id": "cbca5d2391bad93b4052",
-      "title": "b13380",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13380",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-16T14:16:08Z",
-      "summary": "CUDA: keep the Inkling 2 depth mix fusion independent of the tensor l…",
-      "date_type": "updated"
-    },
-    {
-      "id": "b251b5e5a4e4bdc663a5",
-      "title": "b13379: moe-cache : compute the CPU share within the graph (#34267)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13379",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-16T14:10:04Z",
-      "summary": "moe-cache : compute the CPU share within the graph ggml_internal_cache_assign (CUDA) takes the CPU share and a carry tensor, and returns one more plane with the misses left to the host, by the same rule as the host lookup internal ops ggml_internal_host_call and ggml_internal_ho…",
       "date_type": "updated"
     },
     {
@@ -4424,9 +4425,9 @@
       "name": "Google DeepMind",
       "category": "official",
       "url": "https://deepmind.google/blog/rss.xml",
-      "ok": false,
-      "count": 0,
-      "message": "not well-formed (invalid token): line 1, column 0"
+      "ok": true,
+      "count": 24,
+      "message": "正常"
     },
     {
       "id": "google-ai",
@@ -4479,7 +4480,7 @@
       "category": "industry",
       "url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
       "ok": true,
-      "count": 25,
+      "count": 24,
       "message": "正常"
     },
     {

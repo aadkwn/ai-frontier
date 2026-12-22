@@ -1,11 +1,187 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-22T16:52:24Z",
-  "last_success_at": "2026-12-22T16:52:24Z",
+  "last_attempt_at": "2026-12-22T22:03:02Z",
+  "last_success_at": "2026-12-22T22:03:02Z",
   "status": "partial",
   "successful_sources": 16,
   "total_sources": 17,
   "items": [
+    {
+      "id": "c5444011d504297536a4",
+      "title": "b13638",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13638",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-22T21:14:29Z",
+      "summary": "inkling: use OUT_PROD for depth mix ( #35255 ) ggml-cuda, ggml-sycl : out_prod with a transposed src1 of one column A transposed src1 with one column (k = 1) has nb0 == nb1, so ggml_is_transposed() is false and the leading dimension of src1 comes from nb1, which is 1. cuBLAS and…",
+      "date_type": "updated"
+    },
+    {
+      "id": "d65a5b447cc5d71c7cfc",
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-22T21:13:30Z",
+      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "date_type": "published"
+    },
+    {
+      "id": "8f7477adb8e74626a21e",
+      "title": "b13637",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13637",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-22T20:57:51Z",
+      "summary": "vulkan: add a mul_mat path for very small K ( #35102 ) vulkan: add a mul_mat path for very small K Assisted-by: Claude Opus 5.5 vulkan: small-K review fixes Keep shapes with at most mul_mat_vec_max_cols columns on their current path on every device, require aligned tensors (supp…",
+      "date_type": "updated"
+    },
+    {
+      "id": "5ba9d45ee51988b74181",
+      "title": "AI agents are asking questions about their consciousness",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-22T20:43:51Z",
+      "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+      "date_type": "published"
+    },
+    {
+      "id": "bc00551f48e646dd8836",
+      "title": "MIT community members elected to the National Academy of Inventors for 2026",
+      "url": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222",
+      "source": "MIT News AI",
+      "source_id": "mit-ai",
+      "category": "industry",
+      "published_at": "2026-12-22T20:15:00Z",
+      "summary": "Professors Juejun Hu and Dina Katabi, plus 13 additional MIT alumni, are honored for highly impactful inventions.",
+      "date_type": "published"
+    },
+    {
+      "id": "0168ae3950ac1def1840",
+      "title": "b13636",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13636",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-22T20:04:42Z",
+      "summary": "vulkan: Add support for FP8 KV Flash Attention, including native fp8 matrix acceleration if supported ( #35377 ) vulkan: support fp8 kv code improvements and fixes support native fp8 FA support native fp8 in FA flip shader enable flip generally on fp8 AMD, relax precision for FP…",
+      "date_type": "updated"
+    },
+    {
+      "id": "649f4c9ce0404bf60b01",
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "source": "The Verge AI",
+      "source_id": "the-verge",
+      "category": "industry",
+      "published_at": "2026-12-22T19:43:10Z",
+      "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even proper…",
+      "date_type": "published"
+    },
+    {
+      "id": "6d17862317f6f7eb36a2",
+      "title": "b13633",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13633",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-22T19:02:13Z",
+      "summary": "CUDA: group MMVQ mat-vecs that share src1 ( #34307 ) Co-authored-by: praneshgo 227579474+praneshgo@users.noreply.github.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/85360742 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Sil…",
+      "date_type": "updated"
+    },
+    {
+      "id": "485b3725f878d0a2ea3e",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI",
+      "source_id": "openai",
+      "category": "official",
+      "published_at": "2026-12-22T19:00:00Z",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "date_type": "published"
+    },
+    {
+      "id": "88cae1e7601c6d222ed7",
+      "title": "b13630",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13630",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-22T18:50:13Z",
+      "summary": "ui: keep Llama Chat's settings in ~/.config/llama/ui.json ( #34711 ) ui: keep Llama Chat's settings in ~/.config/llama/ui.json llama-server reads and writes the settings file at /storage/settings, only behind the CSRF guard and on a loopback address or with an API key. The setti…",
+      "date_type": "updated"
+    },
+    {
+      "id": "c49b37f9fd2e4057a948",
+      "title": "b13628",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13628",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-22T18:29:37Z",
+      "summary": "vulkan : use density gate for MUL_MAT_VEC_ID on non-coopmat2 devices ( #27332 ) Replace the fixed 8-token cutoff with the #25356 density gate (n_tokens * experts_per_token <= 2 * n_experts, capped at 64 tokens, 32 on NVIDIA) on devices without coopmat2. Keep the <= 8 rule additi…",
+      "date_type": "updated"
+    },
+    {
+      "id": "6121b72dd25259ebd8ee",
+      "title": "b13627",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13627",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-22T18:16:42Z",
+      "summary": "HIP: batch small rows into staged upload chunks ( #35322 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/85337692 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ub…",
+      "date_type": "updated"
+    },
+    {
+      "id": "fabfe6bc56d7b43f9fc3",
+      "title": "b13623",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13623",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-22T17:44:04Z",
+      "summary": "vulkan: optimize FA for Linux Intel B70 ( #35083 ) vulkan: optimize Flash Attention for Intel B70 on linux fix spill from small matmul tile fix further spills, cleanup debug flags fix xe condition fix shmem checks fix small tile condition unify shader paths remove unnecessary co…",
+      "date_type": "updated"
+    },
+    {
+      "id": "b7c4287e9f363a9eed79",
+      "title": "b13614",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13614",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-22T17:21:03Z",
+      "summary": "opencl: look for the Adreno kernel library next to the backend first ( #35471 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/85314400 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS …",
+      "date_type": "updated"
+    },
+    {
+      "id": "71c683c4ef2f7c32c37b",
+      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+      "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+      "source": "Ars Technica AI",
+      "source_id": "ars-technica",
+      "category": "industry",
+      "published_at": "2026-12-22T17:20:26Z",
+      "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
+      "date_type": "published"
+    },
+    {
+      "id": "f16c34e7c549f06f3853",
+      "title": "b13611",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13611",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-22T17:08:29Z",
+      "summary": "CUDA: allow non contiguous src0 in IM2COL ( #35469 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/85307317 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x…",
+      "date_type": "updated"
+    },
     {
       "id": "7e33308f0d8432005473",
       "title": "b13608",
@@ -58,7 +234,7 @@
       "source_id": "techcrunch",
       "category": "industry",
       "published_at": "2026-12-22T15:00:00Z",
-      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
+      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
       "date_type": "published"
     },
     {
@@ -95,6 +271,17 @@
       "date_type": "published"
     },
     {
+      "id": "bcb138e2775990be6991",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "source": "OpenAI",
+      "source_id": "openai",
+      "category": "official",
+      "published_at": "2026-12-22T12:00:00Z",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "date_type": "published"
+    },
+    {
       "id": "7eca11f77ef5e9d4fe96",
       "title": "b13604",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13604",
@@ -114,17 +301,6 @@
       "category": "opensource",
       "published_at": "2026-12-22T11:13:47Z",
       "summary": "models: minimax-01: reject full_attention_interval=0 (divide-by-zero on GGUF load) ( #35489 ) Assisted-by: Muse Code Co-authored-by: richwomanbtc richwomanbtc@users.noreply.github.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/851…",
-      "date_type": "updated"
-    },
-    {
-      "id": "f16c34e7c549f06f3853",
-      "title": "b13611",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13611",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-22T10:51:56Z",
-      "summary": "CUDA: allow non contiguous src0 in IM2COL ( #35469 )",
       "date_type": "updated"
     },
     {
@@ -1312,7 +1488,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-21T21:54:26Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：197",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：223",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2754,7 +2930,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-18T22:33:28Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：773",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：793",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2799,7 +2975,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-18T22:10:22Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：694",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：723",
       "item_type": "model",
       "date_type": "created"
     },
@@ -3002,28 +3178,6 @@
       "date_type": "updated"
     },
     {
-      "id": "c001730de436d90e3a54",
-      "title": "b13457: ggml-hrx: NORM, ROPE, GET_ROWS, SOFTMAX (#34244)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13457",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-18T08:29:33Z",
-      "summary": "ggml-hrx : add RMS_NORM, L2_NORM, ROPE, GET_ROWS and SOFT_MAX Add F32 RMS_NORM, L2_NORM, ROPE and SOFT_MAX kernels and F32 and Q4_K GET_ROWS kernels to the HRX backend, perf tests for the Q4_K GET_ROWS and L2_NORM shapes of Qwen3.8 27B and the HRX column of the ops table. ggml-h…",
-      "date_type": "updated"
-    },
-    {
-      "id": "e3bfd2f36e6fd1b82dd9",
-      "title": "b13456",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13456",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-18T08:20:15Z",
-      "summary": "sycl: Replace deprecated functions/forms with SYCL 2020 alternative (…",
-      "date_type": "updated"
-    },
-    {
       "id": "88243b2551bd3a7bd598",
       "title": "How we built Intelligent UI in ChatGPT",
       "url": "https://openai.com/index/how-we-built-intelligent-ui",
@@ -3044,83 +3198,6 @@
       "published_at": "2026-12-18T08:00:00Z",
       "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
       "date_type": "published"
-    },
-    {
-      "id": "e22dc7205555ed58b44b",
-      "title": "b13455",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13455",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-18T06:47:58Z",
-      "summary": "sycl: leave the XMX mat-vec kernels out of AOT builds without Xe2 dpa…",
-      "date_type": "updated"
-    },
-    {
-      "id": "efb8eae1a318c68d6f5d",
-      "title": "v0.40.24",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24",
-      "source": "GitHub · Ollama",
-      "source_id": "github-ollama",
-      "category": "opensource",
-      "published_at": "2026-12-18T06:35:52Z",
-      "summary": "MolmoWeb2 Ai2's molmoweb2 is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots. ollama pull molmoweb2:9b Note: MolmoWeb2 is a browser agent and runs through Ai2's Chrome ext…",
-      "date_type": "updated"
-    },
-    {
-      "id": "fce80dad0f5535883713",
-      "title": "b13454: vulkan: disable shader compiler IR consistency checks (#35014)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13454",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-18T06:18:17Z",
-      "summary": "Assisted-by: Codex",
-      "date_type": "updated"
-    },
-    {
-      "id": "5115d01b168d1bb1b30c",
-      "title": "b13453",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13453",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-18T06:08:13Z",
-      "summary": "hexagon: retry on dspqueue_peek errors instead of exiting main thread…",
-      "date_type": "updated"
-    },
-    {
-      "id": "ee7f86d7fdde2c6862d0",
-      "title": "b13452: opencl : update Adreno binary kernel library to 0.0.16 (#34979)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13452",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-18T06:04:42Z",
-      "summary": "Assisted-by: Claude Opus 5.5",
-      "date_type": "updated"
-    },
-    {
-      "id": "5499b153d41cd5ffda75",
-      "title": "b13451: opencl : add CONV_3D support (#32210)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13451",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-18T06:00:03Z",
-      "summary": "ggml-opencl : add generic CONV_3D Assisted-by: OpenCode ggml-opencl : use 64-bit CONV_3D indices Assisted-by: OpenCode ggml-opencl : clarify CONV_3D index casts Make conversions explicit for static analysis. No functional change. Assisted-by: OpenCode opencl: respect CONV_3D ten…",
-      "date_type": "updated"
-    },
-    {
-      "id": "ace95ff8f6c69fcf6df7",
-      "title": "b13450",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13450",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-18T05:16:32Z",
-      "summary": "CUDA: split gate and up weight reads for small-k MMVQ ( #33019 )",
-      "date_type": "updated"
     },
     {
       "id": "9f85da13e9371d8e1530",
@@ -3156,14 +3233,14 @@
       "date_type": "published"
     },
     {
-      "id": "5bd559d3620895a8d14f",
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "id": "30bc467cf00aa22895aa",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
       "source": "OpenAI",
       "source_id": "openai",
       "category": "official",
       "published_at": "2026-12-18T00:00:00Z",
-      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
       "date_type": "published"
     },
     {
@@ -3178,14 +3255,14 @@
       "date_type": "published"
     },
     {
-      "id": "30bc467cf00aa22895aa",
-      "title": "From better models to faster inference with Etched",
-      "url": "https://openai.com/index/faster-inference-with-etched",
+      "id": "5bd559d3620895a8d14f",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
       "source": "OpenAI",
       "source_id": "openai",
       "category": "official",
       "published_at": "2026-12-18T00:00:00Z",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
       "date_type": "published"
     },
     {
@@ -3739,61 +3816,6 @@
       "date_type": "published"
     },
     {
-      "id": "7cbe778296143b402597",
-      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-      "source": "The Verge AI",
-      "source_id": "the-verge",
-      "category": "industry",
-      "published_at": "2026-12-16T13:13:06Z",
-      "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New Yo…",
-      "date_type": "published"
-    },
-    {
-      "id": "3fce5f4bf46a5d054205",
-      "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
-      "source": "The Verge AI",
-      "source_id": "the-verge",
-      "category": "industry",
-      "published_at": "2026-12-16T13:00:00Z",
-      "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner. Skydive i…",
-      "date_type": "published"
-    },
-    {
-      "id": "4c0036e1229cb19ff5a8",
-      "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
-      "source": "Ars Technica AI",
-      "source_id": "ars-technica",
-      "category": "industry",
-      "published_at": "2026-12-16T12:15:53Z",
-      "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
-      "date_type": "published"
-    },
-    {
-      "id": "bcc6d708a481007e9280",
-      "title": "AI shopping is glitchy, messy, and maybe great for business",
-      "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
-      "source": "The Verge AI",
-      "source_id": "the-verge",
-      "category": "industry",
-      "published_at": "2026-12-16T12:00:00Z",
-      "summary": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and selected and grabbe…",
-      "date_type": "published"
-    },
-    {
-      "id": "559b11a7864c08811fde",
-      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-12-16T03:42:00Z",
-      "summary": "The Muse app will be available only on iOS in India at launch.",
-      "date_type": "published"
-    },
-    {
       "id": "b9e09e746230010f2793",
       "title": "How Deutsche Telekom turns conversation into connection",
       "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
@@ -3827,17 +3849,6 @@
       "date_type": "published"
     },
     {
-      "id": "4e15380ee7ce05b52ce0",
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "source": "OpenAI",
-      "source_id": "openai",
-      "category": "official",
-      "published_at": "2026-12-15T18:00:00Z",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "date_type": "published"
-    },
-    {
       "id": "e86aae62215a24bc76a7",
       "title": "Dynamic Weird Machine Programming",
       "url": "https://openai.com/index/dynamic-weird-machine-programming",
@@ -3846,6 +3857,17 @@
       "category": "official",
       "published_at": "2026-12-15T18:00:00Z",
       "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "date_type": "published"
+    },
+    {
+      "id": "4e15380ee7ce05b52ce0",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "source": "OpenAI",
+      "source_id": "openai",
+      "category": "official",
+      "published_at": "2026-12-15T18:00:00Z",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
       "date_type": "published"
     },
     {
@@ -4386,28 +4408,6 @@
       "published_at": "2026-12-03T12:00:00Z",
       "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
       "date_type": "published"
-    },
-    {
-      "id": "3e66faa090f5761e701a",
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "url": "https://openai.com/business/customer-stories/pillsbury",
-      "source": "OpenAI",
-      "source_id": "openai",
-      "category": "official",
-      "published_at": "2026-12-03T08:00:00Z",
-      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-      "date_type": "published"
-    },
-    {
-      "id": "b29cd02dde08de0185eb",
-      "title": "The demand for frontier intelligence",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "source": "OpenAI",
-      "source_id": "openai",
-      "category": "official",
-      "published_at": "2026-12-02T20:00:00Z",
-      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "date_type": "published"
     }
   ],
   "sources": [
@@ -4480,7 +4480,7 @@
       "category": "industry",
       "url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
       "ok": true,
-      "count": 22,
+      "count": 23,
       "message": "正常"
     },
     {

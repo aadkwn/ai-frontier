@@ -1,11 +1,88 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-22T01:30:05Z",
-  "last_success_at": "2026-12-22T01:30:05Z",
-  "status": "ok",
-  "successful_sources": 17,
+  "last_attempt_at": "2026-12-22T09:00:13Z",
+  "last_success_at": "2026-12-22T09:00:13Z",
+  "status": "partial",
+  "successful_sources": 16,
   "total_sources": 17,
   "items": [
+    {
+      "id": "fd526924abd51f016ac7",
+      "title": "b13599",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13599",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-22T08:52:28Z",
+      "summary": "vulkan: enable the Xe flash attention prefill path on Alchemist dGPUs ( #34423 ) vulkan: enable the Xe flash attention prefill path on Alchemist dGPUs clean up code and comments, add mask flag to xe fa key Co-authored-by: Ruben Ortlam rortlam@redhat.com Website: https://llama.ap…",
+      "date_type": "updated"
+    },
+    {
+      "id": "b9d098829f544e7053e9",
+      "title": "b13598",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13598",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-22T06:03:17Z",
+      "summary": "metal : remove MetalKit framework from ggml-metal ( #34287 ) This commit removes the MetalKit framework from the ggml-metal backend. The motivation for this is that nothing from MetalKit is used in the backend as far as I can tell. Website: https://llama.app Attestations: https:…",
+      "date_type": "updated"
+    },
+    {
+      "id": "915c0a09e3da080b76cf",
+      "title": "b13597",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13597",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-22T04:29:44Z",
+      "summary": "cuda : tile ssm_conv_state fusion along tokens for prompt batches ( #34386 ) Assisted-by: YouCoded Assistant Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84975031 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, Kl…",
+      "date_type": "updated"
+    },
+    {
+      "id": "be76d5d60787e355f0c9",
+      "title": "b13595",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13595",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-22T02:43:26Z",
+      "summary": "opencl : route Q4_0 and Q8_0 views through dequant-to-f16 in MUL_MAT ( #35441 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84938442 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS …",
+      "date_type": "updated"
+    },
+    {
+      "id": "fec76ddfcae7f8598610",
+      "title": "b13594",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13594",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-22T02:31:17Z",
+      "summary": "opencl : follow view_src in Q4_0 and Q8_0 get_tensor ( #35439 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84932885 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linu…",
+      "date_type": "updated"
+    },
+    {
+      "id": "81e2a6c97e152925890b",
+      "title": "b13593",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13593",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-22T02:15:27Z",
+      "summary": "opencl: add MoE q4_1/q5_0/q5_1/q5_k dp4a bin kernels' host side changes ( #33640 ) The bin kernels will be added in the coming QPM releases. Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84926668 macOS/iOS: macOS Apple Silicon (arm64…",
+      "date_type": "updated"
+    },
+    {
+      "id": "14d3721743223070d0a2",
+      "title": "b13591",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13591",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-22T01:58:02Z",
+      "summary": "opencl : cache flash-attention programs on disk ( #31484 ) opencl : cache flash-attention programs on disk opencl : remember flash-attention work-group rejections A kernel that compiles and then fails its work-group check (\"will fall back\") was rebuilt on every launch. Record th…",
+      "date_type": "updated"
+    },
     {
       "id": "b6e0181c84aeb4d698fa",
       "title": "b13590",
@@ -13,7 +90,7 @@
       "source": "GitHub · llama.cpp",
       "source_id": "github-llamacpp",
       "category": "opensource",
-      "published_at": "2026-12-22T01:29:47Z",
+      "published_at": "2026-12-22T01:32:57Z",
       "summary": "opencl: support contiguous f32 leaky relu ( #34465 ) Refs #14909 Assisted-by: ChatGPT Co-authored-by: huadeng408 172122604+huadeng408@users.noreply.github.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84911064 macOS/iOS: macOS Ap…",
       "date_type": "updated"
     },
@@ -37,17 +114,6 @@
       "category": "opensource",
       "published_at": "2026-12-22T00:46:49Z",
       "summary": "common : keep user config in ~/.config/llama and llama's own files in ~/.llama ( #35229 ) common : keep user config in ~/.config/llama and llama's own files in ~/.llama config.ini moves out of ~/.config/llama.cpp the first time a tool starts. The service writes its files to ~/.l…",
-      "date_type": "updated"
-    },
-    {
-      "id": "14d3721743223070d0a2",
-      "title": "b13591: opencl : cache flash-attention programs on disk (#31484)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13591",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-22T00:33:50Z",
-      "summary": "opencl : cache flash-attention programs on disk opencl : remember flash-attention work-group rejections A kernel that compiles and then fails its work-group check (\"will fall back\") was rebuilt on every launch. Record that outcome next to the program cache and skip the rebuild w…",
       "date_type": "updated"
     },
     {
@@ -1547,17 +1613,6 @@
       "date_type": "published"
     },
     {
-      "id": "7bcfd617ed679f324479",
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "source": "OpenAI",
-      "source_id": "openai",
-      "category": "official",
-      "published_at": "2026-12-21T00:00:00Z",
-      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "date_type": "published"
-    },
-    {
       "id": "8d12fe1fc95325c9ac77",
       "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
       "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
@@ -1566,6 +1621,17 @@
       "category": "official",
       "published_at": "2026-12-21T00:00:00Z",
       "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "date_type": "published"
+    },
+    {
+      "id": "7bcfd617ed679f324479",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "source": "OpenAI",
+      "source_id": "openai",
+      "category": "official",
+      "published_at": "2026-12-21T00:00:00Z",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
       "date_type": "published"
     },
     {
@@ -2291,7 +2357,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-18T22:33:28Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：700",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：736",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2336,7 +2402,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-18T22:10:22Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：638",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：670",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2968,17 +3034,6 @@
       "date_type": "updated"
     },
     {
-      "id": "d83a856607b58afde171",
-      "title": "Market beyond your means",
-      "url": "https://openai.com/index/market-beyond-your-means",
-      "source": "OpenAI",
-      "source_id": "openai",
-      "category": "official",
-      "published_at": "2026-12-18T00:00:00Z",
-      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "date_type": "published"
-    },
-    {
       "id": "30bc467cf00aa22895aa",
       "title": "From better models to faster inference with Etched",
       "url": "https://openai.com/index/faster-inference-with-etched",
@@ -3012,6 +3067,17 @@
       "date_type": "published"
     },
     {
+      "id": "d83a856607b58afde171",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "source": "OpenAI",
+      "source_id": "openai",
+      "category": "official",
+      "published_at": "2026-12-18T00:00:00Z",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "date_type": "published"
+    },
+    {
       "id": "69748ed582278ac19b50",
       "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
       "url": "https://huggingface.co/blog/qwen4-harness-adapters",
@@ -3032,39 +3098,6 @@
       "published_at": "2026-12-17T23:58:35Z",
       "summary": "A GGUF with PLE integers rounded during conversion (e.g. through bf16) passes the row-count check but makes heads read each other's rows. Fail at load time instead of running with degraded quality. Assisted-by: Claude Opus 5.5",
       "date_type": "updated"
-    },
-    {
-      "id": "80fcf795a4d49beecca3",
-      "title": "b13446: app: llama serve now uses service mode (#34350)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13446",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-17T23:34:08Z",
-      "summary": "app: llama serve now uses service mode nits from 34328 nits: shorter msg app: llama serve waits for the unload on Ctrl+C app, server: llama serve holds its model through the log stream Proposal on top of the service mode, to discuss; revert if it does not fit. A terminal now hol…",
-      "date_type": "updated"
-    },
-    {
-      "id": "9dd315e7d2693f6e3157",
-      "title": "b13445: server: allow shared-prefix prompt across slots (#32358)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13445",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-17T23:19:45Z",
-      "summary": "server: allow shared-prefix prompt across slots ability to \"mark split point\" for shared-prefix prompts server : reuse checkpoints from slots past the shared prefix server : test prompt sharing with multi-turn conversations llama : read KV rows in position order for single-seque…",
-      "date_type": "updated"
-    },
-    {
-      "id": "2a314de7e8671607f3d5",
-      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-      "source": "Hugging Face Blog",
-      "source_id": "hf-blog",
-      "category": "opensource",
-      "published_at": "2026-12-17T22:51:03Z",
-      "summary": "",
-      "date_type": "published"
     },
     {
       "id": "35b54e5f8243a43ebd6e",
@@ -3133,28 +3166,6 @@
       "date_type": "published"
     },
     {
-      "id": "d69cdbde3651b61c2b5a",
-      "title": "b13442: mtmd : use BF16 accumulation in the pixtral graph (#34436)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13442",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-17T20:29:46Z",
-      "summary": "Assisted-by: Claude",
-      "date_type": "updated"
-    },
-    {
-      "id": "fceabfe70e34b6329aeb",
-      "title": "v0.40.24-rc0: model/renderers: support MolmoWeb2 browser actions (#20604)",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0",
-      "source": "GitHub · Ollama",
-      "source_id": "github-ollama",
-      "category": "opensource",
-      "published_at": "2026-12-17T20:00:19Z",
-      "summary": "Render MolmoWeb2 prompts with thinking disabled and preserve browser actions as assistant text so the agent can replay them verbatim. Keep literal markup in typed text and avoid advertising generic tools or thinking inherited from Qwen3.5.",
-      "date_type": "updated"
-    },
-    {
       "id": "a4b671a4dff51c5c75ce",
       "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
       "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
@@ -3164,17 +3175,6 @@
       "published_at": "2026-12-17T19:55:41Z",
       "summary": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
       "date_type": "published"
-    },
-    {
-      "id": "579919bd5c0d04b42ab5",
-      "title": "b13441: chat : respect string tool arguments in the autoparser analysis (#34927)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13441",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-17T19:55:35Z",
-      "summary": "chat : respect string tool arguments in the autoparser Assisted-by: Codex chat : move string arguments conversion to the autoparser probes Co-authored-by: Alde Rojas hello@alde.dev",
-      "date_type": "updated"
     },
     {
       "id": "63d8af9cb5af2e2712da",
@@ -4424,9 +4424,9 @@
       "name": "Google DeepMind",
       "category": "official",
       "url": "https://deepmind.google/blog/rss.xml",
-      "ok": true,
-      "count": 23,
-      "message": "正常"
+      "ok": false,
+      "count": 0,
+      "message": "not well-formed (invalid token): line 1, column 0"
     },
     {
       "id": "google-ai",
@@ -4488,7 +4488,7 @@
       "category": "papers",
       "url": "https://rss.arxiv.org/rss/cs.AI",
       "ok": true,
-      "count": 30,
+      "count": 0,
       "message": "正常"
     },
     {
@@ -4497,7 +4497,7 @@
       "category": "papers",
       "url": "https://rss.arxiv.org/rss/cs.LG",
       "ok": true,
-      "count": 30,
+      "count": 0,
       "message": "正常"
     },
     {
@@ -4506,7 +4506,7 @@
       "category": "papers",
       "url": "https://rss.arxiv.org/rss/cs.CV",
       "ok": true,
-      "count": 30,
+      "count": 0,
       "message": "正常"
     },
     {

@@ -1,11 +1,176 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-21T19:04:47Z",
-  "last_success_at": "2026-12-21T19:04:47Z",
-  "status": "partial",
-  "successful_sources": 16,
+  "last_attempt_at": "2026-12-22T01:30:05Z",
+  "last_success_at": "2026-12-22T01:30:05Z",
+  "status": "ok",
+  "successful_sources": 17,
   "total_sources": 17,
   "items": [
+    {
+      "id": "b6e0181c84aeb4d698fa",
+      "title": "b13590",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13590",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-22T01:29:47Z",
+      "summary": "opencl: support contiguous f32 leaky relu ( #34465 ) Refs #14909 Assisted-by: ChatGPT Co-authored-by: huadeng408 172122604+huadeng408@users.noreply.github.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84911064 macOS/iOS: macOS Ap…",
+      "date_type": "updated"
+    },
+    {
+      "id": "907aad520c7ed338e7f8",
+      "title": "b13589",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13589",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-22T01:11:44Z",
+      "summary": "webgpu : expose all compatible adapters as separate devices ( #34298 ) Assisted-by: Antigravity Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84903041 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enable…",
+      "date_type": "updated"
+    },
+    {
+      "id": "ff40fca339c773942e82",
+      "title": "b13588",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13588",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-22T00:46:49Z",
+      "summary": "common : keep user config in ~/.config/llama and llama's own files in ~/.llama ( #35229 ) common : keep user config in ~/.config/llama and llama's own files in ~/.llama config.ini moves out of ~/.config/llama.cpp the first time a tool starts. The service writes its files to ~/.l…",
+      "date_type": "updated"
+    },
+    {
+      "id": "14d3721743223070d0a2",
+      "title": "b13591: opencl : cache flash-attention programs on disk (#31484)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13591",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-22T00:33:50Z",
+      "summary": "opencl : cache flash-attention programs on disk opencl : remember flash-attention work-group rejections A kernel that compiles and then fails its work-group check (\"will fall back\") was rebuilt on every launch. Record that outcome next to the program cache and skip the rebuild w…",
+      "date_type": "updated"
+    },
+    {
+      "id": "4546f453fd12158e8ac3",
+      "title": "b13586",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13586",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-22T00:10:31Z",
+      "summary": "chat : refactor chat parsers into common_chat_dialect with reasoning effort caps ( #35332 ) chat : allow dialects to define supported reasoning effort levels chat : hoist static dialect structs and clean up caps ordering chat : convert common_chat_dialect to OOP base class chat …",
+      "date_type": "updated"
+    },
+    {
+      "id": "aa140ca0ac26bc4af93f",
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "source": "The Verge AI",
+      "source_id": "the-verge",
+      "category": "industry",
+      "published_at": "2026-12-21T23:05:26Z",
+      "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the …",
+      "date_type": "published"
+    },
+    {
+      "id": "d6a857fefe9d04c76ddc",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-21T21:55:48Z",
+      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+      "date_type": "published"
+    },
+    {
+      "id": "3ecd191bae41a4bdba1d",
+      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+      "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+      "source": "Ars Technica AI",
+      "source_id": "ars-technica",
+      "category": "industry",
+      "published_at": "2026-12-21T21:44:38Z",
+      "summary": "Developers are turning free data export into shareable cards.",
+      "date_type": "published"
+    },
+    {
+      "id": "66b63f25964e89ff2227",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-21T21:35:40Z",
+      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "date_type": "published"
+    },
+    {
+      "id": "4fd107315596a0306ee9",
+      "title": "b13584",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13584",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-21T21:28:38Z",
+      "summary": "ggml: name split host weight copies ##s ( #34482 ) Since #33256 the per-split copies of host weights are named s##. Eval callbacks that read the weight name between the first two '#' get the backend name instead: llama-imatrix with --cpu-moe collects every host expert weight und…",
+      "date_type": "updated"
+    },
+    {
+      "id": "32295bde6758c43119c9",
+      "title": "When AI can outthink us, what still makes humans special?",
+      "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+      "source": "Ars Technica AI",
+      "source_id": "ars-technica",
+      "category": "industry",
+      "published_at": "2026-12-21T21:08:03Z",
+      "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
+      "date_type": "published"
+    },
+    {
+      "id": "57d46ffeb085379b0961",
+      "title": "b13583",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13583",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-21T20:48:46Z",
+      "summary": "moe-cache : avoid double-counting speculative pages on Apple ( #34961 ) llama : avoid double-counting speculative pages in Apple MoE cache memory check On macOS and iOS, vm_statistics64.free_count already includes vm_statistics64.speculative_count (see <mach/vm_statistics.h>). S…",
+      "date_type": "updated"
+    },
+    {
+      "id": "6bd8d134b36516b1a812",
+      "title": "Robots build solar farms as US solar power growth faces labor shortage",
+      "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+      "source": "Ars Technica AI",
+      "source_id": "ars-technica",
+      "category": "industry",
+      "published_at": "2026-12-21T20:29:59Z",
+      "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
+      "date_type": "published"
+    },
+    {
+      "id": "8beb6d76e9cfa41a0f6d",
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-21T20:14:47Z",
+      "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+      "date_type": "published"
+    },
+    {
+      "id": "6838d88b404768ba945f",
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-21T19:30:00Z",
+      "summary": "Pricing will remain the same for both models.",
+      "date_type": "published"
+    },
     {
       "id": "48563e6cfd429872f555",
       "title": "Anthropic debuts new models with controversial restrictions on AI research",
@@ -107,18 +272,18 @@
     },
     {
       "id": "8523379bf222734e630c",
-      "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+      "title": "Earendil releases Pi Roam, an open source agentic operating system",
       "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
       "source": "TechCrunch AI",
       "source_id": "techcrunch",
       "category": "industry",
       "published_at": "2026-12-21T17:00:00Z",
-      "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
+      "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
       "date_type": "published"
     },
     {
       "id": "b7ae0ce2c9fb739e5aa3",
-      "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
       "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
       "source": "TechCrunch AI",
       "source_id": "techcrunch",
@@ -137,6 +302,17 @@
       "published_at": "2026-12-21T16:17:41Z",
       "summary": "llama : remove redundant DFlash2 copies and repeats ( #35371 ) Replace temporary contiguous copies with strided tensor views in DFlash2 convolution. Use GGML broadcasting for selector operations instead of explicitly repeating tensors, reducing temporary allocations, memory traf…",
       "date_type": "updated"
+    },
+    {
+      "id": "71e961dcc15b7cd5546b",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "source": "Google AI",
+      "source_id": "google-ai",
+      "category": "official",
+      "published_at": "2026-12-21T16:00:00Z",
+      "summary": "",
+      "date_type": "published"
     },
     {
       "id": "a55011594a9a00e2b8a3",
@@ -179,12 +355,12 @@
       "source_id": "techcrunch",
       "category": "industry",
       "published_at": "2026-12-21T14:52:36Z",
-      "summary": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
+      "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
       "date_type": "published"
     },
     {
       "id": "5a897c624745392118bd",
-      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
       "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
       "source": "TechCrunch AI",
       "source_id": "techcrunch",
@@ -1371,6 +1547,28 @@
       "date_type": "published"
     },
     {
+      "id": "7bcfd617ed679f324479",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "source": "OpenAI",
+      "source_id": "openai",
+      "category": "official",
+      "published_at": "2026-12-21T00:00:00Z",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "date_type": "published"
+    },
+    {
+      "id": "8d12fe1fc95325c9ac77",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "source": "OpenAI",
+      "source_id": "openai",
+      "category": "official",
+      "published_at": "2026-12-21T00:00:00Z",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "date_type": "published"
+    },
+    {
       "id": "249bd46fc37396637eed",
       "title": "b13559",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13559",
@@ -2093,7 +2291,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-18T22:33:28Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：644",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：700",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2138,7 +2336,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-18T22:10:22Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：587",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：638",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2264,17 +2462,6 @@
       "date_type": "published"
     },
     {
-      "id": "89e5ed66400dbe232190",
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-12-18T16:00:00Z",
-      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-      "date_type": "published"
-    },
-    {
       "id": "74bd76d907156f1c5245",
       "title": "Concerto Biosciences is tapping into the power of microbial communities",
       "url": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
@@ -2283,6 +2470,17 @@
       "category": "industry",
       "published_at": "2026-12-18T16:00:00Z",
       "summary": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products.",
+      "date_type": "published"
+    },
+    {
+      "id": "89e5ed66400dbe232190",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-18T16:00:00Z",
+      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
       "date_type": "published"
     },
     {
@@ -2781,14 +2979,14 @@
       "date_type": "published"
     },
     {
-      "id": "5bd559d3620895a8d14f",
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "id": "30bc467cf00aa22895aa",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
       "source": "OpenAI",
       "source_id": "openai",
       "category": "official",
       "published_at": "2026-12-18T00:00:00Z",
-      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
       "date_type": "published"
     },
     {
@@ -2803,14 +3001,14 @@
       "date_type": "published"
     },
     {
-      "id": "30bc467cf00aa22895aa",
-      "title": "From better models to faster inference with Etched",
-      "url": "https://openai.com/index/faster-inference-with-etched",
+      "id": "5bd559d3620895a8d14f",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
       "source": "OpenAI",
       "source_id": "openai",
       "category": "official",
       "published_at": "2026-12-18T00:00:00Z",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
       "date_type": "published"
     },
     {
@@ -2990,17 +3188,6 @@
       "date_type": "published"
     },
     {
-      "id": "26040c66e29ca444920f",
-      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "source": "Hugging Face Blog",
-      "source_id": "hf-blog",
-      "category": "opensource",
-      "published_at": "2026-12-17T19:24:18Z",
-      "summary": "",
-      "date_type": "published"
-    },
-    {
       "id": "ea46a6670cc52a498bb1",
       "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
       "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
@@ -3012,17 +3199,6 @@
       "date_type": "published"
     },
     {
-      "id": "808acf29cd40247392f0",
-      "title": "b13435",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13435",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-17T19:09:48Z",
-      "summary": "common : add --moe-cache-fit to pick the MoE cache arguments ( #34318 ) common : add --moe-cache-fit to pick the MoE cache arguments common_moe_cache_fit sets the arguments that are not given, before the params become model and context params and before --fit: the experts kept i…",
-      "date_type": "updated"
-    },
-    {
       "id": "5b22c120811876226d9e",
       "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
@@ -3032,28 +3208,6 @@
       "published_at": "2026-12-17T18:53:08Z",
       "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an expl…",
       "date_type": "published"
-    },
-    {
-      "id": "1a8d3ec6ae55cde725b0",
-      "title": "b13433",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13433",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-17T18:53:03Z",
-      "summary": "models: add Aion Instruct support ( #34205 ) Aion Instruct model conversion. Assisted-by: MAI Code 2 Copilot-Session: 38acba01-b4c6-4bbd-94a5-b00e76ebd44f Aion Instruct model runtime. Assisted-by: MAI Code 2 Copilot-Session: 38acba01-b4c6-4bbd-94a5-b00e76ebd44f Aion Instruct arc…",
-      "date_type": "updated"
-    },
-    {
-      "id": "c6e30482fdcec9cfc9d4",
-      "title": "b13432",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13432",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-17T18:34:30Z",
-      "summary": "cuda, ggml : fix compiler warnings ( #34896 ) cuda : fix unused variable warnings fattn-mma-f16.cuh: KV_indirection is only used by the multi-stage loading path, so declare it there instead of at function scope mmvf.cu: mark the FP8 path tmpx_gate as maybe_unused, matching the B…",
-      "date_type": "updated"
     },
     {
       "id": "a7698175fa0aa77818f3",
@@ -3111,17 +3265,6 @@
       "date_type": "published"
     },
     {
-      "id": "ee706ac258555a120e84",
-      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "source": "Hugging Face Blog",
-      "source_id": "hf-blog",
-      "category": "opensource",
-      "published_at": "2026-12-17T17:52:43Z",
-      "summary": "",
-      "date_type": "published"
-    },
-    {
       "id": "aa3ea7c82288f40e2443",
       "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
       "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
@@ -3175,28 +3318,6 @@
       "published_at": "2026-12-17T17:00:00Z",
       "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
       "date_type": "published"
-    },
-    {
-      "id": "2fdc32967491e2edfc9a",
-      "title": "b13438",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13438",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-17T16:16:24Z",
-      "summary": "server: realtime text deltas hold back an incomplete UTF-8 character …",
-      "date_type": "updated"
-    },
-    {
-      "id": "08b3e15d10146f16ed3d",
-      "title": "b13437",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13437",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-17T16:13:37Z",
-      "summary": "model: merge qkv_gate and ssm_beta_alpha for qwen35moe as well ( #35001 )",
-      "date_type": "updated"
     },
     {
       "id": "a12bc9dd0fdde736c93c",
@@ -3672,61 +3793,6 @@
       "date_type": "published"
     },
     {
-      "id": "e21ede455f0f09f137c0",
-      "title": "AI agents are running into a busywork problem",
-      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-12-15T19:48:51Z",
-      "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
-      "date_type": "published"
-    },
-    {
-      "id": "220902bd6d898580c0ac",
-      "title": "AI is getting smarter — and better at hiding what it’s up to",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-      "source": "The Verge AI",
-      "source_id": "the-verge",
-      "category": "industry",
-      "published_at": "2026-12-15T19:00:00Z",
-      "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side…",
-      "date_type": "published"
-    },
-    {
-      "id": "aa74797187b444ee2bed",
-      "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
-      "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
-      "source": "Ars Technica AI",
-      "source_id": "ars-technica",
-      "category": "industry",
-      "published_at": "2026-12-15T18:49:20Z",
-      "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
-      "date_type": "published"
-    },
-    {
-      "id": "7c5a6b862d6d7901e458",
-      "title": "Muse AI now has a Windows app",
-      "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-      "source": "The Verge AI",
-      "source_id": "the-verge",
-      "category": "industry",
-      "published_at": "2026-12-15T18:46:25Z",
-      "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac…",
-      "date_type": "published"
-    },
-    {
-      "id": "17ed63382734bfc3ef5c",
-      "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-      "source": "The Verge AI",
-      "source_id": "the-verge",
-      "category": "industry",
-      "published_at": "2026-12-15T18:12:17Z",
-      "summary": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so …",
-      "date_type": "published"
-    },
-    {
       "id": "6b2e7b3a5c370fec9ac5",
       "title": "Lyria 4: Evolving music generation into co-production",
       "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
@@ -3738,14 +3804,14 @@
       "date_type": "published"
     },
     {
-      "id": "65243fa546e0dd39e442",
-      "title": "Google announces Lyria 4 music AI with more \"creative control\"",
-      "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
-      "source": "Ars Technica AI",
-      "source_id": "ars-technica",
-      "category": "industry",
-      "published_at": "2026-12-15T18:00:31Z",
-      "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
+      "id": "4e15380ee7ce05b52ce0",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "source": "OpenAI",
+      "source_id": "openai",
+      "category": "official",
+      "published_at": "2026-12-15T18:00:00Z",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
       "date_type": "published"
     },
     {
@@ -3757,17 +3823,6 @@
       "category": "official",
       "published_at": "2026-12-15T18:00:00Z",
       "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "date_type": "published"
-    },
-    {
-      "id": "4e15380ee7ce05b52ce0",
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "source": "OpenAI",
-      "source_id": "openai",
-      "category": "official",
-      "published_at": "2026-12-15T18:00:00Z",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
       "date_type": "published"
     },
     {
@@ -3790,28 +3845,6 @@
       "category": "official",
       "published_at": "2026-12-15T17:53:30Z",
       "summary": "",
-      "date_type": "published"
-    },
-    {
-      "id": "37cf59f57b777d6b5d90",
-      "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
-      "source": "The Verge AI",
-      "source_id": "the-verge",
-      "category": "industry",
-      "published_at": "2026-12-15T16:46:04Z",
-      "summary": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, up from $4 to $5 mil…",
-      "date_type": "published"
-    },
-    {
-      "id": "22162d103fd5b520d582",
-      "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
-      "source": "The Verge AI",
-      "source_id": "the-verge",
-      "category": "industry",
-      "published_at": "2026-12-15T16:30:00Z",
-      "summary": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, …",
       "date_type": "published"
     },
     {
@@ -4156,9 +4189,9 @@
       "date_type": "published"
     },
     {
-      "id": "8930167b62139fb93b1e",
-      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "id": "c876d96cc3a8eb732c3c",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
       "source": "Google AI",
       "source_id": "google-ai",
       "category": "official",
@@ -4167,9 +4200,9 @@
       "date_type": "published"
     },
     {
-      "id": "c876d96cc3a8eb732c3c",
-      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "id": "8930167b62139fb93b1e",
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
       "source": "Google AI",
       "source_id": "google-ai",
       "category": "official",
@@ -4374,39 +4407,6 @@
       "published_at": "2026-12-02T10:46:44Z",
       "summary": "",
       "date_type": "published"
-    },
-    {
-      "id": "614aa61b7f699354bdbf",
-      "title": "Content authenticity and detection tools for generative AI transparency",
-      "url": "https://mistral.ai/news/content-authenticity/",
-      "source": "Mistral AI",
-      "source_id": "mistral",
-      "category": "official",
-      "published_at": "2026-12-02T10:43:32Z",
-      "summary": "",
-      "date_type": "published"
-    },
-    {
-      "id": "5bd1befd09e03063d77c",
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "source": "OpenAI",
-      "source_id": "openai",
-      "category": "official",
-      "published_at": "2026-12-02T08:00:00Z",
-      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-      "date_type": "published"
-    },
-    {
-      "id": "ed390ab3aafc0bd91c6b",
-      "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
-      "url": "https://mistral.ai/news/glm-5-4/",
-      "source": "Mistral AI",
-      "source_id": "mistral",
-      "category": "official",
-      "published_at": "2026-12-02T05:19:19Z",
-      "summary": "Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window.",
-      "date_type": "published"
     }
   ],
   "sources": [
@@ -4424,9 +4424,9 @@
       "name": "Google DeepMind",
       "category": "official",
       "url": "https://deepmind.google/blog/rss.xml",
-      "ok": false,
-      "count": 0,
-      "message": "not well-formed (invalid token): line 1, column 0"
+      "ok": true,
+      "count": 23,
+      "message": "正常"
     },
     {
       "id": "google-ai",

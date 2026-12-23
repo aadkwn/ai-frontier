@@ -1,11 +1,33 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-22T22:03:02Z",
-  "last_success_at": "2026-12-22T22:03:02Z",
-  "status": "partial",
-  "successful_sources": 16,
+  "last_attempt_at": "2026-12-23T02:28:04Z",
+  "last_success_at": "2026-12-23T02:28:04Z",
+  "status": "ok",
+  "successful_sources": 17,
   "total_sources": 17,
   "items": [
+    {
+      "id": "b3ec849ea60b66db5588",
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "source": "The Verge AI",
+      "source_id": "the-verge",
+      "category": "industry",
+      "published_at": "2026-12-22T22:54:35Z",
+      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlie…",
+      "date_type": "published"
+    },
+    {
+      "id": "c177498574db30e2ca53",
+      "title": "b13639: CUDA: optimize software UE4M3 and F8_E4M3 to fp32 decode on HIP (#33149)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13639",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-22T22:36:01Z",
+      "summary": "CUDA: decode UE4M3 and F8_E4M3 to fp32 without ldexpf The software fallback in ggml_cuda_ue4m3_to_fp32 and ggml_cuda_f8_e4m3_to_fp32 calls ldexpf with branches per value. Building the fp32 bits directly matches the CPU helpers bit-for-bit on all 256 inputs and speeds up MUL_MAT …",
+      "date_type": "updated"
+    },
     {
       "id": "c5444011d504297536a4",
       "title": "b13638",
@@ -47,7 +69,7 @@
       "source_id": "techcrunch",
       "category": "industry",
       "published_at": "2026-12-22T20:43:51Z",
-      "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
       "date_type": "published"
     },
     {
@@ -235,6 +257,17 @@
       "category": "industry",
       "published_at": "2026-12-22T15:00:00Z",
       "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
+      "date_type": "published"
+    },
+    {
+      "id": "3df0162a4f68cdb9525d",
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source": "Google DeepMind",
+      "source_id": "deepmind",
+      "category": "official",
+      "published_at": "2026-12-22T14:02:46Z",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
       "date_type": "published"
     },
     {
@@ -1488,7 +1521,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-21T21:54:26Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：223",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：248",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2930,7 +2963,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-18T22:33:28Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：793",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：820",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2975,7 +3008,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-18T22:10:22Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：723",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：745",
       "item_type": "model",
       "date_type": "created"
     },
@@ -3164,17 +3197,6 @@
       "category": "opensource",
       "published_at": "2026-12-18T11:25:20Z",
       "summary": "common : reduce compile time of arg.cpp ( #35051 )",
-      "date_type": "updated"
-    },
-    {
-      "id": "cc8fa86e1e08f7c00a60",
-      "title": "b13458: ggml-hrx: statically link runtime and Loom compiler from source (#34843)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13458",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-18T08:30:41Z",
-      "summary": "hrx: statically link runtime and Loom compiler from source Assisted-by: Codex ggml-hrx : fetch HRX sources with CMake Use FetchContent to download and verify the pinned HRX release when GGML_HRX_SOURCE_DIR is unset. Remove the separate CI setup and obsolete SDK path handling. As…",
       "date_type": "updated"
     },
     {
@@ -3805,17 +3827,6 @@
       "date_type": "published"
     },
     {
-      "id": "22171ce007e44ec9c328",
-      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-12-16T14:00:00Z",
-      "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
-      "date_type": "published"
-    },
-    {
       "id": "b9e09e746230010f2793",
       "title": "How Deutsche Telekom turns conversation into connection",
       "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
@@ -4397,17 +4408,6 @@
       "published_at": "2026-12-03T12:00:09Z",
       "summary": "Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy.",
       "date_type": "published"
-    },
-    {
-      "id": "945434b71ed25cba0649",
-      "title": "How we measure alignment",
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "source": "OpenAI",
-      "source_id": "openai",
-      "category": "official",
-      "published_at": "2026-12-03T12:00:00Z",
-      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "date_type": "published"
     }
   ],
   "sources": [
@@ -4425,9 +4425,9 @@
       "name": "Google DeepMind",
       "category": "official",
       "url": "https://deepmind.google/blog/rss.xml",
-      "ok": false,
-      "count": 0,
-      "message": "not well-formed (invalid token): line 1, column 0"
+      "ok": true,
+      "count": 24,
+      "message": "正常"
     },
     {
       "id": "google-ai",

@@ -1,11 +1,154 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-23T17:25:35Z",
-  "last_success_at": "2026-12-23T17:25:35Z",
+  "last_attempt_at": "2026-12-23T23:04:33Z",
+  "last_success_at": "2026-12-23T23:04:33Z",
   "status": "ok",
   "successful_sources": 17,
   "total_sources": 17,
   "items": [
+    {
+      "id": "bab926a953c6f6b601e4",
+      "title": "b13675",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13675",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-23T22:55:33Z",
+      "summary": "jinja : support count argument in string replace ( #35652 ) jinja : support count argument in string replace Assisted-by: Claude Opus 5.6 jinja : keep negative replace count and reserve exact length Assisted-by: Claude Opus 5.6 Co-authored-by: Arnav123-s 215541657+Arnav123-s@use…",
+      "date_type": "updated"
+    },
+    {
+      "id": "578c17cb985b37706505",
+      "title": "b13673",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13673",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-23T22:38:16Z",
+      "summary": "webgpu: destroy every device at exit ( #35703 ) There is one device per GPU, but only the first one was destroyed before the driver cleans up at exit. Register one exit handler per device. Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestation…",
+      "date_type": "updated"
+    },
+    {
+      "id": "e9de73f7f78de2081870",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-23T22:19:38Z",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "date_type": "published"
+    },
+    {
+      "id": "30bc03818e53c29ede23",
+      "title": "b13672",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13672",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-23T22:15:33Z",
+      "summary": "webgpu: Fix CI, compute F32 MUL_MAT_ID and small K MUL_MAT in f32 instead of raising the tolerance ( #35668 ) webgpu: compute small K F32 MUL_MAT in f32 The F32 operands were rounded to f16, which loses too much precision when the few products of a small K nearly cancel out, as …",
+      "date_type": "updated"
+    },
+    {
+      "id": "758dffe08376a73e9925",
+      "title": "b13671",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13671",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-23T21:58:25Z",
+      "summary": "server : move mtmd embeddings to llama_batch_ext directly ( #35273 ) server : move mtmd embeddings to llama_batch_ext directly server : release the previous mtmd batch before encoding the next one Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/att…",
+      "date_type": "updated"
+    },
+    {
+      "id": "992c63de8873369a50af",
+      "title": "b13669",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13669",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-23T21:13:06Z",
+      "summary": "ggml-et: propagate non-positive norm scale instead of early return ( #34817 ) rms_norm_f32, rms_norm_mul_f32, and norm_f32 returned -1 early when !(scale > 0.0f) (such as a NaN row or an overflowing row where et_powf(+Inf, -0.5f) == 0.0f). Inside uberkernel.c, a non-zero return …",
+      "date_type": "updated"
+    },
+    {
+      "id": "7b175692c72966adffc5",
+      "title": "b13676: vulkan: keep unused FA shared arrays 16-byte aligned (#35717)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13676",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-23T21:06:50Z",
+      "summary": "kvsh and Qf shrink to a single 8-byte element when they are unused, which can leave the shared arrays declared after them misaligned for coopmat loads and stores. Keep two elements, as the flip shader does.",
+      "date_type": "updated"
+    },
+    {
+      "id": "96e40d3d6b0086a28fcc",
+      "title": "b13668",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13668",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-23T20:56:26Z",
+      "summary": "ggml: compute GLU in place ( #34944 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86028353 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu…",
+      "date_type": "updated"
+    },
+    {
+      "id": "7d8d30a2c5ea2dfbac6a",
+      "title": "b13667",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13667",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-23T20:44:37Z",
+      "summary": "cuda : overlap MoE shared expert with in-graph cache fills in graph_optimize ( #35512 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86021922 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISAB…",
+      "date_type": "updated"
+    },
+    {
+      "id": "40ff6dd642616df3665c",
+      "title": "b13666",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13666",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-23T20:25:22Z",
+      "summary": "HIP: reuse NVFP4 weight decoding across unrolled MMVQ columns ( #35594 ) Remap the reserved UE4M3 value 0x7F before decoding on GCN and CDNA. Zero already decodes to zero. Avoiding the early return lets LLVM reuse the weight permutations and scales across columns. Refs #27 Assis…",
+      "date_type": "updated"
+    },
+    {
+      "id": "0b064ee74d93b6c6daa4",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-23T18:51:10Z",
+      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+      "date_type": "published"
+    },
+    {
+      "id": "0c03e5f7c0aca42bceb1",
+      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+      "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+      "source": "Ars Technica AI",
+      "source_id": "ars-technica",
+      "category": "industry",
+      "published_at": "2026-12-23T18:30:32Z",
+      "summary": "Without good prompts, AI writes too many words too quickly.",
+      "date_type": "published"
+    },
+    {
+      "id": "dc7a3a6b6da62fb7f1cd",
+      "title": "b13670",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13670",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-23T17:35:11Z",
+      "summary": "jinja : respect case_sensitive in sort, min, max, unique and dictsort…",
+      "date_type": "updated"
+    },
     {
       "id": "f3dfeb78785951eb6d0c",
       "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
@@ -16,17 +159,6 @@
       "published_at": "2026-12-23T17:22:03Z",
       "summary": "Feared China crackdown on rare earths could slow chip production globally.",
       "date_type": "published"
-    },
-    {
-      "id": "40ff6dd642616df3665c",
-      "title": "b13666: HIP: reuse NVFP4 weight decoding across unrolled MMVQ columns (#35594)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13666",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-23T16:44:54Z",
-      "summary": "Remap the reserved UE4M3 value 0x7F before decoding on GCN and CDNA. Zero already decodes to zero. Avoiding the early return lets LLVM reuse the weight permutations and scales across columns. Refs #27 Assisted-by: ChatGPT",
-      "date_type": "updated"
     },
     {
       "id": "97f29dd5695c59fe0b20",
@@ -2082,7 +2214,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-21T21:54:26Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：287",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：320",
       "item_type": "model",
       "date_type": "created"
     },
@@ -3044,17 +3176,6 @@
       "date_type": "updated"
     },
     {
-      "id": "32e84c36c2a6e3bfd100",
-      "title": "b13515",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13515",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-19T14:30:14Z",
-      "summary": "server : report allocated n_ctx as context_length in router /v1/models ( #34276 ) server : report allocated n_ctx as context_length in router /v1/models In router mode, the top-level context_length of a loaded model was set to n_ctx_train (the trained maximum) instead of the all…",
-      "date_type": "updated"
-    },
-    {
       "id": "b17f2fbfd07a386d2c3c",
       "title": "Of course AI can’t make GTA VI",
       "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
@@ -3066,28 +3187,6 @@
       "date_type": "published"
     },
     {
-      "id": "ed5da3246c18808ddc17",
-      "title": "b13512",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13512",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-19T13:17:36Z",
-      "summary": "vulkan: keep Q2_K mul_mat_vecq on the per-column path ( #34335 ) Assisted-by: Claude Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/83903057 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED…",
-      "date_type": "updated"
-    },
-    {
-      "id": "4729c439971f43863697",
-      "title": "b13511",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13511",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-19T13:08:15Z",
-      "summary": "vulkan: optimize small im2col rows ( #34171 ) vulkan: faster im2col for small IC KH KW When IC KH KW < 512, an im2col workgroup covers 512 consecutive values of an output row instead of the values of one output position. Before, the qwen4exp PLE conv (IC KH KW = 4) used one work…",
-      "date_type": "updated"
-    },
-    {
       "id": "b90502634573b200514b",
       "title": "Our favorite Installer things of 2026",
       "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
@@ -3097,72 +3196,6 @@
       "published_at": "2026-12-19T13:00:00Z",
       "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers an…",
       "date_type": "published"
-    },
-    {
-      "id": "d16cbf520dc148e86f0a",
-      "title": "b13510",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13510",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-19T12:55:53Z",
-      "summary": "vulkan: check batch offset alignment in the cm2 matmul fast path ( #34424 ) The cm2 fast path uses 16-byte aligned loads for f16/f32 A and for B. It checks that the row strides are multiples of 8 elements, but not the batch offsets. A batched A view with an odd batch stride then…",
-      "date_type": "updated"
-    },
-    {
-      "id": "38e1686d99eff3c32bd7",
-      "title": "b13509",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13509",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-19T12:42:51Z",
-      "summary": "mtmd : fix Muse Glimmer video frame sampling to match Transformers ( #35170 ) Sample each half from its nearest endpoint in float32 and keep the last index exact. Clamp single-frame inputs after temporal rounding. Leave Qwen3VL and LFM3 rounding unchanged. Assisted-by: OpenAI Co…",
-      "date_type": "updated"
-    },
-    {
-      "id": "073f3c1b10bce16aed48",
-      "title": "b13508",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13508",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-19T12:27:43Z",
-      "summary": "vulkan : add narrow-N tile configs ( #34507 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/83892665 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU…",
-      "date_type": "updated"
-    },
-    {
-      "id": "d36b280017d0fe2c5210",
-      "title": "b13507",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13507",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-19T12:07:58Z",
-      "summary": "vulkan: separate the codegen branch labels with semicolons ( #35034 ) The label of a generated epilogue with branches listed the branches with commas, like MUL_MAT+RESHAPE+[CONT+ADD,CONT,x]. test-fusion writes these labels into its CSV baseline, and its reader splits each line a…",
-      "date_type": "updated"
-    },
-    {
-      "id": "e476a82f77bba0d75ec0",
-      "title": "b13506",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13506",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-19T11:51:38Z",
-      "summary": "vulkan: grow FA scratch buffer in larger steps ( #34871 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/83886528 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubu…",
-      "date_type": "updated"
-    },
-    {
-      "id": "e4ba5d115e129fc7b818",
-      "title": "b13505",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13505",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-19T11:28:50Z",
-      "summary": "tests: use the MUL_MAT low-precision tolerances for MUL_MAT_EPILOGUE ( #34955 ) The f8_e4m3 MUL_MAT_EPILOGUE cases with n=5 failed in 19 of 20 runs on Vulkan (RTX 5090 and RTX 4070), with NMSE 5.2e-4 to 7e-4 against the 5e-4 limit. With fp8 cooperative matrix support and a weigh…",
-      "date_type": "updated"
     },
     {
       "id": "d28fc1877bc1c49fc87a",
@@ -3781,28 +3814,6 @@
       "date_type": "published"
     },
     {
-      "id": "021ea967d0cb623ba3a4",
-      "title": "The unfolding Jensen Huang scandal: a timeline",
-      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-12-16T20:40:00Z",
-      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-      "date_type": "published"
-    },
-    {
-      "id": "0ad3c50397eced315972",
-      "title": "Muse arrives on Meta AI glasses in the US",
-      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-12-16T20:38:07Z",
-      "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
-      "date_type": "published"
-    },
-    {
       "id": "f2fa605e58ec3ccf4577",
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
       "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
@@ -3811,17 +3822,6 @@
       "category": "official",
       "published_at": "2026-12-16T20:03:38Z",
       "summary": "",
-      "date_type": "published"
-    },
-    {
-      "id": "c0a2bc366fa1e4fb4196",
-      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-12-16T19:13:34Z",
-      "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
       "date_type": "published"
     },
     {
@@ -4478,7 +4478,7 @@
       "category": "industry",
       "url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
       "ok": true,
-      "count": 23,
+      "count": 22,
       "message": "正常"
     },
     {

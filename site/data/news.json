@@ -1,11 +1,187 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-24T11:35:23Z",
-  "last_success_at": "2026-12-24T11:35:23Z",
+  "last_attempt_at": "2026-12-24T18:50:04Z",
+  "last_success_at": "2026-12-24T18:50:04Z",
   "status": "ok",
   "successful_sources": 17,
   "total_sources": 17,
   "items": [
+    {
+      "id": "2bbc72ae8b1e699427db",
+      "title": "b13698",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13698",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-24T18:49:26Z",
+      "summary": "llama : skip startup mmap prefetch when MoE experts are host-resident ( #35518 ) llama : skip startup mmap prefetch when MoE experts are host-resident Skip whole-file startup mmap prefetch when GPU offload is active and MoE routed experts ( exps. ) are host-resident (e.g. -cmoe …",
+      "date_type": "updated"
+    },
+    {
+      "id": "989cf7a735afbc0180c2",
+      "title": "b13697",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13697",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-24T18:33:34Z",
+      "summary": "Vulkan: Use device local memory on DGX and RTX Spark ( #35049 ) use device local memory in vk backend on nv uma Assisted-by: Codex vulkan : limit GPU-only memory preference on NVIDIA UMA to Windows Assisted-by: Codex remove exact match Assisted-by: Codex Website: https://llama.a…",
+      "date_type": "updated"
+    },
+    {
+      "id": "5365e03adb949c6a5a14",
+      "title": "b13696",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13696",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-24T18:00:24Z",
+      "summary": "vulkan : cap large-head scalar attention on the Qualcomm Android driver ( #34727 ) Limit scalar attention to four rows on the proprietary Android driver when either head dimension exceeds 128. Keep the existing eight-row cap on Windows and Turnip. Assisted-by: Codex Website: htt…",
+      "date_type": "updated"
+    },
+    {
+      "id": "3a72219d3dbc15acd3c9",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "source": "The Verge AI",
+      "source_id": "the-verge",
+      "category": "industry",
+      "published_at": "2026-12-24T18:00:00Z",
+      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, …",
+      "date_type": "published"
+    },
+    {
+      "id": "fe1a0a3b35814a7b9de7",
+      "title": "b13695",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13695",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-24T17:41:07Z",
+      "summary": "ggml : fuse soft_max sweeps into fewer passes ( #26468 ) ggml : fuse soft_max sweeps into fewer passes This is a small, lossless speedup of the softmax op that trims memory traffic. GGML_OP_SOFT_MAX runs in a few places: the attention-score softmax (when flash attention is off),…",
+      "date_type": "updated"
+    },
+    {
+      "id": "5852061a646f287e15ef",
+      "title": "b13694",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13694",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-24T17:19:05Z",
+      "summary": "vocab : expand pre-tokenizer tests ( #35714 ) vocab : expand pre-tokenizer tests and fix Hangul Jamo splitting for YOUTU vocab : cover the full Hangul script in YOUTU Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86446315 macOS/iOS: …",
+      "date_type": "updated"
+    },
+    {
+      "id": "16afd8fc283302f5c1d7",
+      "title": "b13699: server: add embeddings pool span api (#34451)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13699",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-24T17:18:23Z",
+      "summary": "server: add embeddings pool span api server: do not split the prompt of a pool_groups request With --pooling last on a causal model, the prompt could be split into several batches. The spans of a batch are cleared by the next decode, so the request failed with a 500 when a group…",
+      "date_type": "updated"
+    },
+    {
+      "id": "4359e1d3f86fee038197",
+      "title": "b13693",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13693",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-24T17:04:02Z",
+      "summary": "webgpu : implement cpy_tensor for device-to-device copy ( #35549 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86441292 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework L…",
+      "date_type": "updated"
+    },
+    {
+      "id": "d4f6142ab18ce1906a27",
+      "title": "b13692",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13692",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-24T16:52:32Z",
+      "summary": "vulkan: re-enable FA flip and q_in_regs on AMD proprietary driver 26.12.1+ ( #35074 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86436570 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLE…",
+      "date_type": "updated"
+    },
+    {
+      "id": "a5cd8b4c35bb8569ebfe",
+      "title": "MIT at COP31: Progress beyond the negotiating table",
+      "url": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224",
+      "source": "MIT News AI",
+      "source_id": "mit-ai",
+      "category": "industry",
+      "published_at": "2026-12-24T16:40:00Z",
+      "summary": "From climate finance and carbon markets to clean energy innovation, the MIT community brought perspectives to global climate discussions that led to real-world progress.",
+      "date_type": "published"
+    },
+    {
+      "id": "e122a76c17d923dff2b4",
+      "title": "b13691",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13691",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-24T16:24:40Z",
+      "summary": "chat : fix union-typed tool arguments in the Muse parser ( #35590 ) Assisted-by: Claude Code Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86425958 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) …",
+      "date_type": "updated"
+    },
+    {
+      "id": "7d4a715e87ef99d0d05d",
+      "title": "Why tech made us feel insane this year",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-24T16:01:28Z",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "date_type": "published"
+    },
+    {
+      "id": "ffc4db7543a2a95299df",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-24T15:00:00Z",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "date_type": "published"
+    },
+    {
+      "id": "712e5b4c6a71d179a3ef",
+      "title": "b13690: ggml-webgpu : support in-place split GLU (#35727)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13690",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-24T14:57:41Z",
+      "summary": "Assisted-by: GitHub Copilot Co-authored-by: yezhengli-Mr9 16505983+yezhengli-Mr9@users.noreply.github.com",
+      "date_type": "updated"
+    },
+    {
+      "id": "82d3a79dd2bc06d71683",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "source": "The Verge AI",
+      "source_id": "the-verge",
+      "category": "industry",
+      "published_at": "2026-12-24T13:08:03Z",
+      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the b…",
+      "date_type": "published"
+    },
+    {
+      "id": "34700f698502ae967394",
+      "title": "The night sky is not your server farm",
+      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "source": "The Verge AI",
+      "source_id": "the-verge",
+      "category": "industry",
+      "published_at": "2026-12-24T12:00:00Z",
+      "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what Space…",
+      "date_type": "published"
+    },
     {
       "id": "70b6a6367853d148c515",
       "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
@@ -1917,7 +2093,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-22T20:35:24Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：201",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：210",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2380,7 +2556,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-21T21:54:26Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：373",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：389",
       "item_type": "model",
       "date_type": "created"
     },
@@ -3056,39 +3232,6 @@
       "date_type": "updated"
     },
     {
-      "id": "97ff3229afae567c40f2",
-      "title": "b13546",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13546",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-20T12:44:51Z",
-      "summary": "opencl: flash attention using on-chip global mem for Adreno ( #34784 ) opencl: add flash attention prefill in on-chip global memory One kernel runs the whole prefill and keeps its state in on-chip global memory. It takes large F16 KV batches on Adreno A8X and X2E, other calls us…",
-      "date_type": "updated"
-    },
-    {
-      "id": "c830746904f9be9c2d46",
-      "title": "b13545",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13545",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-20T12:28:21Z",
-      "summary": "opencl: flash-attention optimization, using co-operative matrix engine with int8 for attention score for Adreno 850 ( #35277 ) opencl: keep Q4_K in the plain layout when the coopmat GEMM is loaded Loading the Adreno 850 coopmat GEMM moved Q4_K weights to the binary layout, so de…",
-      "date_type": "updated"
-    },
-    {
-      "id": "de25d84159c2b7992d12",
-      "title": "b13544",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13544",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-20T12:14:32Z",
-      "summary": "opencl : fix unused ids_aligned warning when Adreno kernels are disabled ( #35269 ) Assisted-by: Codex Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84176801 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI…",
-      "date_type": "updated"
-    },
-    {
       "id": "8eb530568dbecf8eab5c",
       "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
@@ -3098,83 +3241,6 @@
       "published_at": "2026-12-20T11:59:15Z",
       "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the fie…",
       "date_type": "published"
-    },
-    {
-      "id": "ededfd7bd89e71dadce3",
-      "title": "b13543",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13543",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-20T11:50:58Z",
-      "summary": "opencl: fix the IM2COL BF16 issue and a few others in the current test-backend-ops for OpenCL ( #35265 ) opencl: decline IM2COL with a result type other than F16/F32 test-backend-ops now asks for a BF16 IM2COL result. supports_op took every IM2COL and the kernel asserted on the …",
-      "date_type": "updated"
-    },
-    {
-      "id": "b7e56c87653deeb79e9d",
-      "title": "b13542",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13542",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-20T11:33:42Z",
-      "summary": "metal: add TQ1_0 ternary matmul support ( #35093 ) Co-authored-by: staccDOTsol 22843601+staccDOTsol@users.noreply.github.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84168728 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Si…",
-      "date_type": "updated"
-    },
-    {
-      "id": "3108d8ce53e11a665387",
-      "title": "b13541",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13541",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-20T11:17:29Z",
-      "summary": "metal : copy transposed sources in tiles ( #34426 ) metal : copy transposed sources in tiles A source that is contiguous along dim 1, as in ggml_cont(ggml_transpose(x)), goes through the regular copy kernel with strided reads. For f32/f16 sources and destinations, copy it throug…",
-      "date_type": "updated"
-    },
-    {
-      "id": "4f189b278fa65d7d9076",
-      "title": "b13540",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13540",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-20T11:04:57Z",
-      "summary": "metal: require contiguous inputs for CONV_TRANSPOSE_1D in supports_op ( #35121 ) metal: require contiguous inputs for CONV_TRANSPOSE_1D in supports_op The Metal CONV_TRANSPOSE_1D kernel asserts that both inputs are contiguous, but supports_op returned true for non-contiguous ten…",
-      "date_type": "updated"
-    },
-    {
-      "id": "a988181a827bfc85db15",
-      "title": "b13539",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13539",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-20T10:48:15Z",
-      "summary": "opencl: speculative decoding verify path on X2 Elite and Adreno A8X ( #35161 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84159943 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS X…",
-      "date_type": "updated"
-    },
-    {
-      "id": "b1b6fefe9d1c838d8c41",
-      "title": "b13537",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13537",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-20T01:31:52Z",
-      "summary": "sycl: add pragma to suppress compiler warning ( #35186 )",
-      "date_type": "updated"
-    },
-    {
-      "id": "335f9d6fd3d12e7273fc",
-      "title": "b13526",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13526",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-19T22:45:35Z",
-      "summary": "CUDA: group the Q heads for the indexed bias in the mma FA kernel on Turing and newer ( #33995 ) CUDA: group the Q heads for the indexed bias in the mma FA kernel on Turing and newer CUDA: wrap padded Q heads with fastmodulo instead of copying the bias and sinks CUDA: pass ne12 …",
-      "date_type": "updated"
     },
     {
       "id": "eea2e5520836a5ecc388",
@@ -3727,17 +3793,6 @@
       "date_type": "published"
     },
     {
-      "id": "e8802cddc07290ff57f8",
-      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-12-17T14:30:22Z",
-      "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
-      "date_type": "published"
-    },
-    {
       "id": "5780ebee5f59eacf55d8",
       "title": "What artists taught us about creative tools in 2026",
       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
@@ -3749,17 +3804,6 @@
       "date_type": "published"
     },
     {
-      "id": "40dbfac25aab41f7b3a4",
-      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-      "source": "The Verge AI",
-      "source_id": "the-verge",
-      "category": "industry",
-      "published_at": "2026-12-17T13:30:00Z",
-      "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in thei…",
-      "date_type": "published"
-    },
-    {
       "id": "d2c5683a0005f2549e5f",
       "title": "Mistral 5. Nano and Flash",
       "url": "https://mistral.ai/news/mistral-5/",
@@ -3768,50 +3812,6 @@
       "category": "official",
       "published_at": "2026-12-17T12:00:06Z",
       "summary": "",
-      "date_type": "published"
-    },
-    {
-      "id": "cdd6332d9fef4dced80f",
-      "title": "Open models had a moment this year: Here's what you need to know about them.",
-      "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
-      "source": "Ars Technica AI",
-      "source_id": "ars-technica",
-      "category": "industry",
-      "published_at": "2026-12-17T12:00:05Z",
-      "summary": "Experts explain why open models don’t work quite like open source software.",
-      "date_type": "published"
-    },
-    {
-      "id": "c15a5e33bf07a7d9bd87",
-      "title": "How Higgsfield built a fast-growing business around AI video",
-      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-12-17T04:53:24Z",
-      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
-      "date_type": "published"
-    },
-    {
-      "id": "cde4124590239b2ed055",
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-12-17T01:09:22Z",
-      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-      "date_type": "published"
-    },
-    {
-      "id": "7fbfe78b4ab79ceb5b32",
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-12-17T00:21:58Z",
-      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
       "date_type": "published"
     },
     {
@@ -4479,7 +4479,7 @@
       "category": "industry",
       "url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
       "ok": true,
-      "count": 22,
+      "count": 23,
       "message": "正常"
     },
     {
@@ -4533,7 +4533,7 @@
       "category": "opensource",
       "url": "https://github.com/huggingface/transformers/releases.atom",
       "ok": true,
-      "count": 6,
+      "count": 5,
       "message": "正常"
     },
     {

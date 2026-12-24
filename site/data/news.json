@@ -1,11 +1,77 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-23T23:04:33Z",
-  "last_success_at": "2026-12-23T23:04:33Z",
+  "last_attempt_at": "2026-12-24T03:21:36Z",
+  "last_success_at": "2026-12-24T03:21:36Z",
   "status": "ok",
   "successful_sources": 17,
   "total_sources": 17,
   "items": [
+    {
+      "id": "ddf1bd4077ec54a648a5",
+      "title": "b13681",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13681",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-24T02:41:05Z",
+      "summary": "llama : gather DFlash target features on the target device ( #35642 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86154304 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramewor…",
+      "date_type": "updated"
+    },
+    {
+      "id": "469839285910d0da21bc",
+      "title": "b13680",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13680",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-24T02:19:40Z",
+      "summary": "hex-gdn: use widening multiply on qf16 add result in f16 output path ( #34902 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86146902 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS …",
+      "date_type": "updated"
+    },
+    {
+      "id": "a693afc80e5492e6e8af",
+      "title": "b13679",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13679",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-24T02:02:03Z",
+      "summary": "CUDA: trim unused ncols2 FA instantiations ( #35697 ) Skip compiling unused ncols2 variants for niche head sizes: DKQ=40, 72, 112: keep ncols2=1 only (MHA/vision/audio towers) DKQ=80: keep ncols2=1, 4, 8 (Pythia/vision/wav2vec2, EXAONE/Danube2, Borealis) DKQ=96: keep ncols2=1, 2…",
+      "date_type": "updated"
+    },
+    {
+      "id": "3a27bb489d9e046d17d7",
+      "title": "b13678",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13678",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-23T23:51:52Z",
+      "summary": "opencl: support PAD_REFLECT_1D ( #35692 ) Keep contiguous F32 reflection padding on OpenCL. Preserve regular PAD when an older external pad.cl lacks the reflection kernel. Assisted-by: Dot Assisted-by: OpenAI Codex Website: https://llama.app Attestations: https://github.com/ggml…",
+      "date_type": "updated"
+    },
+    {
+      "id": "55cb2a7324336954eee5",
+      "title": "b13677",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13677",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-23T23:35:00Z",
+      "summary": "opencl : fix startup with older Android drivers ( #35515 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86091290 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ub…",
+      "date_type": "updated"
+    },
+    {
+      "id": "7b175692c72966adffc5",
+      "title": "b13676",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13676",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-23T23:15:00Z",
+      "summary": "vulkan: keep unused FA shared arrays 16-byte aligned ( #35717 ) kvsh and Qf shrink to a single 8-byte element when they are unused, which can leave the shared arrays declared after them misaligned for coopmat loads and stores. Keep two elements, as the flip shader does. Website:…",
+      "date_type": "updated"
+    },
     {
       "id": "bab926a953c6f6b601e4",
       "title": "b13675",
@@ -70,17 +136,6 @@
       "category": "opensource",
       "published_at": "2026-12-23T21:13:06Z",
       "summary": "ggml-et: propagate non-positive norm scale instead of early return ( #34817 ) rms_norm_f32, rms_norm_mul_f32, and norm_f32 returned -1 early when !(scale > 0.0f) (such as a NaN row or an overflowing row where et_powf(+Inf, -0.5f) == 0.0f). Inside uberkernel.c, a non-zero return …",
-      "date_type": "updated"
-    },
-    {
-      "id": "7b175692c72966adffc5",
-      "title": "b13676: vulkan: keep unused FA shared arrays 16-byte aligned (#35717)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13676",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-23T21:06:50Z",
-      "summary": "kvsh and Qf shrink to a single 8-byte element when they are unused, which can leave the shared arrays declared after them misaligned for coopmat loads and stores. Keep two elements, as the flip shader does.",
       "date_type": "updated"
     },
     {
@@ -1470,6 +1525,17 @@
       "date_type": "published"
     },
     {
+      "id": "4fab33da78714cc20d4d",
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "source": "OpenAI",
+      "source_id": "openai",
+      "category": "official",
+      "published_at": "2026-12-23T00:00:00Z",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "date_type": "published"
+    },
+    {
       "id": "b3ec849ea60b66db5588",
       "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
@@ -2214,7 +2280,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-21T21:54:26Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：320",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：352",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2692,17 +2758,6 @@
       "date_type": "published"
     },
     {
-      "id": "7bcfd617ed679f324479",
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "source": "OpenAI",
-      "source_id": "openai",
-      "category": "official",
-      "published_at": "2026-12-21T00:00:00Z",
-      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "date_type": "published"
-    },
-    {
       "id": "8d12fe1fc95325c9ac77",
       "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
       "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
@@ -2711,6 +2766,17 @@
       "category": "official",
       "published_at": "2026-12-21T00:00:00Z",
       "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "date_type": "published"
+    },
+    {
+      "id": "7bcfd617ed679f324479",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "source": "OpenAI",
+      "source_id": "openai",
+      "category": "official",
+      "published_at": "2026-12-21T00:00:00Z",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
       "date_type": "published"
     },
     {
@@ -3110,50 +3176,6 @@
       "date_type": "updated"
     },
     {
-      "id": "3a02459bf76366b0893b",
-      "title": "b13520",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13520",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-19T16:48:26Z",
-      "summary": "Vulkan : Fails the graph when device is lost instead of aborting ( #27183 ) Vulkan : Fails the graph when device is lost instead of aborting Assisted-by: Fable 5.2 on OpenCode vulkan : log the device loss only once Assisted-by: Fable 5.2 on OpenCode vulkan : handle device loss i…",
-      "date_type": "updated"
-    },
-    {
-      "id": "62c97f096b7159cd6d16",
-      "title": "b13519",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13519",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-19T16:31:20Z",
-      "summary": "model: avoid redundant SWA ggml_cont copies in inkling2 ( #35177 ) Signed-off-by: (っ◔◡◔)っ ♥ VARIEN ♥ webmaster@antimeme.io Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/83942362 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Sili…",
-      "date_type": "updated"
-    },
-    {
-      "id": "d0e0645e4f33e4a911e8",
-      "title": "b13518",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13518",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-19T16:06:34Z",
-      "summary": "models : enable NemoChonk recurrent rollback ( #35206 ) models : enable NemoChonk recurrent rollback Assisted-by: dsh:llama.cpp/ggml-org/NemoChonk-Nano-95B-A7B-Preview-GGUF (RTX 5090 32GB, DDR5 128GB) models : add rs_replay follow-up TODO Assisted-by: dsh:llama.cpp/ggml-org/Nemo…",
-      "date_type": "updated"
-    },
-    {
-      "id": "8b5c3a710c1a1034e1a8",
-      "title": "b13517",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13517",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-19T15:02:41Z",
-      "summary": "server: drop u8path() ( #35218 ) The app manifest selects UTF-8 as the process code page on Windows, so a std::string converts to a path directly, as in the rest of the server. Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/83923336 m…",
-      "date_type": "updated"
-    },
-    {
       "id": "a077186f78fc98deaefc",
       "title": "The year AI got better, and the backlash got worse",
       "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
@@ -3163,17 +3185,6 @@
       "published_at": "2026-12-19T15:00:00Z",
       "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the p…",
       "date_type": "published"
-    },
-    {
-      "id": "265d16df8bf5dd02e733",
-      "title": "b13516",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13516",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-19T14:45:45Z",
-      "summary": "llama: re-create the KV cache when flash attention resolves to disabled (performance and layout bug) ( #26460 ) context : recreate the memory with transposed V when auto flash attention resolves to disabled context : tie the memory recreate to the flash attention resolve resolve…",
-      "date_type": "updated"
     },
     {
       "id": "b17f2fbfd07a386d2c3c",
@@ -3407,14 +3418,14 @@
       "date_type": "published"
     },
     {
-      "id": "30bc467cf00aa22895aa",
-      "title": "From better models to faster inference with Etched",
-      "url": "https://openai.com/index/faster-inference-with-etched",
+      "id": "cafa28babd98a68fd2cb",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
       "source": "OpenAI",
       "source_id": "openai",
       "category": "official",
       "published_at": "2026-12-18T00:00:00Z",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
       "date_type": "published"
     },
     {
@@ -3440,14 +3451,14 @@
       "date_type": "published"
     },
     {
-      "id": "cafa28babd98a68fd2cb",
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "url": "https://openai.com/business/customer-stories/qodo",
+      "id": "30bc467cf00aa22895aa",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
       "source": "OpenAI",
       "source_id": "openai",
       "category": "official",
       "published_at": "2026-12-18T00:00:00Z",
-      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
       "date_type": "published"
     },
     {
@@ -4012,17 +4023,6 @@
       "date_type": "published"
     },
     {
-      "id": "cf43bdf1328935a67eb6",
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "source": "OpenAI",
-      "source_id": "openai",
-      "category": "official",
-      "published_at": "2026-12-14T00:00:00Z",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-      "date_type": "published"
-    },
-    {
       "id": "5410625b4f9dcddccce5",
       "title": "At CodeRabbit, a designer turns ideas into software with Codex",
       "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
@@ -4031,6 +4031,17 @@
       "category": "official",
       "published_at": "2026-12-14T00:00:00Z",
       "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "date_type": "published"
+    },
+    {
+      "id": "cf43bdf1328935a67eb6",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "source": "OpenAI",
+      "source_id": "openai",
+      "category": "official",
+      "published_at": "2026-12-14T00:00:00Z",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
       "date_type": "published"
     },
     {
@@ -4394,17 +4405,6 @@
       "category": "official",
       "published_at": "2026-12-03T14:00:00Z",
       "summary": "",
-      "date_type": "published"
-    },
-    {
-      "id": "4cb875fa8c036c79f5f0",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "source": "OpenAI",
-      "source_id": "openai",
-      "category": "official",
-      "published_at": "2026-12-03T14:00:00Z",
-      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
       "date_type": "published"
     }
   ],

@@ -1,11 +1,143 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-24T18:50:04Z",
-  "last_success_at": "2026-12-24T18:50:04Z",
+  "last_attempt_at": "2026-12-24T23:30:15Z",
+  "last_success_at": "2026-12-24T23:30:15Z",
   "status": "ok",
   "successful_sources": 17,
   "total_sources": 17,
   "items": [
+    {
+      "id": "1dafe2faebbf30256bd2",
+      "title": "b13707",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13707",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-24T23:26:43Z",
+      "summary": "server : read videos with vllm-d3 in /v1/systemone ( #35240 ) server : read videos with vllm-d3 in /v1/systemone Assisted-by: Claude Opus 5.5 mtmd : hard-code the vllm-d3 video limits, no new gguf metadata Co-authored-by: Xuan Son Nguyen son@huggingface.co Website: https://llama…",
+      "date_type": "updated"
+    },
+    {
+      "id": "b2a6c9ed43c56ce9b341",
+      "title": "b13706",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13706",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-24T22:41:12Z",
+      "summary": "opencl: support q8_0 get rows ( #32204 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86536058 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubu…",
+      "date_type": "updated"
+    },
+    {
+      "id": "7e12c791861cb19e1b33",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-24T22:32:42Z",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "date_type": "published"
+    },
+    {
+      "id": "c65fdced01abb5267a56",
+      "title": "v0.36.0",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+      "source": "GitHub · vLLM",
+      "source_id": "github-vllm",
+      "category": "opensource",
+      "published_at": "2026-12-24T22:26:14Z",
+      "summary": "[CI/Build] Mirror release images to the Hugging Face container regist…",
+      "date_type": "updated"
+    },
+    {
+      "id": "ef6d24433fd1899acf56",
+      "title": "v0.40.26",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
+      "source": "GitHub · Ollama",
+      "source_id": "github-ollama",
+      "category": "opensource",
+      "published_at": "2026-12-24T22:08:46Z",
+      "summary": "What's Changed mlxrunner: isolate the scoring scratch cache test from host memory pressure by @jmorganca in #20734 openai: buffer streamed Responses API text and reasoning by item by @jmorganca in #20733 parsers: preserve explicit Glimmer calls to undeclared tools by @jmorganca …",
+      "date_type": "updated"
+    },
+    {
+      "id": "3dd70a7074f779b758de",
+      "title": "b13705",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13705",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-24T21:09:31Z",
+      "summary": "opencl : add F32 POOL_2D support ( #35763 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86512364 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) …",
+      "date_type": "updated"
+    },
+    {
+      "id": "400293aa76b362c77925",
+      "title": "b13704",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13704",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-24T20:35:20Z",
+      "summary": "ggml-cpu : use fused multiply-add in q4_K_q8_K NEON i8mm path to match SVE ( #33543 ) The NEON nrc == 2 path used vmlsq_f32/vmlaq_f32. GCC keeps them as separate fmul + fadd/fsub, Clang fuses them, so NEON results depended on the compiler and did not match the fused SVE path. Us…",
+      "date_type": "updated"
+    },
+    {
+      "id": "04f740186ccda5d0b068",
+      "title": "b13703",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13703",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-24T20:18:07Z",
+      "summary": "ggml-cpu(riscv): use explicit RMM rounding in quantize_row_q8_0 and quantize_row_q8_1 ( #35399 ) Switch __riscv_vfncvt_x_f_w_i16m4 to __riscv_vfncvt_x_f_w_i16m4_rm(..., __RISCV_FRM_RMM, vl) so both kernels match the scalar roundf reference regardless of the caller's frm CSR. Ass…",
+      "date_type": "updated"
+    },
+    {
+      "id": "5ed60beb286a02dadcf7",
+      "title": "b13702",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13702",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-24T19:49:39Z",
+      "summary": "Build: add Haiku support ( #33168 ) Fix compilation to enable Haiku support. Assisted-by: Claude and GLM Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86491999 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, Kleidi…",
+      "date_type": "updated"
+    },
+    {
+      "id": "91ce88f1ed7d54fcb2c4",
+      "title": "b13701",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13701",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-24T19:34:48Z",
+      "summary": "mtmd: phonon - space Japanese text, split long text on CJK, Devanagari and Arabic sentence ends ( #35380 ) mtmd: phonon - space Japanese text, split long text on CJK, Devanagari and Arabic sentence ends Assisted-by: Claude Opus 5.5 mtmd: phonon - split long text on \"...\" again, …",
+      "date_type": "updated"
+    },
+    {
+      "id": "cf7176ffce68f00c6576",
+      "title": "b13700",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13700",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-24T19:19:06Z",
+      "summary": "mtmd : use contiguous strides for pixtral im2col dummy kernel ( #35525 ) Assisted-by: Gemini Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86483004 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) …",
+      "date_type": "updated"
+    },
+    {
+      "id": "16afd8fc283302f5c1d7",
+      "title": "b13699",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13699",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-24T19:07:42Z",
+      "summary": "server: add embeddings pool span api ( #34451 ) server: add embeddings pool span api server: do not split the prompt of a pool_groups request With --pooling last on a causal model, the prompt could be split into several batches. The spans of a batch are cleared by the next decod…",
+      "date_type": "updated"
+    },
     {
       "id": "2bbc72ae8b1e699427db",
       "title": "b13698",
@@ -13,7 +145,7 @@
       "source": "GitHub · llama.cpp",
       "source_id": "github-llamacpp",
       "category": "opensource",
-      "published_at": "2026-12-24T18:49:26Z",
+      "published_at": "2026-12-24T18:53:41Z",
       "summary": "llama : skip startup mmap prefetch when MoE experts are host-resident ( #35518 ) llama : skip startup mmap prefetch when MoE experts are host-resident Skip whole-file startup mmap prefetch when GPU offload is active and MoE routed experts ( exps. ) are host-resident (e.g. -cmoe …",
       "date_type": "updated"
     },
@@ -70,17 +202,6 @@
       "category": "opensource",
       "published_at": "2026-12-24T17:19:05Z",
       "summary": "vocab : expand pre-tokenizer tests ( #35714 ) vocab : expand pre-tokenizer tests and fix Hangul Jamo splitting for YOUTU vocab : cover the full Hangul script in YOUTU Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86446315 macOS/iOS: …",
-      "date_type": "updated"
-    },
-    {
-      "id": "16afd8fc283302f5c1d7",
-      "title": "b13699: server: add embeddings pool span api (#34451)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13699",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-24T17:18:23Z",
-      "summary": "server: add embeddings pool span api server: do not split the prompt of a pool_groups request With --pooling last on a causal model, the prompt could be split into several batches. The spans of a batch are cleared by the next decode, so the request failed with a 500 when a group…",
       "date_type": "updated"
     },
     {
@@ -224,17 +345,6 @@
       "category": "opensource",
       "published_at": "2026-12-24T05:35:12Z",
       "summary": "opencl : fix remaining warm program cache misses ( #35699 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86206556 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: U…",
-      "date_type": "updated"
-    },
-    {
-      "id": "f4aa21de27acdcec41ef",
-      "title": "v0.40.26",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1",
-      "source": "GitHub · Ollama",
-      "source_id": "github-ollama",
-      "category": "opensource",
-      "published_at": "2026-12-24T05:32:16Z",
-      "summary": "What's Changed mlxrunner: isolate the scoring scratch cache test from host memory pressure by @jmorganca in #20734 openai: buffer streamed Responses API text and reasoning by item by @jmorganca in #20733 parsers: preserve explicit Glimmer calls to undeclared tools by @jmorganca …",
       "date_type": "updated"
     },
     {
@@ -1239,6 +1349,17 @@
       "date_type": "published"
     },
     {
+      "id": "f4aa21de27acdcec41ef",
+      "title": "v0.40.26-rc1",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1",
+      "source": "GitHub · Ollama",
+      "source_id": "github-ollama",
+      "category": "opensource",
+      "published_at": "2026-12-24T04:00:55Z",
+      "summary": "llama.cpp: link CoreGraphics so GGUF models load on macOS 14 ( #20870 )",
+      "date_type": "updated"
+    },
+    {
       "id": "ddf1bd4077ec54a648a5",
       "title": "b13681",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13681",
@@ -2093,7 +2214,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-22T20:35:24Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：210",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：226",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2556,7 +2677,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-21T21:54:26Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：389",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：416",
       "item_type": "model",
       "date_type": "created"
     },
@@ -3089,28 +3210,6 @@
       "date_type": "published"
     },
     {
-      "id": "249b807290d8efdcef25",
-      "title": "b13557",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13557",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-20T21:35:54Z",
-      "summary": "opencl: gated delta net chunked prefill and recurrent-cache fusions, mamba2 ssm_scan row fold ( #30183 ) opencl: chunkwise gated delta net prefill and mamba2 ssm_scan row fold opencl: write the gated_delta_net state snapshots straight into the recurrent cache opencl: read the ga…",
-      "date_type": "updated"
-    },
-    {
-      "id": "b9d250238f3380f8cfda",
-      "title": "b13556",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13556",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-20T21:15:58Z",
-      "summary": "opencl : use 32-bit transpose when restoring Q4_0 bin-kernel weights ( #35298 ) Assisted-by: Antigravity Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84291863 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, Kleidi…",
-      "date_type": "updated"
-    },
-    {
       "id": "4792c1bb8f4a321ab4a2",
       "title": "US Senate passes new chip export controls",
       "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
@@ -3120,61 +3219,6 @@
       "published_at": "2026-12-20T21:05:06Z",
       "summary": "The House could take up the bill on Monday.",
       "date_type": "published"
-    },
-    {
-      "id": "7ac54f9127d49a86d867",
-      "title": "b13555",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13555",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-20T20:55:11Z",
-      "summary": "opencl: treat Adreno 850 with an unparsed compiler version as E17 ( #30555 ) Newer Adreno 850 drivers report the compiler as a changelist (\"OpenCL 3.0 QUALCOMM build: 900.0 Compiler 7327125/3\") instead of \"E17.51.xx\". get_adreno_cl_compiler_version() cannot parse that, so the de…",
-      "date_type": "updated"
-    },
-    {
-      "id": "b2a33e05c5d7adbd4267",
-      "title": "b13554",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13554",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-20T20:37:26Z",
-      "summary": "opencl: fuse the residual add into the following rms_norm * w ( #30184 ) Every pre-norm in a transformer block is add(residual) -> rms_norm -> mul(w), and the add ran as its own dispatch. Fold it into the norm: one kernel writes s = a + b (still the residual stream) and y = rmsn…",
-      "date_type": "updated"
-    },
-    {
-      "id": "acbe32381b2641aa50ab",
-      "title": "b13552",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13552",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-20T20:19:07Z",
-      "summary": "hexagon: utilize a ggml toolchain manifest ( #34965 ) feat(hexagon): consume the ggml toolchain manifest Keep Hexagon SDK and Android container selection with the integrated ggml backend. Share metadata discovery and actual compiler validation between setup tooling, build script…",
-      "date_type": "updated"
-    },
-    {
-      "id": "cc2ec8897be049b9355a",
-      "title": "b13551",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13551",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-20T20:00:34Z",
-      "summary": "CUDA: MMQ re-quant iq2_s to q8_0 on load ( #35307 ) cuda: re-quantize IQ2_S to Q8_0 on load for MMQ MMA path cuda: use c=2 (exact max sub-block) for IQ2_S Q8_0 repacking Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84276774 macOS/iO…",
-      "date_type": "updated"
-    },
-    {
-      "id": "91a0b0132a701cacb416",
-      "title": "b13550",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13550",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-20T18:21:07Z",
-      "summary": "ggml-cuda : simplify MMVQ kernel launches ( #35142 ) Compute the grid and block dimensions once and pass the kernel arguments through a single launch site. Share the fusion check with the multi-token MoE path and keep the existing small-K and GB10 specializations. Assisted-by: C…",
-      "date_type": "updated"
     },
     {
       "id": "3856b089fcb2acaaa86d",
@@ -3188,17 +3232,6 @@
       "date_type": "published"
     },
     {
-      "id": "2e3e88990e695f299eee",
-      "title": "b13549",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13549",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-20T17:25:25Z",
-      "summary": "model : default GPT-NeoX to GELU_ERF and save/load hidden activation metadata ( #33441 ) default gpt-neox to gelu_erf and save/load hidden activation metadata add warning Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84245180 macOS/i…",
-      "date_type": "updated"
-    },
-    {
       "id": "e31198c1f048eeac30e9",
       "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
       "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
@@ -3208,28 +3241,6 @@
       "published_at": "2026-12-20T16:10:00Z",
       "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
       "date_type": "published"
-    },
-    {
-      "id": "6e3ab1131948a39b6d29",
-      "title": "b13548",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13548",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-20T14:26:40Z",
-      "summary": "CUDA: MMQ re-quant iq2_xs to q8_0 on load ( #35243 ) cuda: re-quantize IQ2_XS to Q8_0 on load for MMQ MMA path cuda: document IQ2_XS byte permutation data layout in MMQ cuda: use c=2 (exact max sub-block) for IQ2_XS Q8_0 repacking Website: https://llama.app Attestations: https:/…",
-      "date_type": "updated"
-    },
-    {
-      "id": "07e56bd0005860dac522",
-      "title": "b13547",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13547",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-20T13:02:38Z",
-      "summary": "CUDA: add launch_bounds to rms_norm_f32 ( #34667 ) CUDA: add launch_bounds to rms_norm_f32 rms_norm_f32 is launched with up to 1024 threads per block, but without launch_bounds the compiler does not limit register usage. On sm_50 some 1024-thread instantiations use 72 registers/…",
-      "date_type": "updated"
     },
     {
       "id": "8eb530568dbecf8eab5c",
@@ -3779,17 +3790,6 @@
       "category": "industry",
       "published_at": "2026-12-17T15:21:16Z",
       "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
-      "date_type": "published"
-    },
-    {
-      "id": "5fecc9d7a6dd8665369b",
-      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-      "source": "The Verge AI",
-      "source_id": "the-verge",
-      "category": "industry",
-      "published_at": "2026-12-17T15:00:00Z",
-      "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her ext…",
       "date_type": "published"
     },
     {
@@ -4425,7 +4425,7 @@
       "category": "official",
       "url": "https://deepmind.google/blog/rss.xml",
       "ok": true,
-      "count": 24,
+      "count": 23,
       "message": "正常"
     },
     {
@@ -4479,7 +4479,7 @@
       "category": "industry",
       "url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
       "ok": true,
-      "count": 23,
+      "count": 22,
       "message": "正常"
     },
     {
@@ -4524,7 +4524,7 @@
       "category": "opensource",
       "url": "https://github.com/vllm-project/vllm/releases.atom",
       "ok": true,
-      "count": 8,
+      "count": 9,
       "message": "正常"
     },
     {

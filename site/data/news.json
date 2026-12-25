@@ -1,11 +1,33 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-25T13:58:18Z",
-  "last_success_at": "2026-12-25T13:58:18Z",
+  "last_attempt_at": "2026-12-25T19:54:05Z",
+  "last_success_at": "2026-12-25T19:54:05Z",
   "status": "ok",
   "successful_sources": 17,
   "total_sources": 17,
   "items": [
+    {
+      "id": "4b6112b119236b14fb53",
+      "title": "b13712",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13712",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-25T16:09:59Z",
+      "summary": "opencl : use subgroups for 128-wide max pooling ( #35794 ) Assisted-by: OpenAI Dot (Rui) Signed-off-by: huadeng408 ieeepyc@163.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86815079 macOS/iOS: macOS Apple Silicon (arm64) macOS Ap…",
+      "date_type": "updated"
+    },
+    {
+      "id": "490e80f2135cde6dad6d",
+      "title": "b13711",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13711",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-25T14:47:07Z",
+      "summary": "gemma4: keep per-layer input embeddings contiguous for multi-device s…",
+      "date_type": "updated"
+    },
     {
       "id": "ffe6db58d84e6bd30132",
       "title": "Jensen Huang and the dark side of the founder myth",
@@ -1371,6 +1393,18 @@
       "date_type": "updated"
     },
     {
+      "id": "08ed59069cfeaab78a58",
+      "title": "新模型：inclusionAI/Ling-3.3-flash",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "source": "Hugging Face · Models",
+      "source_id": "hf-models",
+      "category": "opensource",
+      "published_at": "2026-12-24T06:30:25Z",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：150",
+      "item_type": "model",
+      "date_type": "created"
+    },
+    {
       "id": "d35295f4858b40757c15",
       "title": "b13683",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13683",
@@ -2258,7 +2292,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-22T20:35:24Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：249",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：257",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2721,7 +2755,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-21T21:54:26Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：452",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：461",
       "item_type": "model",
       "date_type": "created"
     },
@@ -3108,39 +3142,6 @@
       "category": "opensource",
       "published_at": "2026-12-21T08:20:57Z",
       "summary": "Add MoE Cache Warmup ( #35301 ) Adds a warmup to populate the MoE cache during model load. Enabled by default, disabled with env LLAMA_MOE_CACHE_WARMUP=0 Prevents first requests from prompt processing with empty cache, improving E2E TTFT significantly with longer prompts. Assist…",
-      "date_type": "updated"
-    },
-    {
-      "id": "0b28e0090e34cab2642d",
-      "title": "b13564",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13564",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-21T07:49:22Z",
-      "summary": "server : allocate VRAM for mmproj with --moe-cache-fit and --fit off …",
-      "date_type": "updated"
-    },
-    {
-      "id": "0e4a5f521b4b7157c454",
-      "title": "b13562",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13562",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-21T07:01:09Z",
-      "summary": "opencl: spread the decode GEMV workgroups over the resident slots ( #35326 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84439575 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCF…",
-      "date_type": "updated"
-    },
-    {
-      "id": "5ee83512e4239bc42b85",
-      "title": "b13561",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13561",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-21T06:44:52Z",
-      "summary": "opencl: add MUL_MAT_ID support for IQ experts, with an int8 dot prefill GEMM for iq4_xs ( #34622 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84434418 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI ena…",
       "date_type": "updated"
     },
     {
@@ -4425,7 +4426,7 @@
       "category": "official",
       "url": "https://deepmind.google/blog/rss.xml",
       "ok": true,
-      "count": 21,
+      "count": 20,
       "message": "正常"
     },
     {

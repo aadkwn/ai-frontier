@@ -1,11 +1,33 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-25T06:13:30Z",
-  "last_success_at": "2026-12-25T06:13:30Z",
+  "last_attempt_at": "2026-12-25T13:58:18Z",
+  "last_success_at": "2026-12-25T13:58:18Z",
   "status": "ok",
   "successful_sources": 17,
   "total_sources": 17,
   "items": [
+    {
+      "id": "ffe6db58d84e6bd30132",
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "source": "The Verge AI",
+      "source_id": "the-verge",
+      "category": "industry",
+      "published_at": "2026-12-25T12:00:00Z",
+      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resignin…",
+      "date_type": "published"
+    },
+    {
+      "id": "c65fdced01abb5267a56",
+      "title": "v0.36.0",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+      "source": "GitHub · vLLM",
+      "source_id": "github-vllm",
+      "category": "opensource",
+      "published_at": "2026-12-25T10:21:27Z",
+      "summary": "v0.36.0 Highlights This release features 1,055 commits from 427 contributors (107 new)! New models & multimodal support : Qwen4 MoE across NVIDIA, AMD ROCm, and Intel XPU with RedHat NVFP4 and DGX Spark recipes ( #71659 , #71866 , #60650 , #74366 ); Amazon-FMR Ergo on NVIDIA and…",
+      "date_type": "updated"
+    },
     {
       "id": "efd05a6b3e0e52752d39",
       "title": "b13710",
@@ -1072,17 +1094,6 @@
       "published_at": "2026-12-24T22:32:42Z",
       "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
       "date_type": "published"
-    },
-    {
-      "id": "c65fdced01abb5267a56",
-      "title": "v0.36.0",
-      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
-      "source": "GitHub · vLLM",
-      "source_id": "github-vllm",
-      "category": "opensource",
-      "published_at": "2026-12-24T22:26:14Z",
-      "summary": "[CI/Build] Mirror release images to the Hugging Face container regist…",
-      "date_type": "updated"
     },
     {
       "id": "3dd70a7074f779b758de",
@@ -2247,7 +2258,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-22T20:35:24Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：240",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：249",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2710,7 +2721,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-21T21:54:26Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：442",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：452",
       "item_type": "model",
       "date_type": "created"
     },
@@ -3782,17 +3793,6 @@
       "date_type": "published"
     },
     {
-      "id": "a12bc9dd0fdde736c93c",
-      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-12-17T15:21:16Z",
-      "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
-      "date_type": "published"
-    },
-    {
       "id": "5780ebee5f59eacf55d8",
       "title": "What artists taught us about creative tools in 2026",
       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
@@ -4425,7 +4425,7 @@
       "category": "official",
       "url": "https://deepmind.google/blog/rss.xml",
       "ok": true,
-      "count": 23,
+      "count": 21,
       "message": "正常"
     },
     {

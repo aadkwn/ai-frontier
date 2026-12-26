@@ -1,11 +1,33 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-26T06:01:23Z",
-  "last_success_at": "2026-12-26T06:01:23Z",
+  "last_attempt_at": "2026-12-26T13:16:07Z",
+  "last_success_at": "2026-12-26T13:16:07Z",
   "status": "ok",
   "successful_sources": 17,
   "total_sources": 17,
   "items": [
+    {
+      "id": "96eb1a7c274ad0508669",
+      "title": "b13721",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13721",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-26T10:05:56Z",
+      "summary": "sycl: enable XMX ESIMD kernels on Panther Lake and Wildcat Lake ( #35073 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/87056632 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFra…",
+      "date_type": "updated"
+    },
+    {
+      "id": "dd564fa8798c93d84b40",
+      "title": "b13720",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13720",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-26T08:51:51Z",
+      "summary": "sycl: remove the buffer reset hook ( #35122 )",
+      "date_type": "updated"
+    },
     {
       "id": "38be6131288db66923b6",
       "title": "b13719",
@@ -1488,7 +1510,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-24T06:30:25Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：237",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：288",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2175,6 +2197,18 @@
       "date_type": "published"
     },
     {
+      "id": "6fee9f7a74c5e0a7ddff",
+      "title": "新模型：Eas00000n/RepressedMouse",
+      "url": "https://huggingface.co/Eas00000n/RepressedMouse",
+      "source": "Hugging Face · Models",
+      "source_id": "hf-models",
+      "category": "opensource",
+      "published_at": "2026-12-23T10:00:30Z",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：189",
+      "item_type": "model",
+      "date_type": "created"
+    },
+    {
       "id": "440166e65a60901c6851",
       "title": "b13649",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13649",
@@ -2380,7 +2414,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-22T20:35:24Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：265",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：269",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2843,7 +2877,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-21T21:54:26Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：478",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：481",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2901,6 +2935,18 @@
       "published_at": "2026-12-21T20:48:46Z",
       "summary": "moe-cache : avoid double-counting speculative pages on Apple ( #34961 ) llama : avoid double-counting speculative pages in Apple MoE cache memory check On macOS and iOS, vm_statistics64.free_count already includes vm_statistics64.speculative_count (see <mach/vm_statistics.h>). S…",
       "date_type": "updated"
+    },
+    {
+      "id": "fc2d08a596b05dca4e8d",
+      "title": "新模型：KamilPyc/gemma-4-E2B-skyfall-coreai",
+      "url": "https://huggingface.co/KamilPyc/gemma-4-E2B-skyfall-coreai",
+      "source": "Hugging Face · Models",
+      "source_id": "hf-models",
+      "category": "opensource",
+      "published_at": "2026-12-21T20:41:46Z",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：187",
+      "item_type": "model",
+      "date_type": "created"
     },
     {
       "id": "6bd8d134b36516b1a812",
@@ -3002,39 +3048,6 @@
       "date_type": "published"
     },
     {
-      "id": "d72ef15027dcc77681b4",
-      "title": "b13580",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13580",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-21T17:31:06Z",
-      "summary": "chat : token aware muse glimmer/spark parser ( #35283 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84716644 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubunt…",
-      "date_type": "updated"
-    },
-    {
-      "id": "f04ec6c45209908409aa",
-      "title": "b13579",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13579",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-21T17:17:03Z",
-      "summary": "vulkan: fix BF16 matmul CI regressions ( #35244 ) vulkan: fix BF16 matmul CI regressions Restrict fused MoE chains to F32 intermediates and output. Brace the matmul push-constant union initializers for Clang. Assisted-by: Codex vulkan: check batch alignment for F16 and BF16 matm…",
-      "date_type": "updated"
-    },
-    {
-      "id": "52890464b930b8e67fe1",
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "source": "Hugging Face Blog",
-      "source_id": "hf-blog",
-      "category": "opensource",
-      "published_at": "2026-12-21T17:08:49Z",
-      "summary": "",
-      "date_type": "published"
-    },
-    {
       "id": "8523379bf222734e630c",
       "title": "Earendil releases Pi Roam, an open source agentic operating system",
       "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
@@ -3055,17 +3068,6 @@
       "published_at": "2026-12-21T16:42:11Z",
       "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
       "date_type": "published"
-    },
-    {
-      "id": "f01f455a91ffe4369138",
-      "title": "b13578",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13578",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-21T16:17:41Z",
-      "summary": "llama : remove redundant DFlash2 copies and repeats ( #35371 ) Replace temporary contiguous copies with strided tensor views in DFlash2 convolution. Use GGML broadcasting for selector operations instead of explicitly repeating tensors, reducing temporary allocations, memory traf…",
-      "date_type": "updated"
     },
     {
       "id": "71e961dcc15b7cd5546b",

@@ -1,11 +1,44 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-26T18:12:26Z",
-  "last_success_at": "2026-12-26T18:12:26Z",
+  "last_attempt_at": "2026-12-26T21:56:52Z",
+  "last_success_at": "2026-12-26T21:56:52Z",
   "status": "ok",
   "successful_sources": 17,
   "total_sources": 17,
   "items": [
+    {
+      "id": "0f9f14b037ed8a615b88",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-26T21:30:32Z",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "date_type": "published"
+    },
+    {
+      "id": "bf152e0f66e2b4df6eb4",
+      "title": "b13723",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13723",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-26T18:55:49Z",
+      "summary": "vulkan: use one subgroup reduction per token in GATED_DELTA_NET ( #35618 ) The state update of a token is s' = g s + k delta, where delta needs sum(g s k), and the attention output is sum(q s'). The shader reduced the two sums one after the other. Since sum(q s') = sum(g s q) + …",
+      "date_type": "updated"
+    },
+    {
+      "id": "4323d7f063e522b22042",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-26T18:25:12Z",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "date_type": "published"
+    },
     {
       "id": "b8291cd36851a3015379",
       "title": "b13722",
@@ -1521,7 +1554,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-24T06:30:25Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：316",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：337",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2215,7 +2248,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-23T10:00:30Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：190",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：201",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2425,7 +2458,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-22T20:35:24Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：274",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：283",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2888,7 +2921,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-21T21:54:26Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：497",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：509",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2955,7 +2988,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-21T20:41:46Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：190",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：203",
       "item_type": "model",
       "date_type": "created"
     },
@@ -3012,17 +3045,6 @@
       "category": "industry",
       "published_at": "2026-12-21T18:13:37Z",
       "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
-      "date_type": "published"
-    },
-    {
-      "id": "67626c11204e8ab4f9de",
-      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "source": "Hugging Face Blog",
-      "source_id": "hf-blog",
-      "category": "opensource",
-      "published_at": "2026-12-21T18:12:39Z",
-      "summary": "",
       "date_type": "published"
     },
     {
@@ -3738,28 +3760,6 @@
       "category": "industry",
       "published_at": "2026-12-17T18:00:31Z",
       "summary": "The same model powering Muse's voice interactions is now available to developers.",
-      "date_type": "published"
-    },
-    {
-      "id": "0cdb6ac63772f77f75a7",
-      "title": "Claude will now let you trigger tasks and write emails by voice",
-      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-12-17T18:00:08Z",
-      "summary": "Claude can also now live translate a conversation with another person.",
-      "date_type": "published"
-    },
-    {
-      "id": "aa3ea7c82288f40e2443",
-      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-12-17T17:42:57Z",
-      "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
       "date_type": "published"
     },
     {

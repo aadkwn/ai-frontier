@@ -1,11 +1,66 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-25T19:54:05Z",
-  "last_success_at": "2026-12-25T19:54:05Z",
+  "last_attempt_at": "2026-12-26T00:06:53Z",
+  "last_success_at": "2026-12-26T00:06:53Z",
   "status": "ok",
   "successful_sources": 17,
   "total_sources": 17,
   "items": [
+    {
+      "id": "87f4bdf9d2feed4dad5a",
+      "title": "b13716",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13716",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-26T00:03:34Z",
+      "summary": "sycl: pack short rows into one work-group for contiguous CONCAT along…",
+      "date_type": "updated"
+    },
+    {
+      "id": "8958ebe10e9cbdd43af0",
+      "title": "b13715",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13715",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-25T23:39:04Z",
+      "summary": "opencl : add F32 POOL_1D support ( #35878 )",
+      "date_type": "updated"
+    },
+    {
+      "id": "fb66b7d2b18afd171836",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-25T23:25:29Z",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "date_type": "published"
+    },
+    {
+      "id": "cc5266521a684529d168",
+      "title": "b13714",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13714",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-25T21:49:59Z",
+      "summary": "opencl: optimization of Qwen4 prefill and narrow-batch matmuls on Adreno GPUs ( #35464 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86897117 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISA…",
+      "date_type": "updated"
+    },
+    {
+      "id": "92005075c00bdfaabdd1",
+      "title": "b13713",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13713",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-25T20:45:57Z",
+      "summary": "vulkan: cast bfloat16_t to float in flash_attn_cm1.comp ( #35710 ) Fixes #35680 Assisted-by: Antigravity Co-authored-by: mikejinhua mikejinhua@hotmail.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86880566 macOS/iOS: macOS Apple …",
+      "date_type": "updated"
+    },
     {
       "id": "4b6112b119236b14fb53",
       "title": "b13712",
@@ -1400,7 +1455,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-24T06:30:25Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：150",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：193",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2292,7 +2347,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-22T20:35:24Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：257",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：261",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2755,7 +2810,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-21T21:54:26Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：461",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：469",
       "item_type": "model",
       "date_type": "created"
     },
@@ -3057,17 +3112,6 @@
       "date_type": "updated"
     },
     {
-      "id": "58dd1e20648cf74dc5ab",
-      "title": "b13571",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13571",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-21T14:06:16Z",
-      "summary": "server : guard router requests against eviction and separate child cleanup from model status ( #35268 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84620212 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiA…",
-      "date_type": "updated"
-    },
-    {
       "id": "9935b53850acd7226995",
       "title": "Introducing OpenAI Voyager",
       "url": "https://openai.com/index/voyager",
@@ -3090,28 +3134,6 @@
       "date_type": "published"
     },
     {
-      "id": "feeae6646f25763f9411",
-      "title": "b13569",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13569",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-21T13:15:40Z",
-      "summary": "cuda : fix nvcc build with GCC AMX intrinsics ( #34991 ) Assisted-by: Codex Co-authored-by: Christoph Schmidt-Hieber 1213633+neurodroid@users.noreply.github.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84599539 macOS/iOS: macOS …",
-      "date_type": "updated"
-    },
-    {
-      "id": "ddffa51a77ed32c71cc6",
-      "title": "b13568",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13568",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-21T13:01:09Z",
-      "summary": "ggml : forward graph_optimize through meta backend ( #35367 ) ggml : forward graph_optimize through meta backend Forward graph_optimize from ggml_backend_meta to the underlying simple backend when all wrapped simple backends share the same implementation. Two supporting changes …",
-      "date_type": "updated"
-    },
-    {
       "id": "d38cc4fdf18feafc4e4f",
       "title": "“The answer is no”: What comes next after Americans voted against data centers?",
       "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
@@ -3132,17 +3154,6 @@
       "published_at": "2026-12-21T12:00:00Z",
       "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Ear…",
       "date_type": "published"
-    },
-    {
-      "id": "88d732848357845657a0",
-      "title": "b13563",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13563",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-21T08:20:57Z",
-      "summary": "Add MoE Cache Warmup ( #35301 ) Adds a warmup to populate the MoE cache during model load. Enabled by default, disabled with env LLAMA_MOE_CACHE_WARMUP=0 Prevents first requests from prompt processing with empty cache, improving E2E TTFT significantly with longer prompts. Assist…",
-      "date_type": "updated"
     },
     {
       "id": "446ffdd3202a17c57ae8",
@@ -3780,17 +3791,6 @@
       "category": "official",
       "published_at": "2026-12-17T17:00:00Z",
       "summary": "",
-      "date_type": "published"
-    },
-    {
-      "id": "1469eee7245802b591ff",
-      "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
-      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-12-17T17:00:00Z",
-      "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
       "date_type": "published"
     },
     {

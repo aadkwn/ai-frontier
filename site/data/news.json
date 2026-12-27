@@ -1,11 +1,66 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-27T08:55:22Z",
-  "last_success_at": "2026-12-27T08:55:22Z",
-  "status": "ok",
-  "successful_sources": 17,
+  "last_attempt_at": "2026-12-27T16:16:54Z",
+  "last_success_at": "2026-12-27T16:16:54Z",
+  "status": "partial",
+  "successful_sources": 16,
   "total_sources": 17,
   "items": [
+    {
+      "id": "7bc588e1e4b713aebcca",
+      "title": "b13733",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13733",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-27T15:01:05Z",
+      "summary": "llama : opt-in BF16 activations ( --act-type bf16 ) ( #33975 ) llama : build the reserve graph in graph_build_reserve, without the scheduler llama : add type_act for BF16 activations, used for llama when the devices support it llama : BF16 activations for qwen35 and qwen35moe, w…",
+      "date_type": "updated"
+    },
+    {
+      "id": "50e6cf5c15174e86cd16",
+      "title": "b13732",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13732",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-27T14:39:30Z",
+      "summary": "CUDA: add mul_mat kernels for skinny matrices at few columns ( #36014 ) CUDA: add mul_mat kernels for skinny BF16/F16/F32 matrices at few columns MMVF reads 4 bytes per thread and step and uses one block per weight row, which leaves too few bytes in flight for matrices with few …",
+      "date_type": "updated"
+    },
+    {
+      "id": "63aabdc2bdba61e4fc7c",
+      "title": "b13734: CUDA: workaround for unroll bug in nvcc < = 12.6 (#36042)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13734",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-27T13:49:43Z",
+      "summary": "On CUDA <= 12.6 (fixed in CUDA 12.8), cudafe++ drops #pragma unroll on a loop when it immediately follows a discarded last branch of an if constexpr. Insert a no-op (void) 0; statement between if constexpr and #pragma unroll at all affected sites in ggml-cuda.",
+      "date_type": "updated"
+    },
+    {
+      "id": "92a3bf6916b3137818f2",
+      "title": "b13731",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13731",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-27T12:30:24Z",
+      "summary": "CUDA: use strided batched GEMM for MUL_MAT broadcast across dim 3 ( #35989 ) CUDA: use strided batched GEMM for MUL_MAT broadcast across dim 3 When the batch pointers are not 16-byte aligned, a batched MUL_MAT with broadcast runs one cublasGemmEx per matrix ( #35567 ). With src0…",
+      "date_type": "updated"
+    },
+    {
+      "id": "eaa898cdf9357b4298e0",
+      "title": "b13730",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13730",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-27T11:33:35Z",
+      "summary": "sycl: overlap K/V staging with compute in the DPAS decode FA kernel (…",
+      "date_type": "updated"
+    },
     {
       "id": "7d0dad569e978e7225cf",
       "title": "b13729",
@@ -1620,7 +1675,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-24T06:30:25Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：395",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：410",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2314,7 +2369,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-23T10:00:30Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：220",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：221",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2524,7 +2579,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-22T20:35:24Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：314",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：318",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2844,7 +2899,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-22T08:24:24Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：139",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：152",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2868,61 +2923,6 @@
       "category": "opensource",
       "published_at": "2026-12-22T04:29:44Z",
       "summary": "cuda : tile ssm_conv_state fusion along tokens for prompt batches ( #34386 ) Assisted-by: YouCoded Assistant Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84975031 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, Kl…",
-      "date_type": "updated"
-    },
-    {
-      "id": "be76d5d60787e355f0c9",
-      "title": "b13595",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13595",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-22T02:43:26Z",
-      "summary": "opencl : route Q4_0 and Q8_0 views through dequant-to-f16 in MUL_MAT ( #35441 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84938442 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS …",
-      "date_type": "updated"
-    },
-    {
-      "id": "fec76ddfcae7f8598610",
-      "title": "b13594",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13594",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-22T02:31:17Z",
-      "summary": "opencl : follow view_src in Q4_0 and Q8_0 get_tensor ( #35439 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84932885 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linu…",
-      "date_type": "updated"
-    },
-    {
-      "id": "81e2a6c97e152925890b",
-      "title": "b13593",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13593",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-22T02:15:27Z",
-      "summary": "opencl: add MoE q4_1/q5_0/q5_1/q5_k dp4a bin kernels' host side changes ( #33640 ) The bin kernels will be added in the coming QPM releases. Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84926668 macOS/iOS: macOS Apple Silicon (arm64…",
-      "date_type": "updated"
-    },
-    {
-      "id": "14d3721743223070d0a2",
-      "title": "b13591",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13591",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-22T01:58:02Z",
-      "summary": "opencl : cache flash-attention programs on disk ( #31484 ) opencl : cache flash-attention programs on disk opencl : remember flash-attention work-group rejections A kernel that compiles and then fails its work-group check (\"will fall back\") was rebuilt on every launch. Record th…",
-      "date_type": "updated"
-    },
-    {
-      "id": "b6e0181c84aeb4d698fa",
-      "title": "b13590",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13590",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-22T01:32:57Z",
-      "summary": "opencl: support contiguous f32 leaky relu ( #34465 ) Refs #14909 Assisted-by: ChatGPT Co-authored-by: huadeng408 172122604+huadeng408@users.noreply.github.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/84911064 macOS/iOS: macOS Ap…",
       "date_type": "updated"
     },
     {
@@ -4426,9 +4426,9 @@
       "name": "Google DeepMind",
       "category": "official",
       "url": "https://deepmind.google/blog/rss.xml",
-      "ok": true,
-      "count": 19,
-      "message": "正常"
+      "ok": false,
+      "count": 0,
+      "message": "not well-formed (invalid token): line 1, column 0"
     },
     {
       "id": "google-ai",

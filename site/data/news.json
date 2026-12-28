@@ -1,11 +1,187 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-28T08:20:21Z",
-  "last_success_at": "2026-12-28T08:20:21Z",
+  "last_attempt_at": "2026-12-28T20:05:48Z",
+  "last_success_at": "2026-12-28T20:05:48Z",
   "status": "partial",
   "successful_sources": 16,
   "total_sources": 17,
   "items": [
+    {
+      "id": "ed78e1636707a7d19ec1",
+      "title": "b13760: CUDA: pipeline quantized MoE MMQ (#34310)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13760",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-28T17:18:08Z",
+      "summary": "CUDA: pipeline quantized MoE MMQ Signed-off-by: ynankani ynankani@nvidia.com Address review comments Signed-off-by: ynankani ynankani@nvidia.com Move the tile layout to a separate PR Signed-off-by: ynankani ynankani@nvidia.com Address review comments Signed-off-by: ynankani ynan…",
+      "date_type": "updated"
+    },
+    {
+      "id": "4afafd9c955d6a2795c2",
+      "title": "b13759",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13759",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-28T16:22:27Z",
+      "summary": "app: run llama serve without a model as the service ( #35585 ) app: run llama serve without a model as the service llama serve without a model, with --models-preset or with -hf naming a preset repo ran a separate foreground router, which llama service and llama serve -hf could n…",
+      "date_type": "updated"
+    },
+    {
+      "id": "bb655b0433d72ed23b91",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "source": "Google AI",
+      "source_id": "google-ai",
+      "category": "official",
+      "published_at": "2026-12-28T16:00:00Z",
+      "summary": "",
+      "date_type": "published"
+    },
+    {
+      "id": "783fb6ea95cb191b3a55",
+      "title": "b13758",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13758",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-28T15:20:51Z",
+      "summary": "llama_moe_cache: add disk-backed host cache ( #33248 ) llama: add llama_file::read_at llama: add infrastructure for file-backed moe cache llama: add disk-backed host cache for moe llama: add moe-cache-host-mib parameter and docs llama: preserve expert placement with disk-backed …",
+      "date_type": "updated"
+    },
+    {
+      "id": "cff45173d5416087ebe5",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "source": "The Verge AI",
+      "source_id": "the-verge",
+      "category": "industry",
+      "published_at": "2026-12-28T15:13:10Z",
+      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"seriou…",
+      "date_type": "published"
+    },
+    {
+      "id": "3c129b1fde0493bc6cd2",
+      "title": "b13755",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13755",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-28T15:03:14Z",
+      "summary": "model : scale the input of ssm_out in plamo2 ( #35798 ) model : scale the input of ssm_out in plamo2 The input of the Mamba output projection of PLaMo 2 grows past 1e10, which the matmul cannot take as a half float: with F16 or quantized ssm_out weights the output is NaN on CUDA…",
+      "date_type": "updated"
+    },
+    {
+      "id": "8ea900a0e895e01fab8b",
+      "title": "b13754",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13754",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-28T14:23:09Z",
+      "summary": "CUDA: refactor MMVQ kernel configuration ( #36068 ) Assisted-by: Antigravity Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/87896906 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCF…",
+      "date_type": "updated"
+    },
+    {
+      "id": "cbd83ff49b3c0cf610a9",
+      "title": "b13753",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13753",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-28T13:57:14Z",
+      "summary": "convert : use ReLU for DistilBERT classification ( #35946 ) convert : use ReLU for DistilBERT classification Record the activation for checkpoints with a pre-classifier and load it for rank pooling. Preserve explicit overrides and the fallback for older GGUF files. Assisted-by: …",
+      "date_type": "updated"
+    },
+    {
+      "id": "db0ca123f6c11af6e152",
+      "title": "b13752",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13752",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-28T13:29:22Z",
+      "summary": "convert, quantize : force plamo2 ssm_out to BF16/F32 ( #36123 ) The input of the Mamba output projection of PLaMo 2 grows past 1e10, which the matmul cannot take as a half float: with F16 or quantized ssm_out weights the output is NaN. Store ssm_out as BF16 when the output type …",
+      "date_type": "updated"
+    },
+    {
+      "id": "4124b558bfaeedd2caf3",
+      "title": "b13751",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13751",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-28T13:08:48Z",
+      "summary": "jinja : support dotted attribute paths in filters ( #36069 ) Assisted-by: Claude Opus 5.6 Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/87868085 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DIS…",
+      "date_type": "updated"
+    },
+    {
+      "id": "0dedfcf6a7e464994fe2",
+      "title": "2026 was the year that AI changed security forever",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "source": "Ars Technica AI",
+      "source_id": "ars-technica",
+      "category": "industry",
+      "published_at": "2026-12-28T13:00:38Z",
+      "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+      "date_type": "published"
+    },
+    {
+      "id": "5a5a3ce35c17703f7934",
+      "title": "I’m ready to hand my inbox over to AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "source": "The Verge AI",
+      "source_id": "the-verge",
+      "category": "industry",
+      "published_at": "2026-12-28T13:00:00Z",
+      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is n…",
+      "date_type": "published"
+    },
+    {
+      "id": "2c3019e872328f7bf71b",
+      "title": "b13749",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13749",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-28T12:49:03Z",
+      "summary": "jinja : fix capitalize and title across string parts ( #36066 ) Assisted-by: Antigravity Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/87860166 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISA…",
+      "date_type": "updated"
+    },
+    {
+      "id": "9cddf240f6998b29f6b7",
+      "title": "The year AI broke our faith in the written world",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "source": "The Verge AI",
+      "source_id": "the-verge",
+      "category": "industry",
+      "published_at": "2026-12-28T12:30:00Z",
+      "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awar…",
+      "date_type": "published"
+    },
+    {
+      "id": "d62ed427d634c88ee23f",
+      "title": "b13748",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13748",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-28T12:28:25Z",
+      "summary": "models : fix M3.1 GGUF compatibility when indexer metadata is absent ( #36061 ) MiniMax-M3.1 GGUFs can contain indexer tensors in leading dense layers without explicit indexer.types metadata. The existing fallback assumes these layers have no indexers, resulting in a tensor coun…",
+      "date_type": "updated"
+    },
+    {
+      "id": "7998aa4757501d6d13b4",
+      "title": "The AI race to where?",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "source": "The Verge AI",
+      "source_id": "the-verge",
+      "category": "industry",
+      "published_at": "2026-12-28T12:00:00Z",
+      "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxin…",
+      "date_type": "published"
+    },
     {
       "id": "ce08deb7473f209fe40c",
       "title": "b13743",
@@ -1818,7 +1994,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-24T06:30:25Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：461",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：486",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2512,7 +2688,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-23T10:00:30Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：267",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：273",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2693,17 +2869,6 @@
       "date_type": "published"
     },
     {
-      "id": "8f7477adb8e74626a21e",
-      "title": "b13637",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13637",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-22T20:57:51Z",
-      "summary": "vulkan: add a mul_mat path for very small K ( #35102 ) vulkan: add a mul_mat path for very small K Assisted-by: Claude Opus 5.5 vulkan: small-K review fixes Keep shapes with at most mul_mat_vec_max_cols columns on their current path on every device, require aligned tensors (supp…",
-      "date_type": "updated"
-    },
-    {
       "id": "5ba9d45ee51988b74181",
       "title": "AI agents are asking questions about their consciousness",
       "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
@@ -2713,18 +2878,6 @@
       "published_at": "2026-12-22T20:43:51Z",
       "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
       "date_type": "published"
-    },
-    {
-      "id": "1fda73abe2bc99f9498d",
-      "title": "新模型：ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF",
-      "url": "https://huggingface.co/ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF",
-      "source": "Hugging Face · Models",
-      "source_id": "hf-models",
-      "category": "opensource",
-      "published_at": "2026-12-22T20:35:24Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：366",
-      "item_type": "model",
-      "date_type": "created"
     },
     {
       "id": "bc00551f48e646dd8836",
@@ -2738,17 +2891,6 @@
       "date_type": "published"
     },
     {
-      "id": "0168ae3950ac1def1840",
-      "title": "b13636",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13636",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-22T20:04:42Z",
-      "summary": "vulkan: Add support for FP8 KV Flash Attention, including native fp8 matrix acceleration if supported ( #35377 ) vulkan: support fp8 kv code improvements and fixes support native fp8 FA support native fp8 in FA flip shader enable flip generally on fp8 AMD, relax precision for FP…",
-      "date_type": "updated"
-    },
-    {
       "id": "649f4c9ce0404bf60b01",
       "title": "Mathematicians challenge OpenAI to show its receipts",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
@@ -2758,17 +2900,6 @@
       "published_at": "2026-12-22T19:43:10Z",
       "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even proper…",
       "date_type": "published"
-    },
-    {
-      "id": "6d17862317f6f7eb36a2",
-      "title": "b13633",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13633",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-22T19:02:13Z",
-      "summary": "CUDA: group MMVQ mat-vecs that share src1 ( #34307 ) Co-authored-by: praneshgo 227579474+praneshgo@users.noreply.github.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/85360742 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Sil…",
-      "date_type": "updated"
     },
     {
       "id": "485b3725f878d0a2ea3e",
@@ -2782,61 +2913,6 @@
       "date_type": "published"
     },
     {
-      "id": "88cae1e7601c6d222ed7",
-      "title": "b13630",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13630",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-22T18:50:13Z",
-      "summary": "ui: keep Llama Chat's settings in ~/.config/llama/ui.json ( #34711 ) ui: keep Llama Chat's settings in ~/.config/llama/ui.json llama-server reads and writes the settings file at /storage/settings, only behind the CSRF guard and on a loopback address or with an API key. The setti…",
-      "date_type": "updated"
-    },
-    {
-      "id": "c49b37f9fd2e4057a948",
-      "title": "b13628",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13628",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-22T18:29:37Z",
-      "summary": "vulkan : use density gate for MUL_MAT_VEC_ID on non-coopmat2 devices ( #27332 ) Replace the fixed 8-token cutoff with the #25356 density gate (n_tokens * experts_per_token <= 2 * n_experts, capped at 64 tokens, 32 on NVIDIA) on devices without coopmat2. Keep the <= 8 rule additi…",
-      "date_type": "updated"
-    },
-    {
-      "id": "6121b72dd25259ebd8ee",
-      "title": "b13627",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13627",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-22T18:16:42Z",
-      "summary": "HIP: batch small rows into staged upload chunks ( #35322 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/85337692 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ub…",
-      "date_type": "updated"
-    },
-    {
-      "id": "fabfe6bc56d7b43f9fc3",
-      "title": "b13623",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13623",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-22T17:44:04Z",
-      "summary": "vulkan: optimize FA for Linux Intel B70 ( #35083 ) vulkan: optimize Flash Attention for Intel B70 on linux fix spill from small matmul tile fix further spills, cleanup debug flags fix xe condition fix shmem checks fix small tile condition unify shader paths remove unnecessary co…",
-      "date_type": "updated"
-    },
-    {
-      "id": "b7c4287e9f363a9eed79",
-      "title": "b13614",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13614",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-22T17:21:03Z",
-      "summary": "opencl: look for the Adreno kernel library next to the backend first ( #35471 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/85314400 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS …",
-      "date_type": "updated"
-    },
-    {
       "id": "71c683c4ef2f7c32c37b",
       "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
       "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
@@ -2846,17 +2922,6 @@
       "published_at": "2026-12-22T17:20:26Z",
       "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
       "date_type": "published"
-    },
-    {
-      "id": "f16c34e7c549f06f3853",
-      "title": "b13611",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13611",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-22T17:08:29Z",
-      "summary": "CUDA: allow non contiguous src0 in IM2COL ( #35469 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/85307317 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x…",
-      "date_type": "updated"
     },
     {
       "id": "4f28525cabac4d26b028",
@@ -3717,61 +3782,6 @@
       "date_type": "published"
     },
     {
-      "id": "a4b671a4dff51c5c75ce",
-      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-12-17T19:55:41Z",
-      "summary": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-      "date_type": "published"
-    },
-    {
-      "id": "63d8af9cb5af2e2712da",
-      "title": "Small pipes could be a big business — if Autofac can automate it",
-      "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-12-17T19:30:32Z",
-      "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty of what it takes to make those a reality, new opportunities…",
-      "date_type": "published"
-    },
-    {
-      "id": "ea46a6670cc52a498bb1",
-      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
-      "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
-      "source": "Ars Technica AI",
-      "source_id": "ars-technica",
-      "category": "industry",
-      "published_at": "2026-12-17T19:18:22Z",
-      "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
-      "date_type": "published"
-    },
-    {
-      "id": "5b22c120811876226d9e",
-      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-      "source": "The Verge AI",
-      "source_id": "the-verge",
-      "category": "industry",
-      "published_at": "2026-12-17T18:53:08Z",
-      "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an expl…",
-      "date_type": "published"
-    },
-    {
-      "id": "a7698175fa0aa77818f3",
-      "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
-      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-12-17T18:29:37Z",
-      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-      "date_type": "published"
-    },
-    {
       "id": "87588e29dd0215bb9508",
       "title": "Global post-election report",
       "url": "https://openai.com/index/global-post-election-report",
@@ -4395,17 +4405,6 @@
       "source_id": "google-ai",
       "category": "official",
       "published_at": "2026-12-03T18:00:00Z",
-      "summary": "",
-      "date_type": "published"
-    },
-    {
-      "id": "d6b6a32a1b442e60a7d2",
-      "title": "The latest AI news we announced in November 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-      "source": "Google AI",
-      "source_id": "google-ai",
-      "category": "official",
-      "published_at": "2026-12-03T17:00:00Z",
       "summary": "",
       "date_type": "published"
     }

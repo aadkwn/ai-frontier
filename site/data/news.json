@@ -1,11 +1,88 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-28T01:15:09Z",
-  "last_success_at": "2026-12-28T01:15:09Z",
-  "status": "ok",
-  "successful_sources": 17,
+  "last_attempt_at": "2026-12-28T08:20:21Z",
+  "last_success_at": "2026-12-28T08:20:21Z",
+  "status": "partial",
+  "successful_sources": 16,
   "total_sources": 17,
   "items": [
+    {
+      "id": "ce08deb7473f209fe40c",
+      "title": "b13743",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13743",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-28T06:38:25Z",
+      "summary": "CUDA: BF16 for the Inkling 2 SiTU and depth mix fusions ( #35361 ) CUDA: BF16 for the Inkling 2 SiTU and depth mix fusions model : BF16 activations for Inkling 2 Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/87726085 macOS/iOS: macOS…",
+      "date_type": "updated"
+    },
+    {
+      "id": "e5c806466098929eb465",
+      "title": "b13742",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13742",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-28T05:39:01Z",
+      "summary": "sycl: fix TIMESTEP_EMBEDDING padding for an odd dim ( #35998 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/87707365 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux…",
+      "date_type": "updated"
+    },
+    {
+      "id": "a732c60ca92ba35ebd4e",
+      "title": "b13741",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13741",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-28T03:29:47Z",
+      "summary": "opencl : fix build with GGML_OPENCL_USE_ADRENO_KERNELS=OFF ( #36000 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/87671453 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramewor…",
+      "date_type": "updated"
+    },
+    {
+      "id": "415ac2748ceb8c62e822",
+      "title": "b13740",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13740",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-28T03:13:20Z",
+      "summary": "sycl: add GGML_SYCL_DNN_DETERMINISTIC to request oneDNN deterministic matmul ( #35259 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/87667178 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISAB…",
+      "date_type": "updated"
+    },
+    {
+      "id": "d10134894808eb9bf2ab",
+      "title": "b13739",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13739",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-28T02:58:15Z",
+      "summary": "sycl: gdn fused prefill optimization ( #35005 ) Co-authored-by: cwriter cwriter@localhost Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/87662872 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DIS…",
+      "date_type": "updated"
+    },
+    {
+      "id": "c4831538c5b7e4d77cbc",
+      "title": "b13738",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13738",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-28T02:18:46Z",
+      "summary": "sycl: zero tensors without GGML_TENSOR_FLAG_COMPUTE in comm_allreduce_tensor ( #35716 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/87651125 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISAB…",
+      "date_type": "updated"
+    },
+    {
+      "id": "6dacea7abbba7a687717",
+      "title": "b13737",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13737",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-28T02:00:41Z",
+      "summary": "sycl: fuse the conv window when the state is read from the cache ( #35866 ) Co-authored-by: cwriter cwriter@localhost Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/87646213 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (…",
+      "date_type": "updated"
+    },
     {
       "id": "f3ab0954cf5b30b6be74",
       "title": "b13736",
@@ -13,8 +90,8 @@
       "source": "GitHub · llama.cpp",
       "source_id": "github-llamacpp",
       "category": "opensource",
-      "published_at": "2026-12-28T00:39:35Z",
-      "summary": "sycl: support non-contiguous inputs in ARGMAX, CROSS_ENTROPY_LOSS and…",
+      "published_at": "2026-12-28T01:41:19Z",
+      "summary": "sycl: support non-contiguous inputs in ARGMAX, CROSS_ENTROPY_LOSS and unary ops ( #35770 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/87641249 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DI…",
       "date_type": "updated"
     },
     {
@@ -1741,7 +1818,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-24T06:30:25Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：448",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：461",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2435,7 +2512,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-23T10:00:30Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：260",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：267",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2645,7 +2722,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-22T20:35:24Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：358",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：366",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2782,17 +2859,6 @@
       "date_type": "updated"
     },
     {
-      "id": "7e33308f0d8432005473",
-      "title": "b13608",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13608",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-22T16:48:24Z",
-      "summary": "fit : measure DFlash draft contexts, keep the draft ubatch in --moe-cache-fit ( #35189 ) fit : measure a paired draft context with the context of its target --fit and --moe-cache-fit measure the draft context by creating it alone, without allocating. The context of a draft model…",
-      "date_type": "updated"
-    },
-    {
       "id": "4f28525cabac4d26b028",
       "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
       "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
@@ -2802,17 +2868,6 @@
       "published_at": "2026-12-22T16:41:50Z",
       "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
       "date_type": "published"
-    },
-    {
-      "id": "26dfb8867d82aa18f5e9",
-      "title": "b13605",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13605",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-22T16:06:29Z",
-      "summary": "CUDA: use mma data layout for dp4a MMQ ( #35431 ) CUDA: use mma data layout for dp4a MMQ unify mma + dp4a functions refactor remove D2S6 MMQ src1 layout Use GCN on CDNA if GGML_HIP_NO_MMQ_MFMA Remove GGML_HIP_NO_MFMA Website: https://llama.app Attestations: https://github.com/gg…",
-      "date_type": "updated"
     },
     {
       "id": "83f1cdf14155f95e98bc",
@@ -2892,28 +2947,6 @@
       "date_type": "published"
     },
     {
-      "id": "7eca11f77ef5e9d4fe96",
-      "title": "b13604",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13604",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-22T11:51:32Z",
-      "summary": "vulkan : enable multi_add fusion without RTE fp16 support ( #34494 ) Assisted-by: Claude Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/85150501 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISA…",
-      "date_type": "updated"
-    },
-    {
-      "id": "996c6e0d849069b08b8d",
-      "title": "b13603",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13603",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-22T11:13:47Z",
-      "summary": "models: minimax-01: reject full_attention_interval=0 (divide-by-zero on GGUF load) ( #35489 ) Assisted-by: Muse Code Co-authored-by: richwomanbtc richwomanbtc@users.noreply.github.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/851…",
-      "date_type": "updated"
-    },
-    {
       "id": "cc1108cc3182595c3385",
       "title": "Meta Muses can now talk to each other",
       "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
@@ -2925,17 +2958,6 @@
       "date_type": "published"
     },
     {
-      "id": "d5a64a897327bd849f41",
-      "title": "b13602",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13602",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-22T10:12:53Z",
-      "summary": "llama : accept ACCEL devices for CPU layers in the fused op probe ( #35519 ) Signed-off-by: Aaron Teo aaron.teo1@ibm.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/85102531 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silico…",
-      "date_type": "updated"
-    },
-    {
       "id": "253530a76ce893de8e0c",
       "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
       "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
@@ -2945,29 +2967,6 @@
       "published_at": "2026-12-22T10:00:00Z",
       "summary": "A new system navigates fluctuating conditions to determine how hydrogen electrolyzers should ramp up or down, minimizing materials degradation.",
       "date_type": "published"
-    },
-    {
-      "id": "fd526924abd51f016ac7",
-      "title": "b13599",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13599",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-22T08:52:28Z",
-      "summary": "vulkan: enable the Xe flash attention prefill path on Alchemist dGPUs ( #34423 ) vulkan: enable the Xe flash attention prefill path on Alchemist dGPUs clean up code and comments, add mask flag to xe fa key Co-authored-by: Ruben Ortlam rortlam@redhat.com Website: https://llama.ap…",
-      "date_type": "updated"
-    },
-    {
-      "id": "ae26978d537588260db0",
-      "title": "新模型：inclusionAI/Agent-Venus-35BA3B",
-      "url": "https://huggingface.co/inclusionAI/Agent-Venus-35BA3B",
-      "source": "Hugging Face · Models",
-      "source_id": "hf-models",
-      "category": "opensource",
-      "published_at": "2026-12-22T08:24:24Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：198",
-      "item_type": "model",
-      "date_type": "created"
     },
     {
       "id": "f0d10c2831494cc6f6ac",
@@ -4426,9 +4425,9 @@
       "name": "Google DeepMind",
       "category": "official",
       "url": "https://deepmind.google/blog/rss.xml",
-      "ok": true,
-      "count": 19,
-      "message": "正常"
+      "ok": false,
+      "count": 0,
+      "message": "not well-formed (invalid token): line 1, column 0"
     },
     {
       "id": "google-ai",

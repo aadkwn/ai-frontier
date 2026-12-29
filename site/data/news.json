@@ -1,20 +1,141 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-28T20:05:48Z",
-  "last_success_at": "2026-12-28T20:05:48Z",
+  "last_attempt_at": "2026-12-29T03:00:36Z",
+  "last_success_at": "2026-12-29T03:00:36Z",
   "status": "partial",
   "successful_sources": 16,
   "total_sources": 17,
   "items": [
     {
+      "id": "1f75ac3bb8cb09d374b7",
+      "title": "b13792",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13792",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-29T00:17:38Z",
+      "summary": "opencl : fix flash attention on Intel GPUs with a context of 2048 or more ( #36129 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/88114481 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED…",
+      "date_type": "updated"
+    },
+    {
+      "id": "9a31239154e6db66db48",
+      "title": "b13791",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13791",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-29T00:01:10Z",
+      "summary": "kv-cache : keep all SWA cells with --swa-full for slot save/restore ( #34469 ) With --swa-full the SWA cache is full-size, but find_slot still recycles cells outside the window and state_write skips them, so a restored slot that diverges deeper than the window is fully re-proces…",
+      "date_type": "updated"
+    },
+    {
+      "id": "d94147547d8782dd98da",
+      "title": "b13789",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13789",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-28T23:32:09Z",
+      "summary": "llama : do not re-apply the RoPE magnitude factor on K-shift ( #36012 ) The cached K already carries attn_factor (and the YaRN mscale) from its first RoPE. build_rope_shift passed the same attn_factor/ext_factor again, so every shift scaled the kept keys once more (mscale^(N+1) …",
+      "date_type": "updated"
+    },
+    {
+      "id": "034a7f2338e318c4ab67",
+      "title": "b13774",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13774",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-28T23:09:11Z",
+      "summary": "hexagon: support permuted src0/dst in binary ops ( #35758 ) hexagon: support permuted src0/dst in binary ops opencl : use the general kernel for a non-contiguous src0 in mul/sub/div tests : derive the in-place op in test_bin_perm0 and add more permuted cases hex-kparams: fix dim…",
+      "date_type": "updated"
+    },
+    {
+      "id": "e23fa3292e357766d451",
+      "title": "b13773",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13773",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-28T22:49:05Z",
+      "summary": "vulkan: run ARGMAX as TOP_K with k = 1 ( #35992 ) vulkan: run ARGMAX as TOP_K with k = 1 when there are few rows The argmax shader uses one workgroup per row, so a few long rows leave most of the GPU idle. The TOP_K tournament spreads each row over many workgroups. Use it when t…",
+      "date_type": "updated"
+    },
+    {
+      "id": "107c36ddee9dc6cb5720",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-28T22:30:28Z",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "date_type": "published"
+    },
+    {
+      "id": "9741696af58b47f19f72",
+      "title": "b13782",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13782",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-28T22:08:45Z",
+      "summary": "metal : rebuild and score the fa-vec table from archived sweep logs (…",
+      "date_type": "updated"
+    },
+    {
+      "id": "e12edf2c8831de595906",
+      "title": "b13762",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13762",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-28T22:06:19Z",
+      "summary": "model: Support MiniCPM-o 5.5 (text and vision) ( #35686 ) gguf-py : add MiniCPM-o 5.5 tensor names and projector type Signed-off-by: geo-ghost geo_ghost@icloud.com conversion : add MiniCPM-o 5.5 text and vision converters Signed-off-by: geo-ghost geo_ghost@icloud.com mtmd : add …",
+      "date_type": "updated"
+    },
+    {
+      "id": "018aafb49a16e42e3851",
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-28T21:27:00Z",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "date_type": "published"
+    },
+    {
       "id": "ed78e1636707a7d19ec1",
-      "title": "b13760: CUDA: pipeline quantized MoE MMQ (#34310)",
+      "title": "b13760",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13760",
       "source": "GitHub · llama.cpp",
       "source_id": "github-llamacpp",
       "category": "opensource",
-      "published_at": "2026-12-28T17:18:08Z",
-      "summary": "CUDA: pipeline quantized MoE MMQ Signed-off-by: ynankani ynankani@nvidia.com Address review comments Signed-off-by: ynankani ynankani@nvidia.com Move the tile layout to a separate PR Signed-off-by: ynankani ynankani@nvidia.com Address review comments Signed-off-by: ynankani ynan…",
+      "published_at": "2026-12-28T20:46:08Z",
+      "summary": "CUDA: pipeline quantized MoE MMQ ( #34310 ) CUDA: pipeline quantized MoE MMQ Signed-off-by: ynankani ynankani@nvidia.com Address review comments Signed-off-by: ynankani ynankani@nvidia.com Move the tile layout to a separate PR Signed-off-by: ynankani ynankani@nvidia.com Address …",
+      "date_type": "updated"
+    },
+    {
+      "id": "54e26f838491972df541",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-28T20:33:01Z",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "date_type": "published"
+    },
+    {
+      "id": "cdb3a8ee0c0b4310ce73",
+      "title": "b13761: CUDA: few-row MMQ for F8_E4M3 MUL_MAT_ID (#35548)",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13761",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-28T18:39:08Z",
+      "summary": "CUDA: few-row MMQ for F8_E4M3 MUL_MAT_ID Assisted-by: Gemini 4 Neon CUDA: address F8_E4M3 MUL_MAT_ID review feedback Assisted-by: Gemini 4 Neon",
       "date_type": "updated"
     },
     {
@@ -454,7 +575,7 @@
       "source_id": "techcrunch",
       "category": "industry",
       "published_at": "2026-12-26T21:30:32Z",
-      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
       "date_type": "published"
     },
     {
@@ -1994,7 +2115,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-24T06:30:25Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：486",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：527",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2688,7 +2809,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-23T10:00:30Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：273",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：302",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2737,72 +2858,6 @@
       "date_type": "updated"
     },
     {
-      "id": "1c5919c491557ad686ab",
-      "title": "b13645",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13645",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-23T08:04:27Z",
-      "summary": "vulkan: one-warp mul_mat_id tiles for Adreno with cooperative matrix ( #35601 ) With cooperative matrix enabled on Adreno, the medium mul_mat_id tiles still use two 64x64 warps, which need more than the 32 KB of shared memory the device has. The shared memory check then disables…",
-      "date_type": "updated"
-    },
-    {
-      "id": "c76fcf06f0c40b30e2b4",
-      "title": "b13644",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13644",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-23T07:51:33Z",
-      "summary": "vulkan: submit more often on Qualcomm to stay under the GPU timeout ( #35596 ) A pp512 graph was batched into submissions of 100-800 GFLOP, which take several seconds on Adreno. The GPU is reset (device lost) once one submission runs for about two seconds, so prompts of 128+ tok…",
-      "date_type": "updated"
-    },
-    {
-      "id": "4a7d12665f4bdc71ea66",
-      "title": "b13643",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13643",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-23T07:36:30Z",
-      "summary": "server : reject out-of-range id_slot in slot actions ( #34510 ) ( #34531 ) server : reject out-of-range id_slot in slot actions ( #34510 ) Assisted-by: Claude Opus 5.5 server : fold invalid slot id check into test_slot_erase Assisted-by: Claude Opus 5.5 Website: https://llama.ap…",
-      "date_type": "updated"
-    },
-    {
-      "id": "0aca1ce7ebd325658c4d",
-      "title": "b13642",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13642",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-23T04:29:40Z",
-      "summary": "opencl: add CPY f32 -> q8_0/q4_0 for the KV cache shift, and 32-bit row index math in kernel_fwht ( #35030 ) opencl: add CPY f32 -> q8_0/q4_0 for the KV cache shift Assisted-by: Claude Code opencl: use 32-bit row index math in kernel_fwht Assisted-by: Claude Code Website: https:…",
-      "date_type": "updated"
-    },
-    {
-      "id": "df0508fbb8330dfd9d86",
-      "title": "b13641",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13641",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-23T04:15:10Z",
-      "summary": "opencl : make build_program_from_source_ex internal and cache remaining ops ( #35535 ) opencl : cache leftover flash-attention programs on disk Assisted-by: Grok 4.7 opencl : make build_program_from_source_ex internal and cache remaining ops Assisted-by: Antigravity Website: htt…",
-      "date_type": "updated"
-    },
-    {
-      "id": "46d489f6a0833bc0b5fc",
-      "title": "b13640",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13640",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-23T03:55:09Z",
-      "summary": "opencl: support COL2IM_1D ( #35542 ) Assisted-by: ChatGPT Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/85592019 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubu…",
-      "date_type": "updated"
-    },
-    {
       "id": "7c825765ca7384c2b9af",
       "title": "Animating worlds",
       "url": "https://openai.com/index/animating-worlds",
@@ -2834,28 +2889,6 @@
       "published_at": "2026-12-22T22:54:35Z",
       "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlie…",
       "date_type": "published"
-    },
-    {
-      "id": "c177498574db30e2ca53",
-      "title": "b13639: CUDA: optimize software UE4M3 and F8_E4M3 to fp32 decode on HIP (#33149)",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13639",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-22T22:36:01Z",
-      "summary": "CUDA: decode UE4M3 and F8_E4M3 to fp32 without ldexpf The software fallback in ggml_cuda_ue4m3_to_fp32 and ggml_cuda_f8_e4m3_to_fp32 calls ldexpf with branches per value. Building the fp32 bits directly matches the CPU helpers bit-for-bit on all 256 inputs and speeds up MUL_MAT …",
-      "date_type": "updated"
-    },
-    {
-      "id": "c5444011d504297536a4",
-      "title": "b13638",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13638",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-22T21:14:29Z",
-      "summary": "inkling: use OUT_PROD for depth mix ( #35255 ) ggml-cuda, ggml-sycl : out_prod with a transposed src1 of one column A transposed src1 with one column (k = 1) has nb0 == nb1, so ggml_is_transposed() is false and the leading dimension of src1 comes from nb1, which is 1. cuBLAS and…",
-      "date_type": "updated"
     },
     {
       "id": "d65a5b447cc5d71c7cfc",
@@ -3746,39 +3779,6 @@
       "category": "industry",
       "published_at": "2026-12-17T21:45:45Z",
       "summary": "OpenAI canceled plans to unveil the gadget this year.",
-      "date_type": "published"
-    },
-    {
-      "id": "b1fba7af952dba661b68",
-      "title": "To adapt an AI model to a small device, keep its training notes concise",
-      "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
-      "source": "MIT News AI",
-      "source_id": "mit-ai",
-      "category": "industry",
-      "published_at": "2026-12-17T21:00:00Z",
-      "summary": "AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited computing power.",
-      "date_type": "published"
-    },
-    {
-      "id": "6336f4b7be6d8b1f50ab",
-      "title": "Mercor acknowledges customers paused projects after security incident",
-      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-12-17T20:58:38Z",
-      "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
-      "date_type": "published"
-    },
-    {
-      "id": "4a70df600f04035ad998",
-      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-12-17T20:52:29Z",
-      "summary": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
       "date_type": "published"
     },
     {

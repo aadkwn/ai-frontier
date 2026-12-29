@@ -1,11 +1,176 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-29T11:10:35Z",
-  "last_success_at": "2026-12-29T11:10:35Z",
+  "last_attempt_at": "2026-12-29T18:54:10Z",
+  "last_success_at": "2026-12-29T18:54:10Z",
   "status": "ok",
   "successful_sources": 17,
   "total_sources": 17,
   "items": [
+    {
+      "id": "fa464616961b5ab86ab1",
+      "title": "b13806",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13806",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-29T17:49:15Z",
+      "summary": "HIP: improve the wmma mmq-few kernel and port it to CDNA mfma ( #33411 )",
+      "date_type": "updated"
+    },
+    {
+      "id": "06b71b3624fca2f11b1a",
+      "title": "b13805",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13805",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-29T17:00:04Z",
+      "summary": "jinja : add loop.changed ( #36206 ) add tests add loop.changed address review cleanup Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/88470457 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLE…",
+      "date_type": "updated"
+    },
+    {
+      "id": "869c234651a1f3e94a86",
+      "title": "b13804",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13804",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-29T16:38:57Z",
+      "summary": "ci, tests, backends : fix recurring CI failures (HRX, Metal, OpenVINO, test-backend-ops) ( #36186 ) tests : fix flaky POOL_2D sentinel NaN and ill-conditioned SOLVE_TRI in test-backend-ops ci : retry HuggingFace wget downloads on transient HTTP errors ci : disable GGML_NATIVE in…",
+      "date_type": "updated"
+    },
+    {
+      "id": "21022bb6a336fa501dc3",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-29T16:05:00Z",
+      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "date_type": "published"
+    },
+    {
+      "id": "f3fdab1050fb258471e8",
+      "title": "b13802",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13802",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-29T15:59:24Z",
+      "summary": "cuda: avoid unnecessary loop overhead in small-K MMVQ ( #36163 ) hip : limit GCN small-K MMVQ to one iteration when the block covers the row The host selects small K using the default configuration. If the small block covers at least as many quant blocks, each thread can contrib…",
+      "date_type": "updated"
+    },
+    {
+      "id": "9029bbdd3760f7fef05a",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-29T15:45:00Z",
+      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+      "date_type": "published"
+    },
+    {
+      "id": "2270658696fa7f50e7b7",
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "source": "Google AI",
+      "source_id": "google-ai",
+      "category": "official",
+      "published_at": "2026-12-29T15:00:00Z",
+      "summary": "",
+      "date_type": "published"
+    },
+    {
+      "id": "3a38614c1e110685cf66",
+      "title": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "source": "Google AI",
+      "source_id": "google-ai",
+      "category": "official",
+      "published_at": "2026-12-29T15:00:00Z",
+      "summary": "",
+      "date_type": "published"
+    },
+    {
+      "id": "410813efb31a7a331ce8",
+      "title": "PlayStation has been training AI on your personal data for months",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "source": "The Verge AI",
+      "source_id": "the-verge",
+      "category": "industry",
+      "published_at": "2026-12-29T13:57:14Z",
+      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom War…",
+      "date_type": "published"
+    },
+    {
+      "id": "014217092492006971f6",
+      "title": "b13801",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13801",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-29T13:43:46Z",
+      "summary": "spark : add Spark2.6 chat template and 4B type label ( #35863 ) Spark-X2.6 shares the spark2_5 architecture but ships an updated chat template with reasoning_effort (high/low) instructions and compact tool JSON. Add the X2.6 template with PEG parser, effort caps and generation p…",
+      "date_type": "updated"
+    },
+    {
+      "id": "b693adb911cd1e4fee1b",
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "source": "The Verge AI",
+      "source_id": "the-verge",
+      "category": "industry",
+      "published_at": "2026-12-29T13:00:00Z",
+      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's …",
+      "date_type": "published"
+    },
+    {
+      "id": "4ba18e54e15e3f2b188d",
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "source": "The Verge AI",
+      "source_id": "the-verge",
+      "category": "industry",
+      "published_at": "2026-12-29T13:00:00Z",
+      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears…",
+      "date_type": "published"
+    },
+    {
+      "id": "6f09d62b538752c10895",
+      "title": "b13800",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13800",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-29T12:27:15Z",
+      "summary": "ggml-cpu : free AMX buffer with ggml_aligned_free ( #34909 ) Co-authored-by: Pascal admin@serveurperso.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/88357097 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, Klei…",
+      "date_type": "updated"
+    },
+    {
+      "id": "e3a8bd827961f5ed0056",
+      "title": "b13799",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13799",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-29T11:42:39Z",
+      "summary": "model : support MTP for K-EXAONE ( #36005 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/88341125 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) …",
+      "date_type": "updated"
+    },
+    {
+      "id": "5f7be6b405c87c77a556",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "source": "The Verge AI",
+      "source_id": "the-verge",
+      "category": "industry",
+      "published_at": "2026-12-29T11:11:29Z",
+      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese deve…",
+      "date_type": "published"
+    },
     {
       "id": "eb6ff75d4519ec301b91",
       "title": "b13797",
@@ -1327,6 +1492,18 @@
       "date_type": "published"
     },
     {
+      "id": "b9374b63065b50f097b2",
+      "title": "新模型：openbmb/MiniCPM-o-5_5",
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+      "source": "Hugging Face · Models",
+      "source_id": "hf-models",
+      "category": "opensource",
+      "published_at": "2026-12-28T07:14:29Z",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：161",
+      "item_type": "model",
+      "date_type": "created"
+    },
+    {
       "id": "ce08deb7473f209fe40c",
       "title": "b13743",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13743",
@@ -2368,7 +2545,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-24T06:30:25Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：556",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：562",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2714,28 +2891,6 @@
       "date_type": "published"
     },
     {
-      "id": "4398332a1aef07e0039f",
-      "title": "b13662",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13662",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-23T15:09:59Z",
-      "summary": "HIP/CUDA: global memory argsort for rows wider than the shared memory ( #35468 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/85865005 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS…",
-      "date_type": "updated"
-    },
-    {
-      "id": "33487cd385367298a3fb",
-      "title": "b13661",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13661",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-23T14:49:41Z",
-      "summary": "CUDA: split long CUMSUM rows into segments without CUB ( #35545 ) Avoids cumsum one row being run on a signle cu Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/85855738 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64…",
-      "date_type": "updated"
-    },
-    {
       "id": "88635918003d7bd61e44",
       "title": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
       "url": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223",
@@ -2747,17 +2902,6 @@
       "date_type": "published"
     },
     {
-      "id": "75884baa93c1700fb6cf",
-      "title": "b13660",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13660",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-23T14:28:49Z",
-      "summary": "metal : guard the bf16 tensor FA kernels with GGML_METAL_HAS_BF16 ( #35077 ) value_type_4 only exists when GGML_METAL_HAS_BF16 is defined, so with bf16 disabled on a device with the tensor API the fa_tensor library failed to compile and the Metal backend did not initialize. Assi…",
-      "date_type": "updated"
-    },
-    {
       "id": "b5724d4598ae7e62fcea",
       "title": "Friend’s AI pendant is now $999 per month",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
@@ -2767,17 +2911,6 @@
       "published_at": "2026-12-23T14:03:21Z",
       "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been re…",
       "date_type": "published"
-    },
-    {
-      "id": "03875e23e2562af2be4e",
-      "title": "b13656",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13656",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-23T12:34:56Z",
-      "summary": "webgpu: fix CI, destroy the device before the driver cleans up at exit ( #35135 ) webgpu: fix CI, destroy the device before the driver cleans up at exit The device was never destroyed, so it was still alive when the driver cleaned up at exit. Since the NVIDIA 620 driver, program…",
-      "date_type": "updated"
     },
     {
       "id": "7caa49f7c80008790854",
@@ -2802,28 +2935,6 @@
       "date_type": "published"
     },
     {
-      "id": "f26db683f665b867ea22",
-      "title": "b13655",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13655",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-23T11:47:04Z",
-      "summary": "jinja : implement str.isalnum() ( #35654 ) jinja : implement str.isalnum() The Relic-Y2K-20B-Chat chat template calls it on tool schema keys, so a request with an array or object tool parameter failed with HTTP 500. ASCII only, like the byte-based string iteration. Assisted-by: …",
-      "date_type": "updated"
-    },
-    {
-      "id": "f1f25d341a99710d82d6",
-      "title": "b13654",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13654",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-23T11:27:47Z",
-      "summary": "imatrix : guard collect_imatrix against ops without sources ( #35666 ) Assisted-by: Antigravity Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/85766759 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enable…",
-      "date_type": "updated"
-    },
-    {
       "id": "3f473db9be9bde8c76b0",
       "title": "This $99 phone has a vibe-codable OS",
       "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
@@ -2833,29 +2944,6 @@
       "published_at": "2026-12-23T10:39:56Z",
       "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux,…",
       "date_type": "published"
-    },
-    {
-      "id": "6fee9f7a74c5e0a7ddff",
-      "title": "新模型：Eas00000n/RepressedMouse",
-      "url": "https://huggingface.co/Eas00000n/RepressedMouse",
-      "source": "Hugging Face · Models",
-      "source_id": "hf-models",
-      "category": "opensource",
-      "published_at": "2026-12-23T10:00:30Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：315",
-      "item_type": "model",
-      "date_type": "created"
-    },
-    {
-      "id": "440166e65a60901c6851",
-      "title": "b13649",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13649",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-23T09:39:41Z",
-      "summary": "metal: fix misaligned matrix loads in mul_mm ( #35659 ) The mul_mm kernels load src0 and src1 through matrix types, which need 16-byte aligned addresses for float and 8-byte for half and bfloat. Use the existing element-wise path when an address or a stride is not aligned, for M…",
-      "date_type": "updated"
     },
     {
       "id": "7c825765ca7384c2b9af",
@@ -3672,39 +3760,6 @@
       "date_type": "published"
     },
     {
-      "id": "9f85da13e9371d8e1530",
-      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "source": "The Verge AI",
-      "source_id": "the-verge",
-      "category": "industry",
-      "published_at": "2026-12-18T02:01:55Z",
-      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of …",
-      "date_type": "published"
-    },
-    {
-      "id": "7746de6878ba81a6a938",
-      "title": "Thinking Machines launches its real-time AI model in limited preview",
-      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-12-18T01:32:25Z",
-      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
-      "date_type": "published"
-    },
-    {
-      "id": "19a6b5fb8cba925f38d1",
-      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-12-18T01:02:00Z",
-      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-      "date_type": "published"
-    },
-    {
       "id": "cafa28babd98a68fd2cb",
       "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
       "url": "https://openai.com/business/customer-stories/qodo",
@@ -3746,39 +3801,6 @@
       "category": "official",
       "published_at": "2026-12-18T00:00:00Z",
       "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "date_type": "published"
-    },
-    {
-      "id": "35b54e5f8243a43ebd6e",
-      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-12-17T22:16:36Z",
-      "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-      "date_type": "published"
-    },
-    {
-      "id": "67e19ec4d6aafe2d62bb",
-      "title": "Congress found a guy they’re madder at than Jensen Huang",
-      "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-      "source": "The Verge AI",
-      "source_id": "the-verge",
-      "category": "industry",
-      "published_at": "2026-12-17T21:56:23Z",
-      "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senato…",
-      "date_type": "published"
-    },
-    {
-      "id": "7861a2e65be39e795e7f",
-      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-      "source": "Ars Technica AI",
-      "source_id": "ars-technica",
-      "category": "industry",
-      "published_at": "2026-12-17T21:45:45Z",
-      "summary": "OpenAI canceled plans to unveil the gadget this year.",
       "date_type": "published"
     },
     {
@@ -4384,28 +4406,6 @@
       "category": "official",
       "published_at": "2026-12-04T16:00:00Z",
       "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "date_type": "published"
-    },
-    {
-      "id": "d5586bff1aad9fb6a4c5",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "source": "OpenAI",
-      "source_id": "openai",
-      "category": "official",
-      "published_at": "2026-12-04T00:00:00Z",
-      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "date_type": "published"
-    },
-    {
-      "id": "75e5dd0c4a7c72c11966",
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "source": "Google AI",
-      "source_id": "google-ai",
-      "category": "official",
-      "published_at": "2026-12-03T18:00:00Z",
-      "summary": "",
       "date_type": "published"
     }
   ],

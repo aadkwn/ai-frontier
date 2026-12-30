@@ -1,11 +1,99 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-29T18:54:10Z",
-  "last_success_at": "2026-12-29T18:54:10Z",
+  "last_attempt_at": "2026-12-30T00:45:00Z",
+  "last_success_at": "2026-12-30T00:45:00Z",
   "status": "ok",
   "successful_sources": 17,
   "total_sources": 17,
   "items": [
+    {
+      "id": "6786eb116754e9ca5290",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-30T00:02:26Z",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "date_type": "published"
+    },
+    {
+      "id": "b1eb93cac4cc9ec6abb0",
+      "title": "b13810",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13810",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-29T23:56:31Z",
+      "summary": "mtmd : use direct depthwise conv in mobilenetv5 ( #36115 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/88640176 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ub…",
+      "date_type": "updated"
+    },
+    {
+      "id": "30f1bad1f7d977970cb8",
+      "title": "b13809",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13809",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-29T23:53:48Z",
+      "summary": "server : use the /completion media marker in /apply-template prompts ( #36133 ) Assisted-by: Codex Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/88633231 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI ena…",
+      "date_type": "updated"
+    },
+    {
+      "id": "ae6873b731875bac82b4",
+      "title": "v0.41.0-rc0",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc0",
+      "source": "GitHub · Ollama",
+      "source_id": "github-ollama",
+      "category": "opensource",
+      "published_at": "2026-12-29T23:45:53Z",
+      "summary": "app: replace the duplicate macOS executable with a small Squirrel lau…",
+      "date_type": "updated"
+    },
+    {
+      "id": "2db4cf3b9fa8c8377e10",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-29T23:23:56Z",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "date_type": "published"
+    },
+    {
+      "id": "1e753c59111cefed5683",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "source": "The Verge AI",
+      "source_id": "the-verge",
+      "category": "industry",
+      "published_at": "2026-12-29T22:44:41Z",
+      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper,…",
+      "date_type": "published"
+    },
+    {
+      "id": "4479fffcf2a8a5bd28c1",
+      "title": "b13808",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13808",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-29T22:40:18Z",
+      "summary": "server : create the disk prompt cache files with mode 0600 ( #35700 ) server : create the disk prompt cache files with mode 0600 Assisted-by: Claude Code server : write the disk prompt cache through a unique temporary file Assisted-by: Claude Code Website: https://llama.app Atte…",
+      "date_type": "updated"
+    },
+    {
+      "id": "6c9d654a0b94aa8ff527",
+      "title": "b13807",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13807",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-29T22:04:40Z",
+      "summary": "ggml-hrx : enable Windows CI on Strix Halo and Radeon R9700 ( #35735 ) Overview This PR enables Windows self hosted CI for hrx backend. A few fixes were required for the hrx windows build: The kernel inventory generator failed linking due to a symbol visibility issue -> rearrang…",
+      "date_type": "updated"
+    },
     {
       "id": "fa464616961b5ab86ab1",
       "title": "b13806",
@@ -13,9 +101,20 @@
       "source": "GitHub · llama.cpp",
       "source_id": "github-llamacpp",
       "category": "opensource",
-      "published_at": "2026-12-29T17:49:15Z",
-      "summary": "HIP: improve the wmma mmq-few kernel and port it to CDNA mfma ( #33411 )",
+      "published_at": "2026-12-29T21:36:46Z",
+      "summary": "HIP: improve the wmma mmq-few kernel and port it to CDNA mfma ( #33411 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/88588904 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFrame…",
       "date_type": "updated"
+    },
+    {
+      "id": "aedbdae572fdea415c62",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-29T20:15:00Z",
+      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "date_type": "published"
     },
     {
       "id": "06b71b3624fca2f11b1a",
@@ -1499,7 +1598,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-28T07:14:29Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：161",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：279",
       "item_type": "model",
       "date_type": "created"
     },
@@ -1590,6 +1689,18 @@
       "published_at": "2026-12-28T01:41:19Z",
       "summary": "sycl: support non-contiguous inputs in ARGMAX, CROSS_ENTROPY_LOSS and unary ops ( #35770 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/87641249 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DI…",
       "date_type": "updated"
+    },
+    {
+      "id": "69d51c305ea19421257c",
+      "title": "新模型：vllm-sr/mobius-1-flash",
+      "url": "https://huggingface.co/vllm-sr/mobius-1-flash",
+      "source": "Hugging Face · Models",
+      "source_id": "hf-models",
+      "category": "opensource",
+      "published_at": "2026-12-28T01:36:24Z",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：175",
+      "item_type": "model",
+      "date_type": "created"
     },
     {
       "id": "30bce7bad3c21c42ea7d",
@@ -2538,6 +2649,18 @@
       "date_type": "updated"
     },
     {
+      "id": "58eaf3b06eb20ea64003",
+      "title": "新模型：facebook/stem-fission",
+      "url": "https://huggingface.co/facebook/stem-fission",
+      "source": "Hugging Face · Models",
+      "source_id": "hf-models",
+      "category": "opensource",
+      "published_at": "2026-12-24T07:45:33Z",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：174",
+      "item_type": "model",
+      "date_type": "created"
+    },
+    {
       "id": "08ed59069cfeaab78a58",
       "title": "新模型：inclusionAI/Ling-3.3-flash",
       "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
@@ -2545,7 +2668,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-24T06:30:25Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：562",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：591",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2726,39 +2849,6 @@
       "date_type": "updated"
     },
     {
-      "id": "96e40d3d6b0086a28fcc",
-      "title": "b13668",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13668",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-23T20:56:26Z",
-      "summary": "ggml: compute GLU in place ( #34944 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86028353 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu…",
-      "date_type": "updated"
-    },
-    {
-      "id": "7d8d30a2c5ea2dfbac6a",
-      "title": "b13667",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13667",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-23T20:44:37Z",
-      "summary": "cuda : overlap MoE shared expert with in-graph cache fills in graph_optimize ( #35512 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86021922 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISAB…",
-      "date_type": "updated"
-    },
-    {
-      "id": "40ff6dd642616df3665c",
-      "title": "b13666",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13666",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-23T20:25:22Z",
-      "summary": "HIP: reuse NVFP4 weight decoding across unrolled MMVQ columns ( #35594 ) Remap the reserved UE4M3 value 0x7F before decoding on GCN and CDNA. Zero already decodes to zero. Avoiding the early return lets LLVM reuse the weight permutations and scales across columns. Refs #27 Assis…",
-      "date_type": "updated"
-    },
-    {
       "id": "0b064ee74d93b6c6daa4",
       "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
       "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
@@ -2792,17 +2882,6 @@
       "date_type": "published"
     },
     {
-      "id": "dc7a3a6b6da62fb7f1cd",
-      "title": "b13670",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13670",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-23T17:35:11Z",
-      "summary": "jinja : respect case_sensitive in sort, min, max, unique and dictsort…",
-      "date_type": "updated"
-    },
-    {
       "id": "f3dfeb78785951eb6d0c",
       "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
       "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
@@ -2825,17 +2904,6 @@
       "date_type": "published"
     },
     {
-      "id": "026ad4c694954cdcf62a",
-      "title": "b13665",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13665",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-23T16:18:45Z",
-      "summary": "ggml-cuda : use cuBLAS instead of MMQ based on ne11-analysis on sm_80 ( #35247 ) ggml-cuda : use cuBLAS instead of MMQ for ne11 >= 256 on sm_80 ggml-cuda : per-type MMQ batch limits on sm_80 Replace the blanket ne11 >= 256 cutoff with per-type limits from a llama-bench pp sweep …",
-      "date_type": "updated"
-    },
-    {
       "id": "80a48f888933360da5d0",
       "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
@@ -2847,17 +2915,6 @@
       "date_type": "published"
     },
     {
-      "id": "7597179fc7ccf556714a",
-      "title": "b13664",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13664",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-23T16:04:25Z",
-      "summary": "webgpu : fix ADD_ID binding aliasing, mul_mat vec4 alignment and nemochonk tolerance check ( #35664 ) add add_id src_overlap fix vectorized condition of mul-mat Fix webpgu registry name handling in test-llama-archs fix format fix format again Website: https://llama.app Attestati…",
-      "date_type": "updated"
-    },
-    {
       "id": "427fda9871f4f408903b",
       "title": "US AI regulations, from principles to (a lack of) actions",
       "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
@@ -2867,17 +2924,6 @@
       "published_at": "2026-12-23T16:01:07Z",
       "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
       "date_type": "published"
-    },
-    {
-      "id": "46d3bd0fe4cbf9487334",
-      "title": "b13663",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13663",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-23T15:43:39Z",
-      "summary": "vulkan: use larger mul_mat_vec workgroups for 8-bit and 16-bit weights on AMD RDNA3 ( #35000 ) vulkan: use larger mul_mat_vec workgroups for 8-bit and 16-bit weights on AMD RDNA3 On RDNA3 the larger workgroup speeds up the few-row mat-vecs of Q8_0, F16 and BF16 weights on the de…",
-      "date_type": "updated"
     },
     {
       "id": "51a741208226a7658724",
@@ -3672,17 +3718,6 @@
       "date_type": "published"
     },
     {
-      "id": "079f19b76519cc9c95f1",
-      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-      "source": "Ars Technica AI",
-      "source_id": "ars-technica",
-      "category": "industry",
-      "published_at": "2026-12-18T16:33:45Z",
-      "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
-      "date_type": "published"
-    },
-    {
       "id": "5deaeedc4f145dbf66cd",
       "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
       "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
@@ -3691,39 +3726,6 @@
       "category": "official",
       "published_at": "2026-12-18T16:00:00Z",
       "summary": "",
-      "date_type": "published"
-    },
-    {
-      "id": "74bd76d907156f1c5245",
-      "title": "Concerto Biosciences is tapping into the power of microbial communities",
-      "url": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
-      "source": "MIT News AI",
-      "source_id": "mit-ai",
-      "category": "industry",
-      "published_at": "2026-12-18T16:00:00Z",
-      "summary": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products.",
-      "date_type": "published"
-    },
-    {
-      "id": "89e5ed66400dbe232190",
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-12-18T16:00:00Z",
-      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-      "date_type": "published"
-    },
-    {
-      "id": "7d4d9ecdf3e686847ec4",
-      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-      "source": "The Verge AI",
-      "source_id": "the-verge",
-      "category": "industry",
-      "published_at": "2026-12-18T13:00:03Z",
-      "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so.…",
       "date_type": "published"
     },
     {

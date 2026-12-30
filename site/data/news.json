@@ -1,11 +1,132 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-30T07:58:26Z",
-  "last_success_at": "2026-12-30T07:58:26Z",
-  "status": "ok",
-  "successful_sources": 17,
+  "last_attempt_at": "2026-12-30T16:13:13Z",
+  "last_success_at": "2026-12-30T16:13:13Z",
+  "status": "partial",
+  "successful_sources": 16,
   "total_sources": 17,
   "items": [
+    {
+      "id": "718aac2ec6821ef46020",
+      "title": "b13836",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13836",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-30T16:03:00Z",
+      "summary": "CUDA: add fusion debug API for test-fusion ( #36126 ) CUDA: add fusion debug API for test-fusion CUDA: set the fusion state before creating the context in test-fusion The fusion state changes the alloc deps and the convert scratch of graph_optimize, so a context created with the…",
+      "date_type": "updated"
+    },
+    {
+      "id": "abdceff32b3e1f275acb",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-30T15:27:00Z",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "date_type": "published"
+    },
+    {
+      "id": "471fbea6a7257599397e",
+      "title": "b13833",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13833",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-30T15:13:12Z",
+      "summary": "[SYCL][Refactor] Merge fp32 & fp16 code path in one built package ( #35351 ) fix conflict of fattn-tile/vec.hpp fix format errro rm matrix.build Update .github/workflows/release.yml Co-authored-by: Sigbjørn Skjæret sigbjorn.skjaeret@huggingface.co Update .github/workflows/releas…",
+      "date_type": "updated"
+    },
+    {
+      "id": "2b7869b8cd9e5cf0c61d",
+      "title": "b13816",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13816",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-30T14:39:43Z",
+      "summary": "HIP: classify gfx1011 as RDNA1 ( #36072 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/88941218 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ub…",
+      "date_type": "updated"
+    },
+    {
+      "id": "8fc32d8966601f43d36d",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "source": "The Verge AI",
+      "source_id": "the-verge",
+      "category": "industry",
+      "published_at": "2026-12-30T14:28:47Z",
+      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incide…",
+      "date_type": "published"
+    },
+    {
+      "id": "d59403fd4f355a26146a",
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "source": "The Verge AI",
+      "source_id": "the-verge",
+      "category": "industry",
+      "published_at": "2026-12-30T13:00:00Z",
+      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe…",
+      "date_type": "published"
+    },
+    {
+      "id": "0663f045dc6f9026c94b",
+      "title": "The year AI hacked it all",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "source": "The Verge AI",
+      "source_id": "the-verge",
+      "category": "industry",
+      "published_at": "2026-12-30T12:00:00Z",
+      "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, wit…",
+      "date_type": "published"
+    },
+    {
+      "id": "883136570bdb24c819a5",
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "source": "The Verge AI",
+      "source_id": "the-verge",
+      "category": "industry",
+      "published_at": "2026-12-30T11:00:48Z",
+      "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11…",
+      "date_type": "published"
+    },
+    {
+      "id": "82d2613cd87ac4c12cfa",
+      "title": "b13815",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13815",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-30T10:45:11Z",
+      "summary": "vulkan : use 2 rows for multi-column K-quant MMVQ on Intel Xe2 Mesa ( #35836 ) vulkan : use 2 rows for multi-column K-quant MMVQ on Intel Xe2 Mesa Assisted-by: Gemini vulkan : use 2 rows for Q6_K MMVQ on Xe2 Mesa only from 4 columns Assisted-by: Claude Opus 5.6 Co-authored-by: e…",
+      "date_type": "updated"
+    },
+    {
+      "id": "cf170b107dc5decd0801",
+      "title": "b13813",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13813",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-30T09:44:25Z",
+      "summary": "dflash : slice output rows in draft graphs to fix reserve buffer bloat ( #33537 ) Assisted-by: Antigravity Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/88829769 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, Klei…",
+      "date_type": "updated"
+    },
+    {
+      "id": "810a3ad9caf96a87696f",
+      "title": "b13812",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13812",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-30T09:11:39Z",
+      "summary": "openvino: fixes, perf improvements, speculative decoding fixes, CPU offload, NPU vision input ( #36281 ) ggml-openvino : skip the compile lock on NPU cache hits With GGML_OPENVINO_RELEASE_WEIGHTS enabled, ov_graph_compute_static() used to take the shared compilation mutex after …",
+      "date_type": "updated"
+    },
     {
       "id": "0706c566f5cbd20fbbe2",
       "title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
@@ -1723,6 +1844,18 @@
       "date_type": "updated"
     },
     {
+      "id": "0bd36cbb34b52f09cf66",
+      "title": "新模型：inclusionAI/LLaDA3.0-Live",
+      "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Live",
+      "source": "Hugging Face · Models",
+      "source_id": "hf-models",
+      "category": "opensource",
+      "published_at": "2026-12-28T14:18:33Z",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：151",
+      "item_type": "model",
+      "date_type": "created"
+    },
+    {
       "id": "cbd83ff49b3c0cf610a9",
       "title": "b13753",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13753",
@@ -1829,7 +1962,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-28T07:14:29Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：449",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：621",
       "item_type": "model",
       "date_type": "created"
     },
@@ -1929,7 +2062,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-28T01:36:24Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：190",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：200",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2667,7 +2800,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-24T07:45:33Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：198",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：228",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2679,7 +2812,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-24T06:30:25Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：602",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：611",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2761,61 +2894,6 @@
       "date_type": "updated"
     },
     {
-      "id": "3a27bb489d9e046d17d7",
-      "title": "b13678",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13678",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-23T23:51:52Z",
-      "summary": "opencl: support PAD_REFLECT_1D ( #35692 ) Keep contiguous F32 reflection padding on OpenCL. Preserve regular PAD when an older external pad.cl lacks the reflection kernel. Assisted-by: Dot Assisted-by: OpenAI Codex Website: https://llama.app Attestations: https://github.com/ggml…",
-      "date_type": "updated"
-    },
-    {
-      "id": "55cb2a7324336954eee5",
-      "title": "b13677",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13677",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-23T23:35:00Z",
-      "summary": "opencl : fix startup with older Android drivers ( #35515 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86091290 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ub…",
-      "date_type": "updated"
-    },
-    {
-      "id": "7b175692c72966adffc5",
-      "title": "b13676",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13676",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-23T23:15:00Z",
-      "summary": "vulkan: keep unused FA shared arrays 16-byte aligned ( #35717 ) kvsh and Qf shrink to a single 8-byte element when they are unused, which can leave the shared arrays declared after them misaligned for coopmat loads and stores. Keep two elements, as the flip shader does. Website:…",
-      "date_type": "updated"
-    },
-    {
-      "id": "bab926a953c6f6b601e4",
-      "title": "b13675",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13675",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-23T22:55:33Z",
-      "summary": "jinja : support count argument in string replace ( #35652 ) jinja : support count argument in string replace Assisted-by: Claude Opus 5.6 jinja : keep negative replace count and reserve exact length Assisted-by: Claude Opus 5.6 Co-authored-by: Arnav123-s 215541657+Arnav123-s@use…",
-      "date_type": "updated"
-    },
-    {
-      "id": "578c17cb985b37706505",
-      "title": "b13673",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13673",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-23T22:38:16Z",
-      "summary": "webgpu: destroy every device at exit ( #35703 ) There is one device per GPU, but only the first one was destroyed before the driver cleans up at exit. Register one exit handler per device. Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestation…",
-      "date_type": "updated"
-    },
-    {
       "id": "e9de73f7f78de2081870",
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
       "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
@@ -2825,28 +2903,6 @@
       "published_at": "2026-12-23T22:19:38Z",
       "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
       "date_type": "published"
-    },
-    {
-      "id": "30bc03818e53c29ede23",
-      "title": "b13672",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13672",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-23T22:15:33Z",
-      "summary": "webgpu: Fix CI, compute F32 MUL_MAT_ID and small K MUL_MAT in f32 instead of raising the tolerance ( #35668 ) webgpu: compute small K F32 MUL_MAT in f32 The F32 operands were rounded to f16, which loses too much precision when the few products of a small K nearly cancel out, as …",
-      "date_type": "updated"
-    },
-    {
-      "id": "758dffe08376a73e9925",
-      "title": "b13671",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13671",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-23T21:58:25Z",
-      "summary": "server : move mtmd embeddings to llama_batch_ext directly ( #35273 ) server : move mtmd embeddings to llama_batch_ext directly server : release the previous mtmd batch before encoding the next one Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/att…",
-      "date_type": "updated"
     },
     {
       "id": "0b064ee74d93b6c6daa4",
@@ -3663,61 +3719,6 @@
       "date_type": "published"
     },
     {
-      "id": "5600f3c41c060f453b48",
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-12-18T22:19:44Z",
-      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-      "date_type": "published"
-    },
-    {
-      "id": "fe4cbae8cf994029532b",
-      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
-      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-      "source": "Ars Technica AI",
-      "source_id": "ars-technica",
-      "category": "industry",
-      "published_at": "2026-12-18T21:59:31Z",
-      "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
-      "date_type": "published"
-    },
-    {
-      "id": "f7a0e2eee2b39cf8f707",
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-12-18T20:48:26Z",
-      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-      "date_type": "published"
-    },
-    {
-      "id": "7006916e2d14286c238a",
-      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
-      "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
-      "source": "Ars Technica AI",
-      "source_id": "ars-technica",
-      "category": "industry",
-      "published_at": "2026-12-18T17:59:32Z",
-      "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
-      "date_type": "published"
-    },
-    {
-      "id": "fac4abea06e12d06f2c6",
-      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
-      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-      "source": "Ars Technica AI",
-      "source_id": "ars-technica",
-      "category": "industry",
-      "published_at": "2026-12-18T17:00:22Z",
-      "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
-      "date_type": "published"
-    },
-    {
       "id": "5deaeedc4f145dbf66cd",
       "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
       "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
@@ -4426,9 +4427,9 @@
       "name": "Google DeepMind",
       "category": "official",
       "url": "https://deepmind.google/blog/rss.xml",
-      "ok": true,
-      "count": 19,
-      "message": "正常"
+      "ok": false,
+      "count": 0,
+      "message": "not well-formed (invalid token): line 1, column 0"
     },
     {
       "id": "google-ai",
@@ -4517,7 +4518,7 @@
       "category": "opensource",
       "url": "https://huggingface.co/blog/feed.xml",
       "ok": true,
-      "count": 29,
+      "count": 27,
       "message": "正常"
     },
     {

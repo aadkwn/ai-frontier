@@ -1,11 +1,77 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-30T16:13:13Z",
-  "last_success_at": "2026-12-30T16:13:13Z",
+  "last_attempt_at": "2026-12-30T22:11:56Z",
+  "last_success_at": "2026-12-30T22:11:56Z",
   "status": "partial",
   "successful_sources": 16,
   "total_sources": 17,
   "items": [
+    {
+      "id": "9ea88032429f6e318574",
+      "title": "b13842",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13842",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-30T20:19:08Z",
+      "summary": "server : wake the yield worker only when a task is queued ( #36248 ) server : wake the yield worker only when a task is queued A speculative decoding round yields three times. Each yield woke the worker thread, and the end of each yield waited for the worker to wake up again and…",
+      "date_type": "updated"
+    },
+    {
+      "id": "6be82a8d60414ddd99e0",
+      "title": "b13841",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13841",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-30T19:56:13Z",
+      "summary": "speculative : add native DFly2 drafting for HY4 Flash ( #35929 ) speculative : add native DFly2 drafting for HY4 Flash Use the target's normalized state and sparse MLA rows to draft five tokens per block. Keep the temporary block outside the target cache and let the existing ver…",
+      "date_type": "updated"
+    },
+    {
+      "id": "c0065e11a9730ffaa5ba",
+      "title": "b13840",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13840",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-30T19:17:28Z",
+      "summary": "jinja : handle negative width in indent filter ( #36333 ) Assisted-by: Antigravity Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89062579 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED i…",
+      "date_type": "updated"
+    },
+    {
+      "id": "1322b9215981b91b52ba",
+      "title": "b13839",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13839",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-30T18:59:30Z",
+      "summary": "tests : use the MUL_MAT error limit in test_mul_mat_vec_strided ( #36324 ) The struct kept the default NMSE limit of 1e-7. The CUDA backend computes these F16 matmuls with cuBLAS in F16, whose rounding error is above that limit. Use 5e-4, like the other MUL_MAT tests. Website: h…",
+      "date_type": "updated"
+    },
+    {
+      "id": "b4fa6c728545cd4b8000",
+      "title": "b13838",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13838",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-30T18:36:35Z",
+      "summary": "server : do not share the prompt between questions on non-causal decision models ( #35597 ) Assisted-by: Claude Opus 5.6 Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89045915 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silico…",
+      "date_type": "updated"
+    },
+    {
+      "id": "894093139abe84225491",
+      "title": "b13837",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13837",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-30T17:16:42Z",
+      "summary": "CUDA: do not read misaligned MUL_MAT views in pairs ( #36267 ) The float MUL_MAT kernels load two elements at a time. A view that starts at an odd element makes these loads misaligned, and the process aborts with \"CUDA error: misaligned address\". mm_small_m checked the row strid…",
+      "date_type": "updated"
+    },
     {
       "id": "718aac2ec6821ef46020",
       "title": "b13836",
@@ -1851,7 +1917,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-28T14:18:33Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：151",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：171",
       "item_type": "model",
       "date_type": "created"
     },
@@ -1962,7 +2028,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-28T07:14:29Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：621",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：696",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2062,7 +2128,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-28T01:36:24Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：200",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：216",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2800,7 +2866,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-24T07:45:33Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：228",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：259",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2812,7 +2878,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-24T06:30:25Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：611",
+      "summary": "新模型仓库 · 许可证：mit · 喜欢数：630",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2825,72 +2891,6 @@
       "category": "opensource",
       "published_at": "2026-12-24T05:35:12Z",
       "summary": "opencl : fix remaining warm program cache misses ( #35699 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86206556 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: U…",
-      "date_type": "updated"
-    },
-    {
-      "id": "c414484d68efae6f22d8",
-      "title": "b13682",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13682",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-24T05:19:40Z",
-      "summary": "opencl : fix Adreno 830 invalid work-group size in q6_K tiled GEMM ( #31485 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86202110 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XC…",
-      "date_type": "updated"
-    },
-    {
-      "id": "f4aa21de27acdcec41ef",
-      "title": "v0.40.26-rc1",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1",
-      "source": "GitHub · Ollama",
-      "source_id": "github-ollama",
-      "category": "opensource",
-      "published_at": "2026-12-24T04:00:55Z",
-      "summary": "llama.cpp: link CoreGraphics so GGUF models load on macOS 14 ( #20870 )",
-      "date_type": "updated"
-    },
-    {
-      "id": "ddf1bd4077ec54a648a5",
-      "title": "b13681",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13681",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-24T02:41:05Z",
-      "summary": "llama : gather DFlash target features on the target device ( #35642 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86154304 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramewor…",
-      "date_type": "updated"
-    },
-    {
-      "id": "469839285910d0da21bc",
-      "title": "b13680",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13680",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-24T02:19:40Z",
-      "summary": "hex-gdn: use widening multiply on qf16 add result in f16 output path ( #34902 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86146902 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS …",
-      "date_type": "updated"
-    },
-    {
-      "id": "a693afc80e5492e6e8af",
-      "title": "b13679",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13679",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-24T02:02:03Z",
-      "summary": "CUDA: trim unused ncols2 FA instantiations ( #35697 ) Skip compiling unused ncols2 variants for niche head sizes: DKQ=40, 72, 112: keep ncols2=1 only (MHA/vision/audio towers) DKQ=80: keep ncols2=1, 4, 8 (Pythia/vision/wav2vec2, EXAONE/Danube2, Borealis) DKQ=96: keep ncols2=1, 2…",
-      "date_type": "updated"
-    },
-    {
-      "id": "b4cbb8037e3b6e4807b6",
-      "title": "v0.40.26-rc0",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc0",
-      "source": "GitHub · Ollama",
-      "source_id": "github-ollama",
-      "category": "opensource",
-      "published_at": "2026-12-24T01:23:21Z",
-      "summary": "parsers: new improved version of Muse Glimmer tool calling ( #20855 )",
       "date_type": "updated"
     },
     {
@@ -4482,7 +4482,7 @@
       "category": "industry",
       "url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
       "ok": true,
-      "count": 21,
+      "count": 20,
       "message": "正常"
     },
     {

@@ -1,11 +1,44 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-30T22:11:56Z",
-  "last_success_at": "2026-12-30T22:11:56Z",
-  "status": "partial",
-  "successful_sources": 16,
+  "last_attempt_at": "2026-12-31T02:48:14Z",
+  "last_success_at": "2026-12-31T02:48:14Z",
+  "status": "ok",
+  "successful_sources": 17,
   "total_sources": 17,
   "items": [
+    {
+      "id": "e7526c537a3b3260ac8f",
+      "title": "b13845",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13845",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-31T02:32:06Z",
+      "summary": "sycl: remove pragmas used to suppress compiler warnings ( #35830 )",
+      "date_type": "updated"
+    },
+    {
+      "id": "86697efa2c1fabfe225c",
+      "title": "b13844",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13844",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-31T00:18:19Z",
+      "summary": "mtmd: add core support for Granite Docling V2 (part 1) ( #33607 ) Feature Request: Add Support for Granite Docling V2 2B in llama.cpp Assisted-by: GPT-6 Luna fix structure Assisted-by: GPT-6 Luna granite-docling-v2: add 500M coarse/fine support and address review feedback conver…",
+      "date_type": "updated"
+    },
+    {
+      "id": "56f0a01e2c628e599ef8",
+      "title": "b13843",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13843",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-30T23:01:13Z",
+      "summary": "server : fix Anthropic /v1/messages streaming content block lifecycle ( #35853 ) server : fix Anthropic /v1/messages streaming content block lifecycle server : cover gpt-oss text-before-thinking and held-back final flushes Website: https://llama.app Attestations: https://github.…",
+      "date_type": "updated"
+    },
     {
       "id": "9ea88032429f6e318574",
       "title": "b13842",
@@ -1917,7 +1950,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-28T14:18:33Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：171",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：196",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2028,7 +2061,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-28T07:14:29Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：696",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：762",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2128,7 +2161,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-28T01:36:24Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：216",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：244",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2856,41 +2889,6 @@
       "category": "opensource",
       "published_at": "2026-12-24T08:39:05Z",
       "summary": "ggml : add PPU backend Enable PPU inference through the HGGC runtime and ACBLAS. Reuse CUDA kernels with backend registration, build support and fallbacks for NVIDIA-only paths. Assisted-by: Qoder ggml : rename PPU backend to HGGC Name the backend after the HGGC runtime rather t…",
-      "date_type": "updated"
-    },
-    {
-      "id": "58eaf3b06eb20ea64003",
-      "title": "新模型：facebook/stem-fission",
-      "url": "https://huggingface.co/facebook/stem-fission",
-      "source": "Hugging Face · Models",
-      "source_id": "hf-models",
-      "category": "opensource",
-      "published_at": "2026-12-24T07:45:33Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：259",
-      "item_type": "model",
-      "date_type": "created"
-    },
-    {
-      "id": "08ed59069cfeaab78a58",
-      "title": "新模型：inclusionAI/Ling-3.3-flash",
-      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
-      "source": "Hugging Face · Models",
-      "source_id": "hf-models",
-      "category": "opensource",
-      "published_at": "2026-12-24T06:30:25Z",
-      "summary": "新模型仓库 · 许可证：mit · 喜欢数：630",
-      "item_type": "model",
-      "date_type": "created"
-    },
-    {
-      "id": "d35295f4858b40757c15",
-      "title": "b13683",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13683",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-24T05:35:12Z",
-      "summary": "opencl : fix remaining warm program cache misses ( #35699 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86206556 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: U…",
       "date_type": "updated"
     },
     {
@@ -4427,9 +4425,9 @@
       "name": "Google DeepMind",
       "category": "official",
       "url": "https://deepmind.google/blog/rss.xml",
-      "ok": false,
-      "count": 0,
-      "message": "not well-formed (invalid token): line 1, column 0"
+      "ok": true,
+      "count": 19,
+      "message": "正常"
     },
     {
       "id": "google-ai",
@@ -4518,7 +4516,7 @@
       "category": "opensource",
       "url": "https://huggingface.co/blog/feed.xml",
       "ok": true,
-      "count": 27,
+      "count": 26,
       "message": "正常"
     },
     {

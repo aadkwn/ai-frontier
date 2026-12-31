@@ -1,11 +1,154 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-31T11:07:17Z",
-  "last_success_at": "2026-12-31T11:07:17Z",
+  "last_attempt_at": "2026-12-31T18:50:47Z",
+  "last_success_at": "2026-12-31T18:50:47Z",
   "status": "ok",
   "successful_sources": 17,
   "total_sources": 17,
   "items": [
+    {
+      "id": "1378b067cb8ffc39130e",
+      "title": "b13876",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13876",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-31T18:50:37Z",
+      "summary": "sycl: stop the DPAS FA kernel at the end of each grouped K/V row list ( #36074 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89510313 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS…",
+      "date_type": "updated"
+    },
+    {
+      "id": "87216a781bf12687eb17",
+      "title": "b13875",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13875",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-31T18:38:41Z",
+      "summary": "jinja : support the le test and comparison aliases in filters ( #36435 ) Assisted-by: OpenAI Codex Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89503835 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI ena…",
+      "date_type": "updated"
+    },
+    {
+      "id": "6d27551caca933060fb2",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-31T18:30:00Z",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "date_type": "published"
+    },
+    {
+      "id": "2ef800aa0bc54ddda585",
+      "title": "b13874",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13874",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-31T18:19:35Z",
+      "summary": "vulkan : fix Xe2 architecture constant in the int8 coopmat matmul shader ( #36405 ) Assisted-by: Claude Opus 5.6 Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89498470 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64…",
+      "date_type": "updated"
+    },
+    {
+      "id": "63481b6cb17588e24563",
+      "title": "b13871",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13871",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-31T17:45:49Z",
+      "summary": "mtmd : bound decoded image dimensions in helper ( #35120 ) mtmd : bound decoded image dimensions in helper Assisted-by: Antigravity mtmd : simplify image dimension limit Co-authored-by: liaopinghua 334871329+liaopinghua@users.noreply.github.com Co-authored-by: Xuan Son Nguyen so…",
+      "date_type": "updated"
+    },
+    {
+      "id": "023da10d2f5b3488c6f7",
+      "title": "b13870",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13870",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-31T17:20:51Z",
+      "summary": "vulkan : add the lookup, fill and book ops of the MoE cache ( #34984 ) vulkan : add the internal ops of the MoE cache ggml_internal_cache_assign, ggml_internal_cache_fill and ggml_internal_cache_book as compute shaders, in ggml-vulkan-internal-ops.cpp. They read and write their …",
+      "date_type": "updated"
+    },
+    {
+      "id": "0f721cc6b537a6030fac",
+      "title": "b13869",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13869",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-31T16:49:15Z",
+      "summary": "jinja : accept integer indices in selectattr and rejectattr ( #36426 ) Assisted-by: OpenAI Codex Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89466161 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabl…",
+      "date_type": "updated"
+    },
+    {
+      "id": "97c49576572a0133c35a",
+      "title": "b13868",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13868",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-31T16:28:21Z",
+      "summary": "jinja : ignore none attribute in array filters ( #36424 ) jinja : ignore none attribute in array filters Treat attribute=none as unset in sort, min, max, unique, sum, join, and map, matching Jinja2 defaults. Reject unknown keyword arguments in those filters and require attribute…",
+      "date_type": "updated"
+    },
+    {
+      "id": "50dd9c0c8210964bf6e2",
+      "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+      "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+      "source": "MIT News AI",
+      "source_id": "mit-ai",
+      "category": "industry",
+      "published_at": "2026-12-31T16:00:00Z",
+      "summary": "MIT researchers developed a way to simulate the effect of microstructural defects in the superconducting magnets that enable smaller fusion reactors.",
+      "date_type": "published"
+    },
+    {
+      "id": "839740567f5641062ebe",
+      "title": "b13866",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13866",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-31T15:01:18Z",
+      "summary": "speculative: allow DFly2 with a quantized KV cache and an mmproj ( #36345 ) speculative: allow DFly2 with a quantized KV cache and an mmproj The sparse layers of HY4 Flash write their MLA keys to the cache without the Hadamard rotation, and the draft reads the selected rows with…",
+      "date_type": "updated"
+    },
+    {
+      "id": "a524e2cc0911974ad286",
+      "title": "b13865",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13865",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-31T14:43:41Z",
+      "summary": "jinja : fix negative step stop bound and none handling in slice ( #36382 ) jinja : fix negative step stop bound and none handling in slice Assisted-by: Gemini Hydrogen jinja : address slice review feedback Assisted-by: Gemini Hydrogen Website: https://llama.app Attestations: htt…",
+      "date_type": "updated"
+    },
+    {
+      "id": "9dc4a98bb97b909ecc81",
+      "title": "v1.3.0",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2026-12-31T14:33:25Z",
+      "summary": "Overview llama.cpp v1.3.0 adds Aion Instruct, Quark, Mistral NemoChonk Nano/Flash, GLM-5.4, MiniCPM-o 5.5, Granite Docling V2, Glimmer 1.5 and HY4 Flash DFly2 support, expands MoE caching with a disk-backed host tier, warmup and automatic fitting, and adds BF16 activations, spar…",
+      "date_type": "updated"
+    },
+    {
+      "id": "f1ae40b8f953705dd003",
+      "title": "2026’s biggest power play",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "source": "The Verge AI",
+      "source_id": "the-verge",
+      "category": "industry",
+      "published_at": "2026-12-31T12:00:00Z",
+      "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion …",
+      "date_type": "published"
+    },
     {
       "id": "56486dfbd2e87aaf4fce",
       "title": "b13853",
@@ -2038,7 +2181,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-28T14:18:33Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：201",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：203",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2149,7 +2292,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-28T07:14:29Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：872",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：931",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2183,7 +2326,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-28T05:08:38Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：165",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：177",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2261,7 +2404,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-28T01:36:24Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：256",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：265",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2695,17 +2838,6 @@
       "date_type": "updated"
     },
     {
-      "id": "b2a6c9ed43c56ce9b341",
-      "title": "b13706",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13706",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-24T22:41:12Z",
-      "summary": "opencl: support q8_0 get rows ( #32204 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86536058 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubu…",
-      "date_type": "updated"
-    },
-    {
       "id": "7e12c791861cb19e1b33",
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
@@ -2715,105 +2847,6 @@
       "published_at": "2026-12-24T22:32:42Z",
       "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
       "date_type": "published"
-    },
-    {
-      "id": "3dd70a7074f779b758de",
-      "title": "b13705",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13705",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-24T21:09:31Z",
-      "summary": "opencl : add F32 POOL_2D support ( #35763 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86512364 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) …",
-      "date_type": "updated"
-    },
-    {
-      "id": "400293aa76b362c77925",
-      "title": "b13704",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13704",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-24T20:35:20Z",
-      "summary": "ggml-cpu : use fused multiply-add in q4_K_q8_K NEON i8mm path to match SVE ( #33543 ) The NEON nrc == 2 path used vmlsq_f32/vmlaq_f32. GCC keeps them as separate fmul + fadd/fsub, Clang fuses them, so NEON results depended on the compiler and did not match the fused SVE path. Us…",
-      "date_type": "updated"
-    },
-    {
-      "id": "04f740186ccda5d0b068",
-      "title": "b13703",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13703",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-24T20:18:07Z",
-      "summary": "ggml-cpu(riscv): use explicit RMM rounding in quantize_row_q8_0 and quantize_row_q8_1 ( #35399 ) Switch __riscv_vfncvt_x_f_w_i16m4 to __riscv_vfncvt_x_f_w_i16m4_rm(..., __RISCV_FRM_RMM, vl) so both kernels match the scalar roundf reference regardless of the caller's frm CSR. Ass…",
-      "date_type": "updated"
-    },
-    {
-      "id": "5ed60beb286a02dadcf7",
-      "title": "b13702",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13702",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-24T19:49:39Z",
-      "summary": "Build: add Haiku support ( #33168 ) Fix compilation to enable Haiku support. Assisted-by: Claude and GLM Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86491999 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, Kleidi…",
-      "date_type": "updated"
-    },
-    {
-      "id": "91ce88f1ed7d54fcb2c4",
-      "title": "b13701",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13701",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-24T19:34:48Z",
-      "summary": "mtmd: phonon - space Japanese text, split long text on CJK, Devanagari and Arabic sentence ends ( #35380 ) mtmd: phonon - space Japanese text, split long text on CJK, Devanagari and Arabic sentence ends Assisted-by: Claude Opus 5.5 mtmd: phonon - split long text on \"...\" again, …",
-      "date_type": "updated"
-    },
-    {
-      "id": "cf7176ffce68f00c6576",
-      "title": "b13700",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13700",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-24T19:19:06Z",
-      "summary": "mtmd : use contiguous strides for pixtral im2col dummy kernel ( #35525 ) Assisted-by: Gemini Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86483004 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) …",
-      "date_type": "updated"
-    },
-    {
-      "id": "16afd8fc283302f5c1d7",
-      "title": "b13699",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13699",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-24T19:07:42Z",
-      "summary": "server: add embeddings pool span api ( #34451 ) server: add embeddings pool span api server: do not split the prompt of a pool_groups request With --pooling last on a causal model, the prompt could be split into several batches. The spans of a batch are cleared by the next decod…",
-      "date_type": "updated"
-    },
-    {
-      "id": "2bbc72ae8b1e699427db",
-      "title": "b13698",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13698",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-24T18:53:41Z",
-      "summary": "llama : skip startup mmap prefetch when MoE experts are host-resident ( #35518 ) llama : skip startup mmap prefetch when MoE experts are host-resident Skip whole-file startup mmap prefetch when GPU offload is active and MoE routed experts ( exps. ) are host-resident (e.g. -cmoe …",
-      "date_type": "updated"
-    },
-    {
-      "id": "989cf7a735afbc0180c2",
-      "title": "b13697",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13697",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-24T18:33:34Z",
-      "summary": "Vulkan: Use device local memory on DGX and RTX Spark ( #35049 ) use device local memory in vk backend on nv uma Assisted-by: Codex vulkan : limit GPU-only memory preference on NVIDIA UMA to Windows Assisted-by: Codex remove exact match Assisted-by: Codex Website: https://llama.a…",
-      "date_type": "updated"
     },
     {
       "id": "3a72219d3dbc15acd3c9",
@@ -3685,39 +3718,6 @@
       "date_type": "published"
     },
     {
-      "id": "d28fc1877bc1c49fc87a",
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-12-18T23:43:27Z",
-      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-      "date_type": "published"
-    },
-    {
-      "id": "a6e5a764e5dc6f4a235d",
-      "title": "ChatGPT’s Skydive voice control is now on Windows",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "source": "The Verge AI",
-      "source_id": "the-verge",
-      "category": "industry",
-      "published_at": "2026-12-18T23:04:08Z",
-      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporari…",
-      "date_type": "published"
-    },
-    {
-      "id": "459b9f1e320ff2ad340c",
-      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-      "source": "The Verge AI",
-      "source_id": "the-verge",
-      "category": "industry",
-      "published_at": "2026-12-18T22:37:33Z",
-      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"re…",
-      "date_type": "published"
-    },
-    {
       "id": "5deaeedc4f145dbf66cd",
       "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
       "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
@@ -4481,7 +4481,7 @@
       "category": "industry",
       "url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
       "ok": true,
-      "count": 20,
+      "count": 21,
       "message": "正常"
     },
     {
@@ -4526,7 +4526,7 @@
       "category": "opensource",
       "url": "https://github.com/vllm-project/vllm/releases.atom",
       "ok": true,
-      "count": 9,
+      "count": 8,
       "message": "正常"
     },
     {
@@ -4535,7 +4535,7 @@
       "category": "opensource",
       "url": "https://github.com/huggingface/transformers/releases.atom",
       "ok": true,
-      "count": 5,
+      "count": 4,
       "message": "正常"
     },
     {

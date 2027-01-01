@@ -1,11 +1,33 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-31T18:50:47Z",
-  "last_success_at": "2026-12-31T18:50:47Z",
+  "last_attempt_at": "2027-01-01T00:44:55Z",
+  "last_success_at": "2027-01-01T00:44:55Z",
   "status": "ok",
   "successful_sources": 17,
   "total_sources": 17,
   "items": [
+    {
+      "id": "02e796839ce502efced6",
+      "title": "v0.41.0-rc2: cmd/tui: delete whole characters from the selector filter (#21162)",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc2",
+      "source": "GitHub · Ollama",
+      "source_id": "github-ollama",
+      "category": "opensource",
+      "published_at": "2026-12-31T23:15:50Z",
+      "summary": "Backspace removed the last byte of the filter, so deleting a multi-byte character left invalid UTF-8 behind and took several presses to clear. Remove the last rune in both the single and multi selectors.",
+      "date_type": "updated"
+    },
+    {
+      "id": "3e567ddae446f2b870d4",
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2026-12-31T19:27:58Z",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "date_type": "published"
+    },
     {
       "id": "1378b067cb8ffc39130e",
       "title": "b13876",
@@ -13,7 +35,7 @@
       "source": "GitHub · llama.cpp",
       "source_id": "github-llamacpp",
       "category": "opensource",
-      "published_at": "2026-12-31T18:50:37Z",
+      "published_at": "2026-12-31T18:55:38Z",
       "summary": "sycl: stop the DPAS FA kernel at the end of each grouped K/V row list ( #36074 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89510313 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS…",
       "date_type": "updated"
     },
@@ -148,6 +170,18 @@
       "published_at": "2026-12-31T12:00:00Z",
       "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion …",
       "date_type": "published"
+    },
+    {
+      "id": "b679ede6260e2dac869d",
+      "title": "新模型：Agnes-AI/Agnes-3.1-Flash",
+      "url": "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash",
+      "source": "Hugging Face · Models",
+      "source_id": "hf-models",
+      "category": "opensource",
+      "published_at": "2026-12-31T09:49:16Z",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：189",
+      "item_type": "model",
+      "date_type": "created"
     },
     {
       "id": "56486dfbd2e87aaf4fce",
@@ -1690,6 +1724,17 @@
       "date_type": "published"
     },
     {
+      "id": "bd9980bea6647d2dc4f8",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source": "Hugging Face Blog",
+      "source_id": "hf-blog",
+      "category": "opensource",
+      "published_at": "2026-12-30T00:00:00Z",
+      "summary": "",
+      "date_type": "published"
+    },
+    {
       "id": "b1eb93cac4cc9ec6abb0",
       "title": "b13810",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13810",
@@ -2181,7 +2226,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-28T14:18:33Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：203",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：206",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2292,7 +2337,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-28T07:14:29Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：931",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：951",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2326,7 +2371,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-28T05:08:38Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：177",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：178",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2404,7 +2449,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-28T01:36:24Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：265",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：268",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2802,39 +2847,6 @@
       "category": "opensource",
       "published_at": "2026-12-25T04:25:29Z",
       "summary": "sycl: fix local memory size in SOFT_MAX ( #35708 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86621013 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64…",
-      "date_type": "updated"
-    },
-    {
-      "id": "d09d9a370eaa9a15a321",
-      "title": "b13708",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13708",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-25T00:54:35Z",
-      "summary": "sycl: F16-KV and re-tiled Q8_0 decode arms for fattn-dpas on Xe2 ( #32486 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86567685 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFr…",
-      "date_type": "updated"
-    },
-    {
-      "id": "ef6d24433fd1899acf56",
-      "title": "v0.40.26",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
-      "source": "GitHub · Ollama",
-      "source_id": "github-ollama",
-      "category": "opensource",
-      "published_at": "2026-12-25T00:38:52Z",
-      "summary": "What's Changed More reliable tool calling with Muse Glimmer 1.0 and 1.5 ( #20728 , #20855 ) Faster responses in Claude Code on the MLX runner: the prompt cache is now kept when a client edits a reply before sending it back ( #20855 ) Faster streaming of long responses through th…",
-      "date_type": "updated"
-    },
-    {
-      "id": "1dafe2faebbf30256bd2",
-      "title": "b13707",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13707",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-24T23:26:43Z",
-      "summary": "server : read videos with vllm-d3 in /v1/systemone ( #35240 ) server : read videos with vllm-d3 in /v1/systemone Assisted-by: Claude Opus 5.5 mtmd : hard-code the vllm-d3 video limits, no new gguf metadata Co-authored-by: Xuan Son Nguyen son@huggingface.co Website: https://llama…",
       "date_type": "updated"
     },
     {
@@ -3707,17 +3719,6 @@
       "date_type": "published"
     },
     {
-      "id": "b90502634573b200514b",
-      "title": "Our favorite Installer things of 2026",
-      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-      "source": "The Verge AI",
-      "source_id": "the-verge",
-      "category": "industry",
-      "published_at": "2026-12-19T13:00:00Z",
-      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers an…",
-      "date_type": "published"
-    },
-    {
       "id": "5deaeedc4f145dbf66cd",
       "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
       "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
@@ -4481,7 +4482,7 @@
       "category": "industry",
       "url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
       "ok": true,
-      "count": 21,
+      "count": 19,
       "message": "正常"
     },
     {

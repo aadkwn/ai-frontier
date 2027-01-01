@@ -1,11 +1,110 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2027-01-01T08:27:55Z",
-  "last_success_at": "2027-01-01T08:27:55Z",
-  "status": "partial",
-  "successful_sources": 16,
+  "last_attempt_at": "2027-01-01T17:30:54Z",
+  "last_success_at": "2027-01-01T17:30:54Z",
+  "status": "ok",
+  "successful_sources": 17,
   "total_sources": 17,
   "items": [
+    {
+      "id": "84992e71ae9fb1443ab5",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source": "The Verge AI",
+      "source_id": "the-verge",
+      "category": "industry",
+      "published_at": "2027-01-01T16:56:47Z",
+      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported e…",
+      "date_type": "published"
+    },
+    {
+      "id": "dbd8a41583c19366b733",
+      "title": "b13886",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13886",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2027-01-01T16:05:27Z",
+      "summary": "CUDA: add an MMQ kernel for Q4_K and Q5_K MoE experts ( #36297 )",
+      "date_type": "updated"
+    },
+    {
+      "id": "09d8bdcbe847ae0c65fc",
+      "title": "b13885",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13885",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2027-01-01T15:03:41Z",
+      "summary": "mtmd : limit audio duration in helper decode ( #36168 ) mtmd : limit audio duration in helper decode Reject audio longer than audio_max_seconds (default 600) before allocating the PCM buffer. Assisted-by: deepseek-v4.1-flash mtmd : raise default audio duration limit Assisted-by:…",
+      "date_type": "updated"
+    },
+    {
+      "id": "978021fe361561c02a0b",
+      "title": "b13884",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13884",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2027-01-01T14:48:20Z",
+      "summary": "vulkan: remove hand fusion logic for rms_norm ( #35720 ) vulkan: remove the rms_norm hand fusions Codegen now covers the hand-written fusions of RMS_NORM with MUL, ADD, ROPE and SET_ROWS, so their shader variants, pipelines, matchers and graph_optimize rules are gone. ADD + RMS_…",
+      "date_type": "updated"
+    },
+    {
+      "id": "7e88c5ac34487433bf50",
+      "title": "b13883",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13883",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2027-01-01T14:31:45Z",
+      "summary": "vulkan : use more matmul split-k on Intel ( #36411 ) Assisted-by: Claude Opus 5.6 Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89796071 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iO…",
+      "date_type": "updated"
+    },
+    {
+      "id": "e0ce5f5004a80acc54a3",
+      "title": "b13882",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13882",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2027-01-01T14:13:21Z",
+      "summary": "CUDA: multiply the Q8_1 tile scales in FP32 without MMA ( #36369 ) Since #35431 , Q4_K and Q5_K use the Q8_1 tile layout on devices without MMA too. That kernel multiplied the block scales of src0 and src1 in F16. For K-quants the product is often below the F16 normal range, so …",
+      "date_type": "updated"
+    },
+    {
+      "id": "739a2bee42024203329b",
+      "title": "Meet the new tech laws of 2027",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "source": "The Verge AI",
+      "source_id": "the-verge",
+      "category": "industry",
+      "published_at": "2027-01-01T13:00:00Z",
+      "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for f…",
+      "date_type": "published"
+    },
+    {
+      "id": "edf7b9567d1f17402936",
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "source": "Ars Technica AI",
+      "source_id": "ars-technica",
+      "category": "industry",
+      "published_at": "2027-01-01T12:00:59Z",
+      "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+      "date_type": "published"
+    },
+    {
+      "id": "b986add1664ebc08da6c",
+      "title": "v0.41.0-rc3: app: fix upgrades with Move to Applications on macOS (#21183)",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc3",
+      "source": "GitHub · Ollama",
+      "source_id": "github-ollama",
+      "category": "opensource",
+      "published_at": "2027-01-01T10:59:28Z",
+      "summary": "Apps moved from a browser download kept their quarantine flag, so macOS ran them from a temporary mount. On upgrade, the old version's mount could outlive it and stop the new one from launching. Clear the flag before installing, as the old Electron app did.",
+      "date_type": "updated"
+    },
     {
       "id": "485af53fde999bc47125",
       "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
@@ -1202,7 +1301,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-31T09:49:16Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：221",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：274",
       "item_type": "model",
       "date_type": "created"
     },
@@ -1856,6 +1955,18 @@
       "date_type": "updated"
     },
     {
+      "id": "f764e8f7b46fd1b9b1b2",
+      "title": "新模型：pewdsiepie/Ajax-9B-GGUF",
+      "url": "https://huggingface.co/pewdsiepie/Ajax-9B-GGUF",
+      "source": "Hugging Face · Models",
+      "source_id": "hf-models",
+      "category": "opensource",
+      "published_at": "2026-12-29T20:47:17Z",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：180",
+      "item_type": "model",
+      "date_type": "created"
+    },
+    {
       "id": "aedbdae572fdea415c62",
       "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
       "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
@@ -2259,7 +2370,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-28T14:18:33Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：214",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：218",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2370,7 +2481,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-28T07:14:29Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：986",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：1029",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2404,7 +2515,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-28T05:08:38Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：185",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：190",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2482,7 +2593,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-28T01:36:24Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：270",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：283",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2751,39 +2862,6 @@
       "date_type": "updated"
     },
     {
-      "id": "a913d3b40b950cbd122e",
-      "title": "b13717",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13717",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-26T01:42:56Z",
-      "summary": "sycl: XMX enablement 4/4 - Dense enablement for on-line dequant ( #32750 ) Co-authored-by: cwriter cwriter@localhost Co-authored-by: Titaniumtown titaniumtown@proton.me Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86951599 macOS/iOS…",
-      "date_type": "updated"
-    },
-    {
-      "id": "87f4bdf9d2feed4dad5a",
-      "title": "b13716",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13716",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-26T00:26:01Z",
-      "summary": "sycl: pack short rows into one work-group for contiguous CONCAT along dimension 0 ( #35253 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86935069 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) …",
-      "date_type": "updated"
-    },
-    {
-      "id": "8958ebe10e9cbdd43af0",
-      "title": "b13715",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13715",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-25T23:39:04Z",
-      "summary": "opencl : add F32 POOL_1D support ( #35878 )",
-      "date_type": "updated"
-    },
-    {
       "id": "fb66b7d2b18afd171836",
       "title": "2026 was the year AI pace-quitting became a thing",
       "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
@@ -2793,50 +2871,6 @@
       "published_at": "2026-12-25T23:25:29Z",
       "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
       "date_type": "published"
-    },
-    {
-      "id": "cc5266521a684529d168",
-      "title": "b13714",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13714",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-25T21:49:59Z",
-      "summary": "opencl: optimization of Qwen4 prefill and narrow-batch matmuls on Adreno GPUs ( #35464 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86897117 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISA…",
-      "date_type": "updated"
-    },
-    {
-      "id": "92005075c00bdfaabdd1",
-      "title": "b13713",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13713",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-25T20:45:57Z",
-      "summary": "vulkan: cast bfloat16_t to float in flash_attn_cm1.comp ( #35710 ) Fixes #35680 Assisted-by: Antigravity Co-authored-by: mikejinhua mikejinhua@hotmail.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86880566 macOS/iOS: macOS Apple …",
-      "date_type": "updated"
-    },
-    {
-      "id": "4b6112b119236b14fb53",
-      "title": "b13712",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13712",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-25T16:09:59Z",
-      "summary": "opencl : use subgroups for 128-wide max pooling ( #35794 ) Assisted-by: OpenAI Dot (Rui) Signed-off-by: huadeng408 ieeepyc@163.com Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86815079 macOS/iOS: macOS Apple Silicon (arm64) macOS Ap…",
-      "date_type": "updated"
-    },
-    {
-      "id": "490e80f2135cde6dad6d",
-      "title": "b13711",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13711",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-25T14:47:07Z",
-      "summary": "gemma4: keep per-layer input embeddings contiguous for multi-device s…",
-      "date_type": "updated"
     },
     {
       "id": "ffe6db58d84e6bd30132",
@@ -3686,39 +3720,6 @@
       "date_type": "published"
     },
     {
-      "id": "dee0a60b25195ed253e2",
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-12-19T20:05:57Z",
-      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
-      "date_type": "published"
-    },
-    {
-      "id": "a077186f78fc98deaefc",
-      "title": "The year AI got better, and the backlash got worse",
-      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "source": "The Verge AI",
-      "source_id": "the-verge",
-      "category": "industry",
-      "published_at": "2026-12-19T15:00:00Z",
-      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the p…",
-      "date_type": "published"
-    },
-    {
-      "id": "b17f2fbfd07a386d2c3c",
-      "title": "Of course AI can’t make GTA VI",
-      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-      "source": "The Verge AI",
-      "source_id": "the-verge",
-      "category": "industry",
-      "published_at": "2026-12-19T14:00:00Z",
-      "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafte…",
-      "date_type": "published"
-    },
-    {
       "id": "5deaeedc4f145dbf66cd",
       "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
       "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
@@ -4427,9 +4428,9 @@
       "name": "Google DeepMind",
       "category": "official",
       "url": "https://deepmind.google/blog/rss.xml",
-      "ok": false,
-      "count": 0,
-      "message": "not well-formed (invalid token): line 1, column 0"
+      "ok": true,
+      "count": 19,
+      "message": "正常"
     },
     {
       "id": "google-ai",
@@ -4518,7 +4519,7 @@
       "category": "opensource",
       "url": "https://huggingface.co/blog/feed.xml",
       "ok": true,
-      "count": 26,
+      "count": 25,
       "message": "正常"
     },
     {
@@ -4536,7 +4537,7 @@
       "category": "opensource",
       "url": "https://github.com/huggingface/transformers/releases.atom",
       "ok": true,
-      "count": 4,
+      "count": 3,
       "message": "正常"
     },
     {

@@ -1,11 +1,99 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2027-01-01T17:30:54Z",
-  "last_success_at": "2027-01-01T17:30:54Z",
-  "status": "ok",
-  "successful_sources": 17,
+  "last_attempt_at": "2027-01-01T23:46:42Z",
+  "last_success_at": "2027-01-01T23:46:42Z",
+  "status": "partial",
+  "successful_sources": 16,
   "total_sources": 17,
   "items": [
+    {
+      "id": "94aa0f96da47d6603590",
+      "title": "b13895",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13895",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2027-01-01T21:57:01Z",
+      "summary": "chat : pass add_generation_prompt to Jinja when false ( #36520 ) chat : pass add_generation_prompt to Jinja when false Assisted-by: OpenAI Codex tests : remove Co-authored-by: Alde Rojas hello@alde.dev Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cp…",
+      "date_type": "updated"
+    },
+    {
+      "id": "c839d1f2c0cf9b3f3773",
+      "title": "b13894",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13894",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2027-01-01T21:34:51Z",
+      "summary": "CUDA: use aligned 32-bit loads for MXFP4 in MMVQ and MMQ ( #36172 ) CUDA: use aligned 32-bit loads for MXFP4 in MMVQ and MMQ Assisted-by: Gemini 4 Neon cuda : keep AMD MXFP4 MMVQ configs at vdr=2 Per review: restore AMD/HIP MMVQ configs for MXFP4 back to vdr=2 add in-bounds comm…",
+      "date_type": "updated"
+    },
+    {
+      "id": "866a936d2cbc04786895",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "source": "The Verge AI",
+      "source_id": "the-verge",
+      "category": "industry",
+      "published_at": "2027-01-01T21:08:31Z",
+      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the m…",
+      "date_type": "published"
+    },
+    {
+      "id": "526f407c9f8bb890d401",
+      "title": "b13893",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13893",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2027-01-01T19:04:22Z",
+      "summary": "jinja : unify string default filter with default_value ( #36493 ) Replace the duplicate string default handler with default_value so keyword arguments and undefined fallbacks work on strings too, and validate kwargs. Assisted-by: Gemini Hydrogen Website: https://llama.app Attest…",
+      "date_type": "updated"
+    },
+    {
+      "id": "153133114eb233064015",
+      "title": "b13888",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13888",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2027-01-01T18:45:19Z",
+      "summary": "jinja : count characters instead of bytes in string length, index, slice and loops ( #36396 ) jinja : count characters instead of bytes in string length, index, slice and loops Assisted-by: Claude Opus 5.6 jinja : simplify UTF-8 character helpers Assisted-by: Claude Opus 5.6 jin…",
+      "date_type": "updated"
+    },
+    {
+      "id": "3fab62490b14080a52fa",
+      "title": "b13887",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13887",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2027-01-01T18:07:53Z",
+      "summary": "HIP/CUDA: get_rows with one thread per value for rows of up to 32 values ( #36253 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89850158 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED …",
+      "date_type": "updated"
+    },
+    {
+      "id": "e6b9c48d9144cf0445ae",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "source": "TechCrunch AI",
+      "source_id": "techcrunch",
+      "category": "industry",
+      "published_at": "2027-01-01T18:00:00Z",
+      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "date_type": "published"
+    },
+    {
+      "id": "dbd8a41583c19366b733",
+      "title": "b13886",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13886",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2027-01-01T17:49:17Z",
+      "summary": "CUDA: add an MMQ kernel for Q4_K and Q5_K MoE experts ( #36297 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/89845290 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Lin…",
+      "date_type": "updated"
+    },
     {
       "id": "84992e71ae9fb1443ab5",
       "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
@@ -16,17 +104,6 @@
       "published_at": "2027-01-01T16:56:47Z",
       "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported e…",
       "date_type": "published"
-    },
-    {
-      "id": "dbd8a41583c19366b733",
-      "title": "b13886",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13886",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2027-01-01T16:05:27Z",
-      "summary": "CUDA: add an MMQ kernel for Q4_K and Q5_K MoE experts ( #36297 )",
-      "date_type": "updated"
     },
     {
       "id": "09d8bdcbe847ae0c65fc",
@@ -1301,7 +1378,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-31T09:49:16Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：274",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：314",
       "item_type": "model",
       "date_type": "created"
     },
@@ -1636,6 +1713,17 @@
       "date_type": "updated"
     },
     {
+      "id": "bd9980bea6647d2dc4f8",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source": "Hugging Face Blog",
+      "source_id": "hf-blog",
+      "category": "opensource",
+      "published_at": "2026-12-31T00:00:00Z",
+      "summary": "",
+      "date_type": "published"
+    },
+    {
       "id": "56f0a01e2c628e599ef8",
       "title": "b13843",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13843",
@@ -1856,17 +1944,6 @@
       "date_type": "published"
     },
     {
-      "id": "bd9980bea6647d2dc4f8",
-      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "url": "https://huggingface.co/blog/agentic-resource-discovery",
-      "source": "Hugging Face Blog",
-      "source_id": "hf-blog",
-      "category": "opensource",
-      "published_at": "2026-12-30T00:00:00Z",
-      "summary": "",
-      "date_type": "published"
-    },
-    {
       "id": "b1eb93cac4cc9ec6abb0",
       "title": "b13810",
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13810",
@@ -1962,7 +2039,19 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-29T20:47:17Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：180",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：292",
+      "item_type": "model",
+      "date_type": "created"
+    },
+    {
+      "id": "e6fa6b099d168201247a",
+      "title": "新模型：pewdsiepie/Ajax-9B",
+      "url": "https://huggingface.co/pewdsiepie/Ajax-9B",
+      "source": "Hugging Face · Models",
+      "source_id": "hf-models",
+      "category": "opensource",
+      "published_at": "2026-12-29T20:47:05Z",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：185",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2481,7 +2570,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-28T07:14:29Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：1029",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：1077",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2515,7 +2604,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-28T05:08:38Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：190",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：216",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2593,7 +2682,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-28T01:36:24Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：283",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：312",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2785,17 +2874,6 @@
       "date_type": "published"
     },
     {
-      "id": "bf152e0f66e2b4df6eb4",
-      "title": "b13723",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13723",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-26T18:55:49Z",
-      "summary": "vulkan: use one subgroup reduction per token in GATED_DELTA_NET ( #35618 ) The state update of a token is s' = g s + k delta, where delta needs sum(g s k), and the attention output is sum(q s'). The shader reduced the two sums one after the other. Since sum(q s') = sum(g s q) + …",
-      "date_type": "updated"
-    },
-    {
       "id": "4323d7f063e522b22042",
       "title": "Study finds AI chatbots abandon safe medical advice when users push back",
       "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
@@ -2805,61 +2883,6 @@
       "published_at": "2026-12-26T18:25:12Z",
       "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
       "date_type": "published"
-    },
-    {
-      "id": "b8291cd36851a3015379",
-      "title": "b13722",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13722",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-26T17:32:42Z",
-      "summary": "models(granite): skip residual scale = 1.0f ( #35790 ) models(granite): skip residual scale = 1.0f Signed-off-by: Aaron Teo aaron.teo1@ibm.com models(granite-switch): skip residual scale = 1.0f Signed-off-by: Aaron Teo aaron.teo1@ibm.com models(granite): skip embedding scale = 1…",
-      "date_type": "updated"
-    },
-    {
-      "id": "96eb1a7c274ad0508669",
-      "title": "b13721",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13721",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-26T10:05:56Z",
-      "summary": "sycl: enable XMX ESIMD kernels on Panther Lake and Wildcat Lake ( #35073 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/87056632 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFra…",
-      "date_type": "updated"
-    },
-    {
-      "id": "dd564fa8798c93d84b40",
-      "title": "b13720",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13720",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-26T08:51:51Z",
-      "summary": "sycl: remove the buffer reset hook ( #35122 )",
-      "date_type": "updated"
-    },
-    {
-      "id": "38be6131288db66923b6",
-      "title": "b13719",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13719",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-26T02:19:39Z",
-      "summary": "sycl: wrap the sequence index in the FA mask scan for shared masks (#…",
-      "date_type": "updated"
-    },
-    {
-      "id": "0a366d7be216be6399c5",
-      "title": "b13718",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13718",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-26T02:04:56Z",
-      "summary": "sycl: Add kv_rows support for GGML_OP_FLASH_ATTN_EXT on SYCL ( #33487 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/86956238 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramew…",
-      "date_type": "updated"
     },
     {
       "id": "fb66b7d2b18afd171836",
@@ -3698,28 +3721,6 @@
       "date_type": "published"
     },
     {
-      "id": "8eb530568dbecf8eab5c",
-      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-      "source": "The Verge AI",
-      "source_id": "the-verge",
-      "category": "industry",
-      "published_at": "2026-12-20T11:59:15Z",
-      "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the fie…",
-      "date_type": "published"
-    },
-    {
-      "id": "eea2e5520836a5ecc388",
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "source": "TechCrunch AI",
-      "source_id": "techcrunch",
-      "category": "industry",
-      "published_at": "2026-12-19T20:43:28Z",
-      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-      "date_type": "published"
-    },
-    {
       "id": "5deaeedc4f145dbf66cd",
       "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
       "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
@@ -4428,9 +4429,9 @@
       "name": "Google DeepMind",
       "category": "official",
       "url": "https://deepmind.google/blog/rss.xml",
-      "ok": true,
-      "count": 19,
-      "message": "正常"
+      "ok": false,
+      "count": 0,
+      "message": "not well-formed (invalid token): line 1, column 0"
     },
     {
       "id": "google-ai",

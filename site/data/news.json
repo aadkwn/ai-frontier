@@ -1,11 +1,66 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2027-01-02T06:33:37Z",
-  "last_success_at": "2027-01-02T06:33:37Z",
+  "last_attempt_at": "2027-01-02T14:36:03Z",
+  "last_success_at": "2027-01-02T14:36:03Z",
   "status": "ok",
   "successful_sources": 17,
   "total_sources": 17,
   "items": [
+    {
+      "id": "574b5f51465a1ac844c1",
+      "title": "b13915",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13915",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2027-01-02T14:28:10Z",
+      "summary": "jinja : support printf-style fields in the format filter ( #36086 ) jinja : support printf-style fields in the format filter Assisted-by: Claude Opus 5.6 fix test no, really Co-authored-by: Sigbjørn Skjæret sigbjorn.skjaeret@huggingface.co Website: https://llama.app Attestations…",
+      "date_type": "updated"
+    },
+    {
+      "id": "75e301c8683f88366047",
+      "title": "b13914",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13914",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2027-01-02T13:47:42Z",
+      "summary": "llama : enable prism.hadamard for gemma4 and inkling2_loop ( #36538 ) llama : enable prism.hadamard for gemma4 and inkling2_loop Assisted-by: Antigravity convert : add GEMMA4 and INKLING2_LOOP to _HADAMARD_ARCHS Website: https://llama.app Attestations: https://github.com/ggml-or…",
+      "date_type": "updated"
+    },
+    {
+      "id": "433d8b0f94e9aad273ed",
+      "title": "b13909",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13909",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2027-01-02T12:50:58Z",
+      "summary": "ggml-alloc : don't reuse a broadcast src in place ( #35455 ) ggml-alloc : don't reuse a broadcast src in place gallocr keeps the previous allocation for a graph with the same number of nodes when every tensor still fits. If an ADD (or SUB, MUL, DIV, ADD_ID) was put in place over…",
+      "date_type": "updated"
+    },
+    {
+      "id": "9e1fc76babf8ed9c1858",
+      "title": "b13908",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13908",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2027-01-02T12:32:17Z",
+      "summary": "vulkan: rewrite graph_optimize with fusion groups and a wave scheduler ( #35644 ) graph_optimize now reorders the graph in two steps. First, it puts the nodes that graph_compute can fuse into groups, using one table of fusion patterns, so that each group stays together. Then it …",
+      "date_type": "updated"
+    },
+    {
+      "id": "6cacf5ac5fdd065ad48d",
+      "title": "b13898",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13898",
+      "source": "GitHub · llama.cpp",
+      "source_id": "github-llamacpp",
+      "category": "opensource",
+      "published_at": "2027-01-02T12:18:00Z",
+      "summary": "cuda : support non-contiguous I64 in ggml_cuda_cpy ( #35454 ) cuda : support non-contiguous I64 in ggml_cuda_cpy vulkan : add 64-bit copy shaders (cpy_64 / contig_cpy_64) Co-authored-by: fokinfs fokinfs@student.bmstu.ru Website: https://llama.app Attestations: https://github.com…",
+      "date_type": "updated"
+    },
     {
       "id": "485af53fde999bc47125",
       "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
@@ -1389,7 +1444,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-31T09:49:16Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：339",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：362",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2050,7 +2105,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-29T20:47:17Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：361",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：433",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2062,7 +2117,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-29T20:47:05Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：239",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：305",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2470,7 +2525,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-28T14:18:33Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：277",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：280",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2581,7 +2636,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-28T07:14:29Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：1113",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：1146",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2615,7 +2670,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-28T05:08:38Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：239",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：242",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2693,7 +2748,7 @@
       "source_id": "hf-models",
       "category": "opensource",
       "published_at": "2026-12-28T01:36:24Z",
-      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：335",
+      "summary": "新模型仓库 · 许可证：apache-2.0 · 喜欢数：344",
       "item_type": "model",
       "date_type": "created"
     },
@@ -2805,61 +2860,6 @@
       "category": "opensource",
       "published_at": "2026-12-27T11:33:35Z",
       "summary": "sycl: overlap K/V staging with compute in the DPAS decode FA kernel (…",
-      "date_type": "updated"
-    },
-    {
-      "id": "7d0dad569e978e7225cf",
-      "title": "b13729",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13729",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-27T06:18:44Z",
-      "summary": "vulkan: implement mmvq for iq2_xxs, iq2_xs, iq2_s, iq3_xxs, iq3_s and iq4_nl ( #34121 ) vulkan: implement mmvq for iq2_xxs, iq2_xs, iq2_s, iq3_xxs, iq3_s and iq4_nl Assisted-by: Claude Opus 5.5 Assisted-by: OpenAI Codex (GPT-6) vulkan: keep single-token IQ2 and IQ3 mat-vec on th…",
-      "date_type": "updated"
-    },
-    {
-      "id": "5104d2961aba350a95e5",
-      "title": "b13728",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13728",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-27T04:21:38Z",
-      "summary": "SYCL: copy same-device tensors with a plain memcpy ( #35865 ) Co-authored-by: cwriter cwriter@localhost Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/87325233 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiA…",
-      "date_type": "updated"
-    },
-    {
-      "id": "2398861a6b7004da1c89",
-      "title": "b13727",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13727",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-27T03:41:37Z",
-      "summary": "sycl: decode IQ4_NL/IQ4_XS codes with bit logic instead of a table ( #35201 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/87315222 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XC…",
-      "date_type": "updated"
-    },
-    {
-      "id": "9b45cd56413c7e8c5afd",
-      "title": "b13726",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13726",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-27T01:39:03Z",
-      "summary": "opencl : avoid direct clCreateBufferWithProperties call in Conv3D_GMEM ( #35899 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/87285375 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iO…",
-      "date_type": "updated"
-    },
-    {
-      "id": "ca37d1f71e6a07fbdb27",
-      "title": "b13725",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13725",
-      "source": "GitHub · llama.cpp",
-      "source_id": "github-llamacpp",
-      "category": "opensource",
-      "published_at": "2026-12-27T00:08:02Z",
-      "summary": "common : fix --moe-cache-fit giving up early ( #35961 ) Website: https://llama.app Attestations: https://github.com/ggml-org/llama.cpp/attestations/87263682 macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubunt…",
       "date_type": "updated"
     },
     {
